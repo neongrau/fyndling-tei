@@ -5,7 +5,7 @@ Mittelalterliche Kochrezepte in TEI-P5, aus dem Bestand von
 Übersetzung, Anmerkungen zu Lesarten und erschlossene Zutaten mit
 Wikidata-Bezug.
 
-**9635 Rezepte** aus **64 Rezeptsammlungen**, dazu
+**9777 Rezepte** aus **64 Rezeptsammlungen**, dazu
 64 Dateien auf Sammlungsebene mit den Quellenangaben.
 
 Die Sammlungen sind überwiegend handschriftlich überliefert; einige der
@@ -52,7 +52,7 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Sammlung | Datierung | Rezepte | CoReMA |
 |---|---|---:|---|
 | Ein new Kochbuch | 1581 | 2028 |  |
-| Kunstbuch von mancherley Essen | 1598 | 1528 |  |
+| Kunstbuch von mancherley Essen | 1598 | 1640 |  |
 | Churer Kochbuch (Staatsarchiv Graubünden, NH.2) | 1559 (Grundstock; Nachträge bis ins späte 17. Jh.) | 523 |  |
 | Ein köstlich new Kochbuch | 1598 | 483 |  |
 | Das Kochbuch des Balthasar Staindl | 1545 | 294 |  |
@@ -90,6 +90,7 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Anonimo Toscano - Libro della cocina | Ende 14. Jh. | 40 |  |
 | Königsberger Kochbuch | 15. Jh. | 34 | [B6](https://gams.uni-graz.at/o:corema.b6) |
 | Worlidge: Britischer Weingarten (Getränke) | 1676 | 33 |  |
+| Syreniusz: Kräuterbuch (Gerstenmet) | 1613 | 31 |  |
 | Weinbuch im Codex Donaueschingen | um 1500 (nach Ankenbrand zwischen 1484 und 1509) | 28 |  |
 | Alemannisches Büchlein von guter Speise (N1) | 1492-1494 | 26 | [N1](https://gams.uni-graz.at/o:corema.n1) |
 | Kogebog (Harpestreng-Handschrift NKS 66) | ~1300 | 25 |  |
@@ -114,7 +115,6 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Hausbuch aus Dietramszell (Cgm 467) | um 1477 | 3 | [M4](https://gams.uni-graz.at/o:corema.m4) |
 | Hermann: Der livländische Landmann (Met) | 1695 | 2 |  |
 | Haus- und Arzneibuch im Codex Donaueschingen 792 | um 1450/1452 (Hoffmann/Sturm 2025) | 2 |  |
-| Syreniusz: Kräuterbuch (Gerstenmet) | 1613 | 1 |  |
 
 ## Wie das Material entsteht - und was das bedeutet
 
