@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Saures oder totes Bier retten</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-11-29">2026-11-29</date>
+        <idno type="url">https://fyndling.de/rezepte/pla-006/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/pla-006</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>The Iewell House of Art and Nature (London: Peter Short 1594), erster Teil „Diuerse new experimentes“, Nr. 9, 25, 62, 65, 73-77</title>
+          <date when="1594">1594</date>
+          <idno type="URI">https://wellcomecollection.org/works/u4w93jef</idno>
+          <note>Transkription: fyndling.de, am Digitalisat der Wellcome Collection</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="und">Elisabethanisches Englisch (London 1594); Sir Hugh Plat, Sammler von Haus- und Gewerbegeheimnissen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="pla-006">
+        <head>Saures oder totes Bier retten</head>
+        <div type="original" xml:id="pla-006-orig" xml:lang="und" corresp="#pla-006-trans">
+          <p>62 To helpe beere that beginneth to ſoure or is dead.
+SOme put a handfull or two of ground malt into a barrell of beere, and ſtir the ſame and the beere wel together, and ſo make it to worke afreſh and become good againe. Some do burie ſower beere 24. houres in the earth, and thereby recouer it. Others adde new ſtrong beere to the old, and ſo the dead beere is forced ſometimes to worke againe to a new head. Some fetch it againe with chalke or lime, and ſome with oyſter-ſhels, and ſome throw a handfull of ſalt into a barrell of dead beere. A Ladie in this lande hath alwaies vſed to put in a handful of ote-meale into euery barrell of beere, when it was firſt laide into her ſeller, whereby hir drink did alwaies carrie with it a quicke and a liuely taſt. It is alſo very good to tilt your beere, when the veſſel is little more then halfe drawn off, for ſo you ſhall draw your beere good euen to the latter end.</p>
+        </div>
+        <div type="translation" xml:id="pla-006-trans" xml:lang="de" corresp="#pla-006-orig">
+          <p>Manche geben eine Handvoll oder zwei geschrotetes Malz in ein Fass Bier, rühren das Malz und das Bier gut zusammen und bringen es so dazu, von neuem zu gären und wieder gut zu werden. Manche vergraben saures Bier 24 Stunden in der Erde und bringen es so wieder zurecht. Andere geben junges starkes Bier zum alten, und so wird das tote Bier bisweilen gezwungen, wieder zu gären, bis es eine neue Schaumkrone bekommt. Manche holen es mit Kreide oder Kalk zurück, manche mit Austernschalen, und manche werfen eine Handvoll Salz in ein Fass totes Bier.</p>
+          <p>Eine Dame in diesem Land hat stets eine Handvoll Hafermehl in jedes Fass Bier gegeben, wenn es zum ersten Mal in ihren Keller gelegt wurde. Dadurch hatte ihr Trunk stets einen frischen und lebendigen Geschmack.</p>
+          <p>Es ist auch sehr gut, dein Bier anzukippen, wenn das Fass wenig mehr als zur Hälfte abgezapft ist, denn so zapfst du dein Bier gut bis ganz zum Ende.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item><ingredient orig="a handfull or two of ground malt">Malz, geschrotet</ingredient> - 1-2 Handvoll</item>
+            <item>
+              <ingredient orig="new ſtrong beere">Junges starkes Bier</ingredient>
+            </item>
+            <item>
+              <ingredient orig="chalke">Kreide</ingredient>
+            </item>
+            <item>
+              <ingredient orig="lime">Kalk</ingredient>
+            </item>
+            <item>
+              <ingredient orig="oyſter-ſhels">Austernschalen</ingredient>
+            </item>
+            <item><ingredient en="table salt" orig="a handfull of ſalt" commodity="wikidata:Q11254" source="#fyndling-ingredient-registry">Salz</ingredient> - 1 Handvoll</item>
+            <item><ingredient orig="a handful of ote-meale">Hafermehl</ingredient> - 1 Handvoll</item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#pla-006-trans" resp="#fyndling">Was ist das? Bierpflege im Fass: sieben Mittel für Bier, das sauer zu werden beginnt oder tot, also schal und ohne Leben ist, und zum Schluss eine Zapfregel. Plat gibt die Mittel als Brauch anderer weiter ("Some", "Others", die Dame). Ein eigenes Urteil fällt er nur über das Ankippen. Die Mittel sind nicht gleichwertig und gehören in drei Gruppen.
+
+Wieder angären: Malz und junges Bier. Geschrotetes Malz wird ins Fass gegeben und mit dem Bier gut verrührt; junges starkes Bier wird zum alten gegossen. Woran man den Erfolg erkennt, sagt Plat selbst: Das Bier gärt von neuem, bis wieder eine Schaumkrone steht. Das junge Bier bringt noch gärende Hefe mit, das Malz Vergärbares; heute heißt das Zugeben von jungem, gärendem Bier Aufkräusen. Plat schränkt ein, das gelinge "ſometimes", bisweilen. Diese beiden Mittel helfen dem toten, schalen Bier. Säure, die schon da ist, nimmt eine neue Gärung nicht weg.
+
+Säure abstumpfen: Kreide, Kalk, Austernschalen. Kreide und Austernschalen sind kalkhaltig und stumpfen Säure ab: Das Bier schmeckt weniger sauer, verdorben bleibt es trotzdem. Kalk ("lime") ist bei Plat nicht näher bestimmt; gebrannter wie gelöschter Kalk sind stark alkalisch und ätzend für Haut, Augen und Schleimhäute und gehören heute in kein Getränk.
+
+Ohne Wirkweg im Text: Vergraben und Salz. Für das Vergraben nennt Plat weder Gefäß noch Tiefe noch Grund, nur die 24 Stunden. Für die Handvoll Salz im Fass totem Bier nennt er ebenfalls keinen Grund. Beides ist Hörensagen, und gegen Säure ist kein Wirkweg erkennbar. Salz gegen saures Bier geben auch deutsche Bücher, dort zusammen mit Asche und Wasser.
+
+Vorbeugen: Hafermehl beim Einlagern. Die Dame gibt eine Handvoll Hafermehl in jedes Fass, wenn es zum ersten Mal in den Keller kommt, nicht erst, wenn es verdorben ist. Ihr Zeugnis ist der Geschmack, frisch und lebendig; wie das Hafermehl wirkt, sagt Plat nicht.
+
+Ankippen. Ist das Fass wenig mehr als zur Hälfte abgezapft, wird es angekippt, also hinten angehoben, damit der Rest zum Hahn läuft. Plats Begründung ist, dass das Bier so bis zuletzt gut gezapft wird.
+
+Praxis. Kellerarbeit, kein Gericht. Für schales Bier ist das Zugeben von jungem, gärendem Bier oder junger Würze auch heute der Weg (Aufkräusen). Heutiger Hinweis, nicht bei Plat: Ein Fass, das wieder gärt, baut Druck auf und darf erst dicht verschlossen werden, wenn die Gärung abgeklungen ist. Saures Bier wird durch keines dieser Mittel wieder gut; die kalkhaltigen überdecken die Säure nur, und Kalk selbst gehört nicht ins Bier.</note>
+        <note type="gloss" target="#pla-006-orig" n="barrell" resp="#fyndling">Bierfass. Plat nennt hier keine Größe. Holme (1688) rechnet bei den Küfern das Barrel zu vier Firkins oder 36 Gallonen, das wären etwa 135-165 l. Welche Gallone gemeint ist, sagt Holme nicht: Die Weingallone fasste rund 3,8 Liter, die Ale-Gallone rund 4,6 Liter.</note>
+        <note type="gloss" target="#pla-006-orig" n="dead beere" resp="#fyndling">Schal, ohne Leben: Ludwig (1706) gibt "Dead drink" als "verrochenes, schaales, mattes Getränk". Plat stellt es in der Überschrift neben das Bier, das sauer zu werden beginnt.</note>
+        <note type="gloss" target="#pla-006-orig" n="worke / new head" resp="#fyndling">"To worke" heißt gären. Der "head" ist die Schaumkrone der Gärung: Das tote Bier gärt wieder, bis eine neue Krone steht.</note>
+        <note type="gloss" target="#pla-006-orig" n="lime" resp="#fyndling">Kalk (Ludwig 1706: "Lime, kalck"), nicht die Frucht. Ob gebrannter oder gelöschter Kalk gemeint ist, sagt Plat nicht.</note>
+        <note type="gloss" target="#pla-006-orig" n="tilt" resp="#fyndling">Das Fass ankippen, also hinten anheben, damit der Rest zum Hahn läuft. Florio (1611) nennt ein untergeschobenes Holz "to vndertilt a barrell when it runnes low".</note>
+        <note type="interpretive_choice" target="#pla-006-orig" n="burie ſower beere 24. houres in the earth" resp="#fyndling" subtype="contextual">"Manche vergraben saures Bier 24 Stunden in der Erde": wörtlich wie bei Plat, der das Gefäß nicht nennt. Die Übersetzung ergänzt kein Fass und keine Tiefe.<list type="alternatives"><item>Das ganze Fass wird eingegraben<note type="rationale">Liegt nahe, weil sonst überall im Stück vom Fass (barrell) die Rede ist; Plat sagt es beim Vergraben aber nicht.</note></item><item>Das Bier wird in kleineren Gefäßen vergraben, wie die Flaschen in Nr. 65<note type="rationale">Dort vergräbt Plat ausdrücklich Flaschenbier; hier fehlt jede Angabe, deshalb nur als Möglichkeit.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
