@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Bier aus Gerste und Hafer</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-11-30">2026-11-30</date>
+        <idno type="url">https://fyndling.de/rezepte/ser-004/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/ser-004</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Le Théâtre d’agriculture et mesnage des champs (3. Ausgabe Paris 1605; zuerst 1600), Lieu III Kap. XV „Les Boissons artificielles“ (S. 245-254) und Lieu VIII (S. 823-826)</title>
+          <date when="1605">1605</date>
+          <idno type="URI">https://archive.org/details/bub_gal_ark_12148_btv1b86207846</idno>
+          <note>Transkription: eigene Texterkennung (Kraken) aus dem Gallica-Digitalisat, je Rezept am Scan korrigiert (fyndling.de)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="und">Französisch um 1600 (Paris 1605); Olivier de Serres, Seigneur du Pradel</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="ser-004">
+        <head>Bier aus Gerste und Hafer</head>
+        <div type="original" xml:id="ser-004-orig" xml:lang="und" corresp="#ser-004-trans">
+          <p>LA BIERE eſt vne boiſſon faite auec des grains: diuerſement nommee, ſelon les pays &amp; les langues, chacune ayant ſa particuliere appellation, comme Medon, Guttale, Ceruoiſe, Queute, Alle, &amp; ſemblables vſitees en Lorraine, Angleterre, Eſcoſſe, Flandres, Allemagne, Pologne, Boheme, Dannemarc, Moſcouie &amp; autres nations Septentrionales, où telle boiſſon eſt familiere, &amp; cogneue en aucunes prouinces de ce Royaume. Et bien qu’auec raiſon la Biere cede au Pommé &amp; Poiré, ſi eſt-ce que plus qu’eux donne-elle de peine à faire, comme il ſera veu. Tous grains bons au pain, ſont auſſi propres à la Biere: plus toutes-fois les vns que les autres: ce qu’on recognoiſt à l’orge, qui de tous les bleds eſt le meilleur à ce breuuage, pour vne vertu ſaine &amp; medecinale qui eſt en luy. Le temps de ce meſnage n’eſt reſtraint à certaine ſaiſon de l’annee, veu que touſiours on a du bled dans le grenier. La plus vſitee façon de Biere, eſt ceſte-cy. L’on choiſit du plus beau orge qu’il eſt poſſible de treuuer, bien nourri &amp; peſant, ſemblablement de l’auoine. On les nettoye en perfection &amp; meſle-on enſemble non en quantité eſgale, ains y mettant d’auoine ſeulement vn tiers ou vn quart du total, le reſte eſtant d’orge. Le tout eſt mis tremper en eau claire &amp; nette, de riuiere ou fontaine, non de puits ne ciſterne, dans vne cuue pour vingt-cinq ou trente heures, paſſees leſquelles tiré de là, eſt ce bled porté repoſer dans quelque lieu net &amp; ſerré, pour ſ’y germer; à telle cauſe l’amoncellant tant qu’on peut. Ce qui aduient dans quelques iours: &amp; lors eſt deſ-entaſſé &amp; eſcarté ſur le paué ou plancher, afin que le bled fané ſe ſeche par-apres pour eſtre rendu capable à moudre. A quoy on l’auance en le mettant ſur le fourneau à ce approprié: où à l’aide du feu &amp; de la fumee, ce bled dans peu de iours ſe ſeche du tout bien. Lequel ainſi preparé, eſt porté au moulin, &amp; mis en farine, &amp; de là rapporté dans la cuue. Sur ceſte farine iette-on l’eau toute bouillante, autant qu’il en faut pour la couurir, laquelle boit incontinent l’eau. Ce qu’eſtant fait, auec des paëlles, fourches, &amp; ſemblables inſtrumens on remuë ceſte farine trempee, puis autant d’eau qu’auparauant &amp; auſſi bouillante, y eſt adiouſtee. Derechef le tout eſt démeſlé, &amp; en ſuite l’eau en eſt retiree: non par le bas, ne toute, ains par le haut, &amp; ce que de gré ſans preſſer la farine laſche. Cela ſe fait à la maniere qu’on fait les exquis Vins blancs, cy deuant monſtree; c’eſt aſſauoir en fourrant au milieu de la cuue dans ce meſlinge vne corbeille d’ozier, dans laquelle ceſte eau eſt puiſee, eſtant aſſez claire &amp; liquide, demeurant au dehors le plus groſſier pour l’empeſchement du rencontre. Ceſte eau appellee, meſtier, eſt pour vn peu repoſee en vaiſſeaux à ce accommodez &amp; d’iceux miſe dans vne grande chaudiere baſtie ſur vn fourneau, comme celle des tainturiers, pour y bouillir quelque heure. Toute bouillante eſt ceſte eau remiſe dans la cuue ſur le marc de la farine, afin d’y ſeiourner quelques iours limitez par l’vſage, plus en vn pays qu’en l’autre: puis derechef l’ayant retiree par bas, la faire rebouillir ſur la chaudiere plus longuement qu’auparauant; c’eſt aſſauoir, dix ou douze heures. En bouillant à ceſte derniere fois on y aiouſte ſix ou ſept liures de fleur ſeche de houblon, pour donner grace à la Biere: laquelle apres eſt miſe refroidir dans des cuuettes à ce accommodees, larges &amp; baſſes.
+FINALEMENT à la Biere eſt adiouſté du leuain, ſans lequel elle ſeroit de nulle valeur, non plus que le pain duquel nous viuons. Mais c’eſt d’vn leuain particulierement à ce deſtiné, qu’on compoſe auec de l’eſcume endurcie de la nouuelle Biere qui chet dehors le tonneau en bobillant: duquel leuain l’on accommode la Biere en y mettant par pluſieurs fois, en la maniere &amp; quantité portees par les experiences des lieux, iuſqu’à ce que la Biere ſoit bien en leuain. Lors des cuuettes, où pendant ce temps-là elle a ſeiourné, eſt miſe dans les vaiſſeaux, eſquels elle boüillira vingt-cinq ou trente heures, d’elle-meſme, comme mouſt de raiſin, en expulſant dehors ſes eſcumes, dont elle demeurera purifiee, apres l’on fermera ſoigneuſement les tonneaux; afin que la Biere ne ſ’eſuente.
+AVCVNS au lieu de l’auoine, employent le froment &amp; de la fleur de houblon ou de ſa ſemence. Autres y adiouſtent quelque peu d’iuraye. Pluſieurs aromatizent la Biere auec des eſpiceries. S’en treuuent auſſi qui y fourrent du beurre, du miel, des pommes, du pain eſmié &amp; autres choſes &amp; matieres ſelon la conduite de leur iugement: mais c’eſt touſiours &amp; par toutes nations l’orge qui reſte pour fondement de la Biere.</p>
+        </div>
+        <div type="translation" xml:id="ser-004-trans" xml:lang="de" corresp="#ser-004-orig">
+          <p>Das Bier ist ein Getränk, das aus Getreide gemacht wird. Es heißt je nach Land und Sprache verschieden, und jede hat ihren eigenen Namen dafür, wie Medon, Guttale, Cervoise, Queute, Alle und ähnliche, gebräuchlich in Lothringen, England, Schottland, Flandern, Deutschland, Polen, Böhmen, Dänemark, Moskowien und bei anderen Völkern des Nordens, wo dieses Getränk vertraut ist; bekannt ist es auch in einigen Provinzen dieses Königreichs. Und obwohl das Bier mit Recht hinter dem Apfelwein und dem Birnenmost zurücksteht, macht es doch mehr Mühe als diese, wie man sehen wird.</p>
+          <p>Alle Körner, die zum Brot taugen, eignen sich auch für das Bier, die einen allerdings mehr als die anderen. Das erkennt man an der Gerste: Von allen Getreiden ist sie für dieses Getränk das beste, wegen einer gesunden und arzneilichen Kraft, die in ihr ist. Die Zeit für diese Hausarbeit ist an keine bestimmte Jahreszeit gebunden, denn man hat immer Getreide auf dem Speicher. Die gebräuchlichste Art, Bier zu machen, ist diese.</p>
+          <p>Das Mälzen. Man wählt die schönste Gerste, die sich finden lässt, gut genährt und schwer, und ebenso Hafer. Beides reinigt man vollkommen und mischt es miteinander, aber nicht zu gleichen Teilen: Vom Hafer nimmt man nur ein Drittel oder ein Viertel des Ganzen, der Rest ist Gerste. Das Ganze legt man in klarem, sauberem Wasser aus Fluss oder Quelle, nicht aus Brunnen oder Zisterne, in einem Bottich fünfundzwanzig oder dreißig Stunden ein. Danach nimmt man das Korn heraus und bringt es an einen sauberen, geschlossenen Ort, wo es ruht, damit es keimt; dazu häuft man es so hoch an, wie man nur kann. Das geschieht binnen einiger Tage. Dann wird der Haufen auseinandergenommen und auf dem Pflaster oder dem Dielenboden ausgebreitet, damit das gekeimte, angewelkte Korn danach trocknet und sich mahlen lässt. Das beschleunigt man, indem man es auf die dafür gebaute Darre legt: Dort trocknet das Korn mit Hilfe von Feuer und Rauch in wenigen Tagen vollständig.</p>
+          <p>Maischen und Abziehen. So vorbereitet, bringt man es zur Mühle, lässt es zu Mehl mahlen und trägt es von dort zurück in den Bottich. Über dieses Mehl gießt man kochendes Wasser, so viel, wie nötig ist, um es zu bedecken; das Mehl trinkt das Wasser sofort auf. Ist das geschehen, rührt man das eingeweichte Mehl mit Schaufeln, Gabeln und ähnlichem Gerät um, und dann gibt man noch einmal ebenso viel Wasser dazu, ebenfalls kochend. Wieder wird das Ganze durchgemengt, und danach zieht man das Wasser ab: nicht unten und nicht alles, sondern oben, und nur so viel, wie das Mehl von selbst hergibt, ohne dass man es presst. Das geschieht auf die Weise, wie man die erlesenen Weißweine macht, die weiter vorn gezeigt wurde, nämlich so: Man stößt mitten im Bottich einen Weidenkorb in dieses Gemenge und schöpft das Wasser aus dem Korb; darin ist es klar und flüssig genug, und das Gröbere bleibt draußen, weil der Korb ihm den Weg versperrt.</p>
+          <p>Zweimal kochen, mit Hopfen. Dieses Wasser, das man Würze nennt, lässt man ein wenig in dafür eingerichteten Gefäßen ruhen und gibt es aus ihnen in einen großen Kessel, der auf einen Ofen gemauert ist wie der der Färber, um es dort etwa eine Stunde kochen zu lassen. Kochend gießt man dieses Wasser wieder in den Bottich auf den Treber des Mehls, damit es dort einige Tage steht; wie viele, bestimmt der Brauch, in einem Land mehr als im anderen. Dann zieht man es wieder ab, diesmal unten, und lässt es im Kessel noch einmal kochen, länger als zuvor, nämlich zehn oder zwölf Stunden. Während dieses letzten Kochens gibt man sechs oder sieben Pfund (etwa 3 bis 3,5 kg) getrocknete Hopfendolden dazu, um dem Bier Anmut zu geben. Danach stellt man es zum Abkühlen in dafür eingerichtete Kühlbottiche, breit und flach.</p>
+          <p>Hefe und Gärung. Zuletzt setzt man dem Bier Hefe zu; ohne sie wäre es nichts wert, so wenig wie das Brot, von dem wir leben, ohne Sauerteig. Es ist aber eine eigens dafür bestimmte Hefe, die man aus dem erhärteten Schaum des jungen Biers bereitet, der beim Gären aus dem Fass herausfällt. Mit dieser Hefe richtet man das Bier zu, indem man sie mehrmals hineingibt, in der Art und Menge, die die Erfahrung des jeweiligen Orts vorgibt, bis das Bier richtig in Gärung ist. Dann füllt man es aus den Kühlbottichen, in denen es währenddessen gestanden hat, in die Fässer. Darin gärt es fünfundzwanzig oder dreißig Stunden von selbst, wie Traubenmost, und stößt dabei seinen Schaum aus, wodurch es gereinigt bleibt. Danach verschließt man die Fässer sorgfältig, damit das Bier nicht schal wird.</p>
+          <p>Abwandlungen. Manche nehmen anstelle des Hafers Weizen, dazu Hopfendolden oder Hopfensamen. Andere geben etwas Lolch dazu. Viele würzen das Bier mit Gewürzen. Es gibt auch solche, die Butter, Honig, Äpfel, zerkrümeltes Brot und andere Dinge und Stoffe hineingeben, je nachdem, wie ihr Urteil sie leitet. Doch immer und bei allen Völkern bleibt die Gerste die Grundlage des Biers.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="barley" orig="du plus beau orge qu’il eſt poſſible de treuuer, bien nourri &amp; peſant" commodity="wikidata:Q61665121" source="#fyndling-ingredient-name">Gerste</ingredient>
+            </item>
+            <item>
+              <ingredient en="oats" orig="d’auoine ſeulement vn tiers ou vn quart du total" commodity="wikidata:Q24265484" source="#fyndling-ingredient-name">Hafer</ingredient>
+            </item>
+            <item>
+              <ingredient orig="eau claire &amp; nette, de riuiere ou fontaine, non de puits ne ciſterne">Wasser, klar, aus Fluss oder Quelle</ingredient>
+            </item>
+            <item><ingredient orig="ſix ou ſept liures de fleur ſeche de houblon">Hopfendolden, getrocknet</ingredient> - 3-3.5 kg</item>
+            <item>
+              <ingredient orig="vn leuain particulierement à ce deſtiné, qu’on compoſe auec de l’eſcume endurcie de la nouuelle Biere">Hefe aus dem erhärteten Schaum jungen Biers</ingredient>
+            </item>
+            <item>
+              <ingredient orig="quelque peu d’iuraye">Lolch (Variante einiger Brauer, nicht verwenden)</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="aromatizent la Biere auec des eſpiceries" commodity="wikidata:Q42527" source="#fyndling-ingredient-name">Gewürze (Variante einiger Brauer, unbenannt)</ingredient>
+            </item>
+            <item>
+              <ingredient orig="du beurre, du miel, des pommes, du pain eſmié">Butter, Honig, Äpfel, zerkrümeltes Brot (Varianten einiger Brauer)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#ser-004-trans" resp="#fyndling">Was ist das? Ein Hopfenbier aus selbst gemälzter Gerste mit einem Drittel bis einem Viertel Hafer, mit eigener Hefe aus dem Bierschaum angestellt und nur kurz im Fass vergoren. Serres beschreibt „la plus vſitee façon“, die gebräuchlichste Weise, und verweist zweimal auf den örtlichen Brauch: wie lange die Würze auf dem Treber steht und wie viel Hefe man gibt, sei „plus en vn pays qu’en l’autre“ verschieden. Malz-, Wasser- und Würzemengen nennt er nicht, auch keine Temperaturen.
+
+Mälzen und Darren. Das Weichen (fünfundzwanzig oder dreißig Stunden) lässt das Korn Wasser ziehen, der hohe Haufen an einem geschlossenen Ort hält es feucht und warm, sodass es keimt. Ausgebreitet auf Pflaster oder Dielen welkt das gekeimte Korn an, auf der Darre wird es ganz trocken und mahlbar. Serres sagt „à l’aide du feu &amp; de la fumee“, mit Feuer und Rauch. Wörtlich genommen zieht der Rauch durch das Korn, dann schmeckt das Malz nach Rauch; ob er das meint oder nur das Feuer unter der Darre, sagt er nicht (siehe Lesarten).
+
+Maischen und der Weidenkorb. Zweimal kommt kochendes Wasser auf das Schrot, jedes Mal wird gründlich durchgerührt. Abgezogen wird nicht durch einen Hahn unten, sondern oben: Ein Weidenkorb wird mitten in die Maische gestoßen, die Flüssigkeit läuft durch das Geflecht in den Korb und wird dort geschöpft, während Spelzen und Schrot draußen bleiben. Serres nimmt nur, was von selbst abläuft, und presst nicht. Für das Verfahren verweist er auf die erlesenen Weißweine weiter vorn im Buch, die hier nicht aufgenommen sind.
+
+Zweimal kochen. Die Würze (meſtier) kocht zuerst etwa eine Stunde im gemauerten Kessel, kommt kochend zurück auf den Treber und bleibt dort einige Tage stehen; dabei zieht sie aus dem Treber noch einmal aus. Erst danach wird sie unten abgezogen und zehn oder zwölf Stunden mit dem Hopfen gekocht. Dieses tagelange Stehen auf dem Treber und das zweimalige Kochen sind heute ungewöhnlich; heute wird geläutert und einmal gekocht. Ob die Würze beim Stehen sauer wurde, sagt Serres nicht. Die sechs oder sieben Pfund Hopfen beziehen sich auf eine Würzemenge, die er nicht nennt; eine Hopfengabe je Liter lässt sich daraus nicht ableiten. Die breiten, flachen Kühlbottiche kühlen über die große Oberfläche.
+
+Die Hefe. Serres' leuain ist dasselbe Wort wie der Sauerteig des Brotes, er sagt aber selbst, woraus er ihn macht: aus dem erhärteten Schaum, den junges Bier beim Gären aus dem Fass wirft. Der Brauer braucht also Schaum aus einem laufenden oder früheren Sud; wie der erste Ansatz entsteht, sagt Serres nicht. Die Hefe wird in den Kühlbottichen mehrmals zugegeben, bis das Bier „bien en leuain“ ist, also sichtbar gärt. Im Fass stößt es dann fünfundzwanzig oder dreißig Stunden lang Schaum aus und reinigt sich so; danach werden die Fässer fest verschlossen, damit das Bier nicht schal wird.
+
+Die Abwandlungen. Weizen statt Hafer bleibt im Rahmen dessen, was Serres eingangs sagt: Alle Brotgetreide taugen. Hopfensamen statt der Dolden nennt er nur. Lolch, Gewürze, Butter, Honig, Äpfel und Brotkrumen berichtet er als Gebrauch anderer „ſelon la conduite de leur iugement“, ohne sie zu empfehlen; welche Gewürze, sagt er nicht. Honig und Äpfel bringen zusätzlichen gärfähigen Zucker, zerkrümeltes Brot weiteres Getreide (Folgerung); wozu die Butter dient, bleibt offen.
+
+Gefahren. Der Lolch (iuraye) ist wahrscheinlich der Taumellolch (Lolium temulentum). Cotgrave nennt ihn 1611 „the vicious graine“, deutsche Wörterbücher sagen, er heiße so, „weil er Schwindel oder Taumel erregt“ (Campe). Beim Nachbrauen weglassen. Große Mengen kochender Würze werden mehrfach zwischen Kessel und Bottich umgefüllt. Werden die Fässer verschlossen, solange das Bier noch kräftig nachgärt, baut sich Druck auf.
+
+Praxis. Wer den Weg nachgehen will, kann heute mit fertigem Gersten- und Hafermalz beginnen und sich Mälzen und Darren sparen (modern); ohne Schaum aus einem eigenen Sud tritt Brauhefe an die Stelle des leuain (modern). Den Treber-Schritt mit tagelangem Stehen kann man nachvollziehen oder durch ein einziges Läutern ersetzen; das wäre dann nicht mehr Serres' Verfahren. Nach den fünfundzwanzig oder dreißig Stunden im Fass heute zuerst mit einem Gärspund oder lose verschließen und erst nach dem Ende der Nachgärung fest (modern).</note>
+        <note type="gloss" target="#ser-004-orig" n="meſtier" resp="#fyndling">Serres' Wort für die Würze, den abgezogenen Auszug aus dem Malzmehl, der danach mit dem Hopfen gekocht wird. Cotgrave verzeichnet 1611 unter Mestier neben Handwerk und Bedarf auch „the wort of Ale, or Beere“.</note>
+        <note type="interpretive_choice" target="#ser-004-orig" n="LA BIERE eſt vne boiſſon faite auec des grains … comme il ſera veu" resp="#fyndling" subtype="philological">Der Eingangsabsatz steht im Druck unmittelbar vor „Tous grains bons au pain“ (S. 251 unten, Satzende S. 252 oben) und gehört zum Bierabschnitt. Die Übersetzung gibt ihn nach dem Druck wieder; der französische Text oben setzt erst danach ein.<list type="alternatives"><item>Eingang weglassen, wie die Herkunftsfragen vor den Obstweinen<note type="rationale">Er enthält kein Verfahren, aber Serres' Namen für das Bier und seine Wertung gegenüber Apfelwein und Birnenmost, die zum Text gehören.</note></item></list></note>
+        <note type="interpretive_choice" target="#ser-004-orig" n="leuain" resp="#fyndling" subtype="lexical">Hefe, und zwar Anstellhefe aus dem erhärteten Gärschaum jungen Biers: so sagt es Serres selbst („qu’on compoſe auec de l’eſcume endurcie de la nouuelle Biere“). Im Vergleich mit dem Brot ist dasselbe Wort der Sauerteig; Nicot 1606 gibt „Leuain, Fermentum“, Baret 1574 „Leauen or sowerd dowgh“. Deshalb im Brotvergleich „ohne Sauerteig“.<list type="alternatives"><item>Sauerteig aus Mehl<note type="rationale">Nicht hier: Serres unterscheidet ausdrücklich einen eigens für das Bier bestimmten leuain aus Bierschaum.</note></item></list></note>
+        <note type="interpretive_choice" target="#ser-004-orig" n="iuraye" resp="#fyndling" subtype="lexical">Lolch, wahrscheinlich Taumellolch (Lolium temulentum): Cotgrave 1611 „Iuraye. as Yvraye“ und „Yvraye: The vicious graine called Ray, or Darnell“; Durheim führt ivraie énivrante als L. temulentum.<list type="alternatives"><item>Ausdauernder Lolch, Weidelgras (Lolium perenne)<note type="rationale">Cotgraves „Ray“ kann auch dieses Gras meinen; als gezielter Bierzusatz passt der berauschende Taumellolch besser, das bleibt aber Folgerung.</note></item></list></note>
+        <note type="interpretive_choice" target="#ser-004-orig" n="à l’aide du feu &amp; de la fumee" resp="#fyndling" subtype="contextual">Die Darre wird mit offenem Feuer betrieben, und der Rauch zieht durch das Korn: so liest sich der Wortlaut, das Malz schmeckt dann nach Rauch.<list type="alternatives"><item>Rauch nur als Begleiterscheinung des Feuers unter der Darre<note type="rationale">Serres sagt nicht, ob der Rauch das Korn berührt; heutiges Malz wird ohne Rauchgeschmack gedarrt.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
