@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Einfaches Bier mit Honigseim aufbessern</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-01">2026-12-01</date>
+        <idno type="url">https://fyndling.de/rezepte/dom-010/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/dom-010</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Домострой, по рукописямъ Императорской Публичной Библіотеки, hg. V. Jakovlev (St. Petersburg 1867), „Наказъ о всякихъ медахъ…“, S. 164-168 (zehn Einträge, dom-001 bis dom-010)</title>
+          <date notBefore="1600" notAfter="1699">17. Jh. (Ed. 1867)</date>
+          <idno type="URI">https://archive.org/details/domostroporukop00biblgoog</idno>
+          <note>Transkription: fyndling.de, am Scan der Ausgabe Jakovlev (St. Petersburg 1867)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="und">Russisch des 16./17. Jahrhunderts (Moskauer Hauswirtschaftstext, Handschrift 17. Jh.), ediert 1867 in vorrevolutionärer Orthographie; Maße Pud, Wedro, Griwenka; patoka = Honigseim</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="dom-010">
+        <head>Einfaches Bier mit Honigseim aufbessern</head>
+        <div type="original" xml:id="dom-010-orig" xml:lang="und" corresp="#dom-010-trans">
+          <p>О поддѣлномъ пиве.
+[Anm.: 9) Ibid. = указъ какъ пиво простое подкармливати.] Пиво простое подкармливати, какъ сварятъ пиво и [Anm.: 10) Ibid. какъ.] устоится въ бочкѣ, да [Anm.: 11) Ibid. ино его съ] съ дрожжей сцедити то пиво, и въ иную бочку положити безъ дрожжей [Anm.: 12) Ibid. и уцѣдя того пива ведро.], да положити пиво въ котелъ, да меду положити въ котелъ на всякое ведро, сколко въ той бочке [Anm.: 13) Ibid. пива есть.] по гривенке полшеи [Anm.: 14) Ibid. по фунту.] (?) патоки; да варити па-
+тока съ пивомъ въ котлѣ до кипятка, чтобъ патока съ пивомъ [Anm.: 1) Ibid. въ котлѣ.] смѣшалася, да и простудити холодно, да положити то [Anm.: 2) Ibid. поддѣльное.] пиво съ патокою въ [Anm.: 3) Ibid. тужъ, изъ которой цѣдили и станетъ поддѣльное пиво.] бочку. -</p>
+        </div>
+        <div type="translation" xml:id="dom-010-trans" xml:lang="de" corresp="#dom-010-orig">
+          <p>Vom aufgebesserten Bier. Einfaches Bier nachfüttern: Wenn man das Bier gebraut hat und es sich im Fass abgesetzt hat, dieses Bier vom Hefesatz abziehen und in ein anderes Fass füllen, ohne Hefesatz. Dann das Bier in den Kessel geben und Honig in den Kessel geben, auf je etwa 12,3 l (ein Wedro), so viele Wedro in diesem Fass sind, je eine Griwenka polšei (?) Honigseim.</p>
+          <p>Den Honigseim mit dem Bier im Kessel sieden, bis es kocht, damit sich der Honigseim mit dem Bier vermischt, und es kalt abkühlen lassen. Dann dieses Bier mit dem Honigseim in das Fass füllen.</p>
+          <p>Die zweite Handschrift. Sie ergänzt nach dem Umfüllen, dass man von diesem Bier einen Wedro abseiht. Bei der Griwenka nennt sie zusätzlich je etwa 410 g (ein Pfund). Sie lässt das Bier mit dem Honigseim in dasselbe Fass geben, aus dem man es abgezogen hat, und schließt: so wird es aufgebessertes Bier.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="Пиво простое">Einfaches Bier, fertig gebraut und im Fass abgesetzt</ingredient>
+            </item>
+            <item>
+              <ingredient en="nectar" orig="патоки" commodity="wikidata:Q171934" source="#fyndling-ingredient-name">Honigseim (je Wedro eine Griwenka)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#dom-010-trans" resp="#fyndling">Was ist das? Kein Brauen, sondern eine Kellerarbeit an fertigem Bier. Ist das einfache Bier gebraut und hat es sich im Fass abgesetzt, wird es vom Hefesatz in ein anderes Fass abgezogen, dann im Kessel mit Honigseim gekocht, kalt abgekühlt und mit dem Seim ins Fass gefüllt. In welches Fass, sagt der Haupttext nicht; die zweite Handschrift nimmt dasselbe, aus dem es abgezogen wurde. Eine erneute Gärung nennt der Text nicht.
+
+Aufgebessert, nicht gefälscht. Die Überschrift „О поддѣлномъ пиве“ klingt heute nach gefälschtem Bier. Dal kennt aber als alte Bedeutung „поддельные квасы“, mit Säften und Gewürzen zugerichtete Getränke, und der erste Satz erklärt selbst, worum es geht: „Пиво простое подкармливати“, das einfache Bier nachfüttern. Dasselbe Verb steht in der Überschrift des ganzen Getränkeabschnitts: „пиво простое подкармливати медомъ“, mit Honig.
+
+Wie viel Seim. Auf jeden Wedro, den das Fass hält, kommt eine Griwenka Seim, gefolgt von dem Wort „полшеи“, das wir nicht deuten können. Der Wedro lässt sich nach Doursther 1840 mit etwa 12,3 Litern umrechnen. Für die Griwenka gibt das historische Wörterbuch des Russischen zwei Größen: die große, einem Pfund gleich, rund 400 g, und die kleine, rund 200 g. Die zweite Handschrift nennt je ein Pfund und spricht damit für die große; dann kämen rund 30 bis 35 g Seim auf den Liter. Weil der Haupttext die Größe nicht nennt und das Wort danach ungeklärt ist, bleibt die Menge im Text unumgerechnet.
+
+Kochen und Abkühlen. „до кипятка“ heißt: bis es kocht. Den Zweck nennt der Text selbst, „чтобъ патока съ пивомъ смѣшалася“, damit sich der Seim mit dem Bier vermischt; eine Kochdauer und ein Abschäumen nennt er nicht. Danach „простудити холодно“: kalt abkühlen, bevor das Bier ins Fass kommt. Heute würde man sagen: Das Aufkochen tötet die Hefe im Bier ab; ohne neue Hefe bleibt der Seim unvergoren, und das Bier wird süßer. Ob ein Nachgären im Fass gewollt war, lässt der Text offen.
+
+Praxis. Heutige Hinweise, nicht im Text: Bier und Seim in einem sauberen Topf nur bis zum Kochen bringen und abgedeckt ganz auskühlen lassen; heißes Bier nicht in ein geschlossenes Gefäß füllen. Als Ausgang taugen etwa 30 bis 35 g Seim je Liter Bier, nach der großen Griwenka; mehr oder weniger nach Geschmack. Kommt Hefe in das gesüßte Bier, kann es im verschlossenen Gefäß nachgären und Druck aufbauen; dann nur locker verschließen oder kühl lagern.</note>
+        <note type="gloss" target="#dom-010-orig" n="ведро" resp="#fyndling">Der Wedro ist ein russisches Hohlmaß für Flüssigkeiten. Doursther 1840 gibt ihn mit 12,299 Litern an, so eingeteilt seit dem 1. Januar 1819; das russische Pfund (funt) wiegt dort 409,4 g. Das sind Werte des 19. Jahrhunderts nach Doursther 1840; das Moskauer Maß des 17. Jahrhunderts kann abweichen. Die Seimmenge gilt für jeden Wedro, den das Fass hält.</note>
+        <note type="gloss" target="#dom-010-orig" n="гривенке" resp="#fyndling">Die Griwenka ist ein altes Gewicht. Das Slovar' russkogo jazyka XI-XVII vv. (Bd. 4, s. v. гривенка) unterscheidet die große und die kleine Griwenka zu 96 und 48 Solotnik und zitiert ein Handelsbuch: „А в фунте болшая гривенка, а в малых в фунт 2 гривенки“, die große Griwenka ist ein Pfund, zwei kleine machen ein Pfund. Mit 40 großen Griwenki auf das Pud von etwa 16 kg (ebd., Bd. 21, s. v. пудъ) wog die große Griwenka rund 400 g, die kleine rund 200 g. Dal setzt sie nur mit Fragezeichen dem Pfund gleich („фунт (при Шуйском)?“). Die zweite Handschrift nennt an dieser Stelle „по фунту“, je ein Pfund; das passt zur großen Griwenka. Welche gemeint ist, sagt der Haupttext nicht, deshalb bleibt die Menge unumgerechnet.</note>
+        <note type="gloss" target="#dom-010-orig" n="патоки" resp="#fyndling">Patoka ist der Honigseim, der reine Honig, wie in den Met-Absätzen der Hausordnung; Jungmann führt das tschechische patoky mit dem Russischen als „klarer Honig“. Das „меду“ (Honig) davor meint dieselbe Zutat: Die Menge steht nur einmal, und gekocht wird „патока съ пивомъ“, der Seim mit dem Bier.</note>
+        <note type="interpretive_choice" target="#dom-010-orig" n="полшеи (?)" resp="#fyndling" subtype="philological" cert="unknown">Unübersetzt gelassen: Das Wort steht so im Druck von 1867, und der Herausgeber setzt selbst „(?)“ dahinter. Ein Beleg für „полшеи“ fehlt auch im Slovar' russkogo jazyka XI-XVII vv.; die Menge bleibt „je eine Griwenka“. Dass die zweite Handschrift hier „по фунту“ nennt, spricht für eine einfache Gewichtsangabe, klärt das Wort aber nicht.<list type="alternatives"><item>Verlesen aus „болшеи“: je eine große Griwenka, also etwa ein Pfund<note type="rationale">Unsere Vermutung, kein Beleg: Das historische Wörterbuch kennt die „große“ (болшая) Griwenka, die einem Pfund gleich ist, und die zweite Handschrift schreibt an dieser Stelle „по фунту“. „по гривенке болшеи“ wäre die alte Dativform, п und б liegen im Schriftbild nahe. Das Seitenbild zeigt aber deutlich „полшеи“.</note></item><item>Ein Bruchteil mit „пол-“ (halb), etwa eine halbe Griwenka oder „fünfeinhalb“ („полшеста“)<note type="rationale">Nur graphisch vermutet, ohne Wörterbuchbeleg; der Rest des Wortes lässt sich damit nicht stimmig lesen. Die zweite Handschrift nennt dagegen ein einfaches Pfund.</note></item></list></note>
+        <note type="interpretive_choice" target="#dom-010-orig" n="поддѣлномъ" resp="#fyndling" subtype="lexical">Aufgebessert, zugerichtet. Dal erklärt das Wort vor allem als unecht, „особ. для обмана“, kennt für Getränke aber die alte Bedeutung „Поддельные квасы, стар. приправленные соками, пряностями“ (Online-Artikel https://ru.wikisource.org/wiki/ТСД2/Подделывать). Der Text erklärt die Überschrift selbst mit „Пиво простое подкармливати“, und die zweite Handschrift setzt für die Überschrift „указъ какъ пиво простое подкармливати“.<list type="alternatives"><item>Gefälscht, gepanscht<note type="rationale">So die Hauptbedeutung bei Dal und bei Kott für das Russische („fälschen, rus.“). Die Hausordnung gibt aber eine offene Anweisung für das eigene Fass, und Dals alte Getränke-Bedeutung passt dazu.</note></item></list></note>
+        <note type="interpretive_choice" target="#dom-010-orig" n="подкармливати" resp="#fyndling" subtype="contextual">Nachfüttern: dem fertigen Bier Honigseim zugeben, wie der Bojarenmet nach dem Abziehen „покормити патокою“ wird. Linde 1807 erklärt das polnische podkarmić als „ein wenig füttern … auffüttern“ (polnischer Nachbarbeleg). Eine Gärung nennt der Text danach nicht.<list type="alternatives"><item>Füttern, damit das Bier im Fass nachgärt<note type="rationale">Möglich, denn die zweite Handschrift gibt das Bier in das Fass zurück, aus dem es abgezogen wurde. Der Text sagt davon aber nichts, und nach heutiger Einordnung spricht das Aufkochen eher gegen eine beabsichtigte Gärung.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

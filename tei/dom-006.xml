@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gewürzmet mit Muskat und Nelken</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-01">2026-12-01</date>
+        <idno type="url">https://fyndling.de/rezepte/dom-006/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/dom-006</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Домострой, по рукописямъ Императорской Публичной Библіотеки, hg. V. Jakovlev (St. Petersburg 1867), „Наказъ о всякихъ медахъ…“, S. 164-168 (zehn Einträge, dom-001 bis dom-010)</title>
+          <date notBefore="1600" notAfter="1699">17. Jh. (Ed. 1867)</date>
+          <idno type="URI">https://archive.org/details/domostroporukop00biblgoog</idno>
+          <note>Transkription: fyndling.de, am Scan der Ausgabe Jakovlev (St. Petersburg 1867)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="und">Russisch des 16./17. Jahrhunderts (Moskauer Hauswirtschaftstext, Handschrift 17. Jh.), ediert 1867 in vorrevolutionärer Orthographie; Maße Pud, Wedro, Griwenka; patoka = Honigseim</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="dom-006">
+        <head>Gewürzmet mit Muskat und Nelken</head>
+        <div type="original" xml:id="dom-006-orig" xml:lang="und" corresp="#dom-006-trans">
+          <p>О меду, какъ зеліемъ медъ ставити.
+Зеліемъ медъ ставити съ мушкатомъ и гвоздикою, а отъимати меду простаго въ малые бочки, да того меду покормити патокою, да тѣ зелія истерти мелко, класти въ мешечки [Anm.: 1) Ibid. портяные.], положити тѣ мешечки [Anm.: 2) Ibid. съ тѣми зельи.] малые въ [Anm.: 3) Ibid. тѣ малые бочки, и въ] медъ [Anm.: 4) Ibid. на ниткахъ повѣсити, въ воронки.], а воронки закрывати накрѣпко, чтобъ изъ бочекъ духъ не выходилъ. -</p>
+        </div>
+        <div type="translation" xml:id="dom-006-trans" xml:lang="de" corresp="#dom-006-orig">
+          <p>Vom Met, wie man Met mit Gewürz ansetzt.</p>
+          <p>Met mit Gewürz ansetzen, mit Muskat und Nelken: vom einfachen Met in kleine Fässer abziehen und diesen Met mit Honigseim füttern. Die Gewürze fein zerreiben und in Säckchen legen, diese kleinen Säckchen in den Met legen und die Trichteröffnungen fest verschließen, damit aus den Fässern der Duft nicht entweicht.</p>
+          <p>Die zweite Handschrift. Sie nennt die Säckchen leinen. Sie lässt die Säckchen an Fäden in die Trichteröffnungen hängen.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="меду простаго">Einfacher Met, fertig</ingredient>
+            </item>
+            <item>
+              <ingredient en="nectar" orig="патокою" commodity="wikidata:Q171934" source="#fyndling-ingredient-name">Honigseim</ingredient>
+            </item>
+            <item>
+              <ingredient orig="мушкатомъ">Muskatnuss, fein zerrieben</ingredient>
+            </item>
+            <item>
+              <ingredient orig="гвоздикою">Gewürznelken, fein zerrieben</ingredient>
+            </item>
+            <item>
+              <ingredient orig="мешечки">Kleine Säckchen</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#dom-006-trans" resp="#fyndling">Was ist das? Kein Ansatz, sondern der Ausbau eines fertigen Mets. Einfacher Met wird in kleine Fässer abgezogen, mit Honigseim gefüttert, und fein zerriebener Muskat und Nelken hängen in Säckchen im Met. Dann werden die Fässer fest verschlossen. Eine neue Gärung beschreibt der Text nicht. Mengen, Fassgröße und Standzeit nennt er ebenfalls nicht. Mit dem einfachen Met ist nach dem Zusammenhang der fertige Met gemeint, dessen Ansatz der Abschnitt kurz zuvor unter derselben Bezeichnung beschreibt.
+
+Das Füttern mit Honigseim. Der Text sagt nur, dass Honigseim zum Met kommt, nicht wie viel und wozu. Ob er süßen oder den Met neu anregen soll, sagt er nicht. Heute würde man sagen: Lebt im Met noch Hefe, kann frischer Honig eine Nachgärung auslösen. Ob das gewollt war, lässt der Text offen.
+
+Fest verschließen. Den Grund nennt der Text selbst: Der Duft soll nicht aus den Fässern gehen. Die Trichteröffnungen sind wohl die Öffnungen am Fass, durch die man füllt. Wörtlich steht dort воронки, also Trichter.
+
+Muskat und Nelken. Gemeint sind Muskatnuss und Gewürznelken, beide fein zerrieben. Im Säckchen bleibt das Gewürzpulver aus dem Met heraus.
+
+Praxis. Fertigen, ausgegorenen Met in eine kleine Flasche oder ein kleines Fass abfüllen und etwas flüssigen Honig einrühren. Muskatnuss und Gewürznelken frisch reiben, in ein Säckchen aus Leinen oder Mull binden und an einem Faden in den Met hängen. Muskatnuss sparsam nehmen, in größerer Menge ist sie gesundheitlich bedenklich. Wenn nach der Honigzugabe eine Nachgärung einsetzt, baut sich in einem fest verschlossenen Gefäß Druck auf. Dann besser einen Gärverschluss aufsetzen und erst dicht verschließen, wenn nichts mehr arbeitet. Regelmäßig kosten und das Säckchen herausnehmen, sobald das Gewürz kräftig genug ist.</note>
+        <note type="gloss" target="#dom-006-orig" n="зеліемъ" resp="#fyndling">Gewürz. Das Wort meint auch Kraut, wie polnisch ziele. Hier bestimmt der Satz selbst, was gemeint ist: Muskat und Nelken, fein zu zerreiben.</note>
+        <note type="gloss" target="#dom-006-orig" n="гвоздикою" resp="#fyndling">Gewürznelken, die getrockneten Blütenknospen des Nelkenbaums. Das Wort kann auch die Nelke als Blume bezeichnen, so wie tschechisch hřebíček beides heißt. Neben Muskat und zum Zerreiben ist das Gewürz gemeint.</note>
+        <note type="gloss" target="#dom-006-orig" n="патокою" resp="#fyndling">Honigseim, der reine, klare Honig. Das tschechische Wörterbuch von Jungmann gibt patoky mit dem russischen Vergleich als „klarer Honig“, Knapski nennt polnisch patoka den Kern des Honigs.</note>
+        <note type="gloss" target="#dom-006-orig" n="покормити" resp="#fyndling">Wörtlich „füttern“. Der fertige Met bekommt Honigseim zugesetzt, ohne Mengenangabe.</note>
+        <note type="interpretive_choice" target="#dom-006-orig" n="воронки" resp="#fyndling" subtype="contextual">Trichteröffnungen am Fass, durch die gefüllt wird und die man fest verschließt. Polnischer Nachbarbeleg: Linde 1807 gibt russisch воронка als „der Trichter“. Dass die воронки zu den Fässern gehören und verschlossen werden, spricht im Zusammenhang für eine Öffnung mit Trichter.<list type="alternatives"><item>Eigene Trichter, die als Aufsatz auf dem Fass stehen und verschlossen werden.<note type="rationale">Das entspräche dem Wort genauer. Ein Trichter wird aber gewöhnlich nicht verschlossen; das Verschließen passt besser zu einer Fassöffnung.</note></item></list></note>
+        <note type="interpretive_choice" target="#dom-006-orig" n="меду простаго" resp="#fyndling" subtype="contextual">Einfacher, fertiger Met. Er wird in Fässer abgezogen und mit Honigseim gefüttert, die Säckchen kommen „in den Met“, und der Abschnitt beschreibt kurz zuvor einen Ansatz unter der Überschrift vom einfachen Met. Aus dem Zusammenhang.<list type="alternatives"><item>Einfacher Honig.<note type="rationale">медъ kann Honig heißen. Honig mit Honigseim zu füttern und Gewürzsäckchen in Honig zu hängen ergibt im Ablauf aber keinen Sinn.</note></item></list></note>
+        <note type="interpretive_choice" target="#dom-006-orig" n="мушкатомъ" resp="#fyndling" subtype="lexical">Muskatnuss. Tschechischer Nachbarbeleg: Jungmann gibt muškát als nux muscata, Muskatnuss, Kott als muškátový ořech.<list type="alternatives"><item>Muskatblüte (Macis).<note type="rationale">Kommt vom selben Baum. Sie hat in den Nachbarsprachen einen eigenen Namen; der Text nennt sie nicht eigens.</note></item></list></note>
+        <note type="interpretive_choice" target="#dom-006-orig" n="духъ" resp="#fyndling" subtype="lexical">Duft, das Aroma der Gewürze, das im Fass bleiben soll. Aus dem Zusammenhang mit den Gewürzsäckchen; ein Wörterbuchbeleg liegt nicht vor.<list type="alternatives"><item>Hauch, Dunst aus dem Fass.<note type="rationale">Das Wort heißt allgemein Hauch, Atem. Der Satz steht aber unmittelbar nach dem Einlegen der Gewürze.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

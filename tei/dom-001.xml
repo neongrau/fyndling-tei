@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gekochter Met mit Hopfen und Brotkante</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-01">2026-12-01</date>
+        <idno type="url">https://fyndling.de/rezepte/dom-001/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/dom-001</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Домострой, по рукописямъ Императорской Публичной Библіотеки, hg. V. Jakovlev (St. Petersburg 1867), „Наказъ о всякихъ медахъ…“, S. 164-168 (zehn Einträge, dom-001 bis dom-010)</title>
+          <date notBefore="1600" notAfter="1699">17. Jh. (Ed. 1867)</date>
+          <idno type="URI">https://archive.org/details/domostroporukop00biblgoog</idno>
+          <note>Transkription: fyndling.de, am Scan der Ausgabe Jakovlev (St. Petersburg 1867)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="und">Russisch des 16./17. Jahrhunderts (Moskauer Hauswirtschaftstext, Handschrift 17. Jh.), ediert 1867 in vorrevolutionärer Orthographie; Maße Pud, Wedro, Griwenka; patoka = Honigseim</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="dom-001">
+        <head>Gekochter Met mit Hopfen und Brotkante</head>
+        <div type="original" xml:id="dom-001-orig" xml:lang="und" corresp="#dom-001-trans">
+          <p>Сицево обарно медъ ставити
+Сицево обарно медъ ставити: взяти все мѣрою сырцу съ теплою водою, да россытя, медъ процедити ситомъ на чисто безъ вощинъ, да положити въ тотъ медъ вару на всякой пудъ по [Anm.: 3) Ibid. полу.] мѣрѣ хмелю [Anm.: 4) Ibid. да тотъ медъ въ котлѣ варити.], а варя тотъ медъ, пѣна снимати ситомъ, чтобъ было въ котлѣ чисто; да уваря того меду [Anm.: 5) Ibid. въ котлѣ.] половину, да изъ котла [Anm.: 6) Ibid. выложити въ мѣрникъ, да.] процедити [Anm.: 7) Ibid. = простудити.] лишь теплой [Anm.: 8) Ibid. = не самое холодно.], да сложити [Anm.: 9) Ibid. тотъ.] медъ въ [Anm.: 10) Ibid. иной.] мѣрникъ чисто безъ вощинъ, да украй хлѣба натерти съ дрожжями и съ патокою, да припечи у печи, да положити въ тотъ медъ, и въ мѣрникъ; да квасити; а какъ соймется медъ киснути гораздо, ино его сливать тотъ часъ въ бочки, чтобъ не окислъ. -</p>
+        </div>
+        <div type="translation" xml:id="dom-001-trans" xml:lang="de" corresp="#dom-001-orig">
+          <p>Gekochten Met so ansetzen: Rohhonig siebenfach mit warmem Wasser nehmen, und wenn er gelöst ist, das Honigwasser durch ein Sieb sauber abseihen, ohne Wachsreste.</p>
+          <p>Dann in diesen Met Hopfenansatz geben, auf je etwa 16 kg (ein Pud) ein Maß Hopfen, und während man diesen Met kocht, den Schaum mit dem Sieb abnehmen, damit es im Kessel sauber ist. Den Met auf die Hälfte einkochen, ihn dann aus dem Kessel abseihen, wenn er nur noch warm ist, und den Met sauber, ohne Wachsreste, in einen Bottich füllen.</p>
+          <p>Eine Brotkante mit Hefe und mit Honigseim einreiben, am Ofen anbacken und in diesen Met legen, in den Bottich, und gären lassen. Und sobald der Met tüchtig zu gären anfängt, ihn sogleich in Fässer abfüllen, damit er nicht sauer wird.</p>
+          <p>Die zweite Handschrift. Statt eines Maßes Hopfen je Pud nennt sie ein halbes. Nach dem Hopfen sagt sie ausdrücklich, man solle diesen Met im Kessel kochen. Sie lässt den Met aus dem Kessel zuerst in einen Bottich schöpfen. Statt ihn abzuseihen, lässt sie ihn dort abkühlen. Statt „nur noch warm“ heißt es dort „nicht ganz kalt“. Umgefüllt wird dort in einen anderen Bottich.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="сырцу">Rohhonig</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="съ теплою водою" commodity="wikidata:Q283" source="#fyndling-ingredient-name">Wasser, warm (siebenfach)</ingredient>
+            </item>
+            <item>
+              <ingredient orig="мѣрѣ хмелю">Hopfen</ingredient>
+            </item>
+            <item><ingredient orig="украй хлѣба">Brotkante</ingredient> - 1 Stück</item>
+            <item>
+              <ingredient orig="съ дрожжями">Hefe</ingredient>
+            </item>
+            <item>
+              <ingredient en="nectar" orig="съ патокою" commodity="wikidata:Q171934" source="#fyndling-ingredient-name">Honigseim</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#dom-001-trans" resp="#fyndling">Was ist das? Ein gekochter Met mit Hopfen, der erste Eintrag im Abschnitt der Hausordnung über die Mete. Rohhonig wird siebenfach in warmem Wasser gelöst und von den Wachsresten abgeseiht, mit dem Hopfenansatz gekocht und abgeschäumt, auf die Hälfte eingekocht, nur noch warm abgeseiht und im Bottich mit einer Brotkante angestellt, die mit Hefe und Honigseim eingerieben und am Ofen angebacken ist. Sobald er tüchtig gärt, kommt er in die Fässer. Die folgenden Mete des Abschnitts lösen den Honig nur in Wasser; dieser wird ausdrücklich gekocht.
+
+Wie viel Honig auf wie viel Wasser? Siebenfach. Der Druck von 1867 hat an dieser Stelle „все мѣрою“, alles nach Maß, was kein Verhältnis nennt. Das historische Wörterbuch des Russischen zitiert denselben Satz aus einer anderen Ausgabe der Hausordnung als „взяти всемеро сырцу“, Rohhonig siebenfach nehmen. Das fügt sich in die Reihe der folgenden Mete, vierfach, fünffach und sechsfach, und dem folgen wir. Wie bei den Nachbarn bleibt offen, ob ein Teil Honig auf sieben Teile Wasser kommt oder sieben Teile im Ganzen. Danach wird der Most auf die Hälfte eingekocht; der Honiganteil verdoppelt sich damit gegenüber dem Ansatz. Das Pud ist hier die Bezugsgröße für den Hopfen, keine Ansatzmenge.
+
+Der Hopfenansatz. Der Text gibt вар in den Met, auf jedes Pud Honig ein Maß Hopfen, und lässt den Met dann kochen. Das historische Wörterbuch des Russischen erklärt вар an genau dieser Stelle als „Закваска из хмеля“, einen Ansatz aus Hopfen zum Bereiten von Getränken; die Abschnittsüberschrift kündigt eigens an, wie man „варъ варити“, den Ansatz bereitet. Wie er gemacht wird, sagt die Hausordnung nicht. Weil dieser Met danach gekocht wird, bringt der Ansatz hier vor allem den Hopfen. Wie groß das Maß war, ist unbekannt.
+
+Die Brotkante. Sie ist der Starter: mit Hefe und Honigseim eingerieben, am Ofen angebacken und in den Bottich gelegt. Die Gärung kommt also aus der genannten Hefe; der Honigseim auf der Kante gibt ihr wohl gleich Futter, gesagt wird das nicht. Ob „anbacken“ ein Rösten oder nur ein Anwärmen am Ofen meint, bleibt offen; eine Bräunung verlangt der Text nicht. Dasselbe Mittel, heißes Brot mit Hefe bestrichen, beschreibt Kenelm Digbys Rezeptsammlung von 1669 für einen Met nach russischer Art.
+
+Wann ins Fass? Das Zeichen ist der Gärbeginn: Sobald der Met tüchtig zu gären anfängt, kommt er sofort in die Fässer, „damit er nicht sauer wird“. Eine Dauer nennt der Text nicht. So stützt es auch Dal: сойматься ist bei ihm die östliche Form von сниматься, und „сняться сделать что“ heißt, sich daranmachen, etwas zu tun.
+
+Für Metmacher: die Zahlen
+
+Modellrechnung, keine Messung: gerechnet mit Literaturwerten für Honig, nicht an einem angesetzten Met.
+
+| Lesart | Zucker | SG (OG) | °Oe | °Brix | Alkohol bis trocken |
+|---|---|---|---|---|---|
+| „всемеро“ als ein Teil Rohhonig auf sieben Teile Wasser, auf die Hälfte eingekocht | 263-286 g/l | 1,102-1,110 | 102-110 | 24,1-26,0 | 15,6-17,0 % |
+| „всемеро“ als sieben Teile insgesamt (ein Teil Rohhonig auf sechs Teile Wasser), auf die Hälfte eingekocht | 300-326 g/l | 1,116-1,126 | 116-126 | 27,2-29,3 | 17,9-19,4 % |
+| zum Vergleich: ein Teil auf sieben Teile Wasser vor dem Einkochen | 131-143 g/l | 1,051-1,055 | 51-55 | 12,6-13,6 | 7,8-8,5 % |
+
+„Alkohol bis trocken“ gilt, wenn aller Zucker vergärt. Liegt der Wert über dem, was die Hefe verträgt, hört die Gärung früher auf, und der Met bleibt süß.
+
+Annahmen: das Verhältnis nach der Lesart „всемеро“, Rohhonig und Wasser im selben Hohlmaß, Rohhonig wie Honig gerechnet, eingekocht auf die Hälfte, wie der Text es verlangt. Nicht eingerechnet sind Wachs und Reste, die beim Abseihen zurückbleiben, und der Hopfenansatz, dessen Menge der Text nicht nennt; der echte Most ist also eher schwächer als die Rechnung.
+
+Praxis. Wer nachbraut, löst einen Teil Honig in sieben Teilen Wasser und kocht auf die Hälfte ein; die Hopfenmenge setzt man nach Geschmack, weil das Maß unbekannt ist. Ein so starker Most gärt mit gewöhnlicher Hefe kaum durch und bleibt süß; wer ihn trockener will, nimmt eine alkoholfeste Wein- oder Methefe. Beim Einkochen kocht Honigwasser leicht über; der Schaum muss laufend ab. Die Brotkante lässt sich mit frischer Hefe nachstellen. Beim Anbacken am Ofen darf sie nicht heiß werden: Hefe stirbt schon ab etwa 50 bis 60 °C ab, eine durchgebackene Kante trägt keine lebende Hefe mehr in den Met. Lauwarm angewärmt genügt; die Hefe direkt in den warmen Most zu geben, ist ein modernes Hilfsmittel, nicht das Verfahren des Textes. Heute füllt man meist erst nach der stürmischen Gärung ins Fass. Gärt der Met beim Abfüllen noch, darf das Fass nicht dicht verschlossen werden, sonst baut sich Druck auf.</note>
+        <note type="gloss" target="#dom-001-orig" n="сырцу" resp="#fyndling">Rohhonig, Honig, wie er aus der Wabe kommt, noch mit Wachs. V. Dal' (Wörterbuch, 2. Auflage 1882) stellt „мед сырец“ als Wabenhonig dem gekochten Honig gegenüber; dazu passt, dass der Text die Wachsreste abseihen lässt.</note>
+        <note type="gloss" target="#dom-001-orig" n="россытя" resp="#fyndling">Den Honig im Wasser lösen. Das polnische rozsycić erklärt Linde 1807 mit „Honig zu Meth machen, den Honig zerlassen“; ein russischer Wörterbuchbeleg liegt nicht vor.</note>
+        <note type="gloss" target="#dom-001-orig" n="вощинъ" resp="#fyndling">Wachs- und Wabenreste. Das tschechische voština heißt bei Kott Wabe, Wachskuchen.</note>
+        <note type="gloss" target="#dom-001-orig" n="пудъ, мѣра" resp="#fyndling">Nach dem Slovar' russkogo jazyka XI-XVII vv. (Bd. 21, s. v. пудъ) hatte das Pud 40 große Griwenki und wog im 16. und 17. Jahrhundert etwa 16 kg, örtlich verschieden. Doursther 1840 gibt für das Petersburger Gesetzesgewicht 40 Pfund oder 16,38 kg. Hier ist das Pud die Bezugsgröße für den Hopfen. Wie groß das Maß (mera) Hopfen war, sagt der Text nicht, deshalb bleibt es unumgerechnet.</note>
+        <note type="gloss" target="#dom-001-orig" n="украй хлѣба" resp="#fyndling">Die Brotkante, das Randstück vom Laib. Das tschechische krajíc chleba erklären Jungmann und Kott als Brotschnitt der Runde nach.</note>
+        <note type="gloss" target="#dom-001-orig" n="патокою" resp="#fyndling">Honigseim, der klare Honig ohne Wachs. Jungmann führt das tschechische patoky mit dem Russischen als „klarer Honig“, Knapski 1643 setzt das polnische patoka dem Kern des Honigs gleich.</note>
+        <note type="interpretive_choice" target="#dom-001-orig" n="все мѣрою" resp="#fyndling" subtype="philological" cert="unknown">„всемеро“, siebenfach: ein Teil Rohhonig auf sieben Teile Wasser. Der Druck von 1867 hat „все мѣрою“, alles nach Maß (am Seitenbild S. 164 geprüft). Das Slovar' russkogo jazyka XI-XVII vv. (Bd. 3, s. v. всемеро, „в семь раз больше“) zitiert denselben Satz aus einer anderen Ausgabe der Hausordnung als „Обарнои мед взяти всемеро сырцу, водою влѣть тепло“. Das fügt sich in die Reihe der folgenden Mete, vierfach beim weißen Met, fünffach beim Met aus Seim, sechsfach beim einfachen Met; „все мѣрою“ lesen wir als Verlesung. Worauf sich das Siebenfache bezieht, sagt der Satz so wenig wie bei den Nachbarn.<list type="alternatives"><item>Sieben Teile insgesamt, also ein Teil Rohhonig auf sechs Teile Wasser<note type="rationale">Sprachlich ebenso möglich; das Wörterbuch erklärt nur „sechsmal“, „siebenmal so viel“ und entscheidet nicht. Der Met wird dann stärker.</note></item><item>„Alles nach Maß“, wie 1867 gedruckt<note type="rationale">Wortlaut unseres Zeugen. Dann nennt der Satz kein Verhältnis von Honig zu Wasser und fällt als einziger aus der Reihe der Nachbarabsätze.</note></item></list></note>
+        <note type="interpretive_choice" target="#dom-001-orig" n="обарно" resp="#fyndling" subtype="lexical">Gekocht, aufgekocht: Der Met wird im Text tatsächlich gekocht und eingekocht, anders als die folgenden Mete. Nachbarbelege: Jungmann erklärt das tschechische obařiti mit „abbrühen“, Linde 1807 stellt das polnische obwarzać zum russischen обварить, „aufkochen, aufsieden lassen“. Ein russischer Wörterbuchbeleg liegt nicht vor; in der Abschnittsüberschrift versieht der Herausgeber das Wort selbst mit einem Zweifelszeichen.<list type="alternatives"><item>abgebrüht, also mit heißem Wasser übergossen<note type="rationale">So der engste tschechische Sinn. Der Text löst den Honig aber in warmem Wasser und kocht ihn erst danach; „gekocht“ trifft den Ablauf besser.</note></item></list></note>
+        <note type="interpretive_choice" target="#dom-001-orig" n="вару" resp="#fyndling" subtype="lexical">Hopfenansatz, ein Ansatz aus Hopfen für Getränke. So erklärt das Slovar' russkogo jazyka XI-XVII vv. (Bd. 2, s. v. варъ, Bedeutung 5: „Закваска из хмеля (для приготовления напитков)“) und belegt es mit dem gekochten Met dieses Abschnitts der Hausordnung („положыти в тот мед вару, всякой пуд по полумѣрѣ хмелю“) sowie mit einer zweiten Quelle des 16./17. Jahrhunderts („приложи вару хмелеваго мало“), https://archive.org/details/B-001-004-150. Die Abschnittsüberschrift „варъ варити“ zeigt, dass der Ansatz eigens bereitet wurde; wie, sagt die Hausordnung nicht. Weil dieser Met danach gekocht wird, bringt der Ansatz hier vor allem den Hopfen; angestellt wird erst mit der Brotkante.<list type="alternatives"><item>Hopfensud, der Hopfen gesondert in Wasser ausgekocht<note type="rationale">Gestützt auf polnisch und tschechisch war, der Sud (Linde 1807, Jungmann 1839), und auf den polnischen Met aus Mir (Mleczko). Das russische historische Wörterbuch stellt die Stelle aber zum Hopfenansatz.</note></item><item>Siedendes Wasser, mit dem der Hopfen zugegeben wird<note type="rationale">Bedeutung 2 desselben Wörterbuchartikels („Кипяток“) und Dal 1880 („кипяток, кипящая вода“). Für die Stelle beim Hopfen nennt das Wörterbuch diese Bedeutung nicht.</note></item></list></note>
+        <note type="interpretive_choice" target="#dom-001-orig" n="мѣрникъ" resp="#fyndling" subtype="lexical">Bottich: das Gefäß, in das der Met nach dem Kochen kommt und in dem er mit der Brotkante gärt. Die Rolle im Ablauf entscheidet; dieselbe Übersetzung in allen Einträgen des Abschnitts.<list type="alternatives"><item>ein Maßgefäß<note type="rationale">Das slowakische merník ist bei Kott ein Hohlmaß (měřice), das Wort gehört zu мѣра. Ein Gefäß mit festem Inhalt kann zugleich der Bottich sein; für die Übersetzung trägt die Funktion.</note></item></list></note>
+        <note type="interpretive_choice" target="#dom-001-orig" n="а какъ соймется медъ киснути гораздо" resp="#fyndling" subtype="lexical">„Sobald der Met tüchtig zu gären anfängt“. Dal führt соймать als östliche Form von снимать und erklärt „сняться сделать что, вост.“ als „обязаться, подрядиться, взяться“, sich daranmachen, etwas zu tun (Tolkovyj slovar', 2. Aufl., Bd. 4, 1882, S. 251, https://ru.wikisource.org/wiki/ТСД2/Снимать). Mit dem Infinitiv „киснути“ heißt das: Der Met macht sich ans Gären, gemeint ist der Eintritt der Gärung; „гораздо“ heißt tüchtig. Dann kommt er sofort in die Fässer.<list type="alternatives"><item>„wenn der Met gut durchgegoren ist“<note type="rationale">Liegt dem Ergebnis nach nahe, weil der Met danach nicht sauer werden soll, passt aber weder zur Verbform noch zu Dals Bedeutung. Dann käme der Met erst nach der Hauptgärung ins Fass.</note></item></list></note>
+        <note type="interpretive_choice" target="#dom-001-orig" n="припечи у печи" resp="#fyndling" subtype="lexical">Am Ofen anbacken. Das tschechische připéci heißt bei Kott anbacken, daneben anwärmen (přihříti); der Ort „у печи“, am Ofen, nicht im Ofen, passt zu beidem.<list type="alternatives"><item>am Ofen nur anwärmen<note type="rationale">Die zweite Bedeutung des Nachbarworts. Der Text sagt nicht, wie lange oder wie stark; eine Bräunung verlangt er nicht.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

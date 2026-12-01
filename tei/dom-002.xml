@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weißer Met aus reinem Honigseim</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-01">2026-12-01</date>
+        <idno type="url">https://fyndling.de/rezepte/dom-002/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/dom-002</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Домострой, по рукописямъ Императорской Публичной Библіотеки, hg. V. Jakovlev (St. Petersburg 1867), „Наказъ о всякихъ медахъ…“, S. 164-168 (zehn Einträge, dom-001 bis dom-010)</title>
+          <date notBefore="1600" notAfter="1699">17. Jh. (Ed. 1867)</date>
+          <idno type="URI">https://archive.org/details/domostroporukop00biblgoog</idno>
+          <note>Transkription: fyndling.de, am Scan der Ausgabe Jakovlev (St. Petersburg 1867)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="und">Russisch des 16./17. Jahrhunderts (Moskauer Hauswirtschaftstext, Handschrift 17. Jh.), ediert 1867 in vorrevolutionärer Orthographie; Maße Pud, Wedro, Griwenka; patoka = Honigseim</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="dom-002">
+        <head>Weißer Met aus reinem Honigseim</head>
+        <div type="original" xml:id="dom-002-orig" xml:lang="und" corresp="#dom-002-trans">
+          <p>Наказъ о бѣломъ меду.
+Бѣлой медъ сытити [Anm.: 11) Ibid. = ставити.]: сицево выбирати патока бѣлая чистая, да убити патока мутовкою гораздо, чтобъ не было кусья медоваго [Anm.: 12) Ibid. въ патокѣ той.]
+мѣлкаго; а взяти медъ [Anm.: 1) Ibid. = та патока.] въ четверо разсытить водою [Anm.: 2) Ibid. лѣте.] теплой, а вару положити на всякой пудъ по мѣрѣ [Anm.: 3) Ibid. = по четверти.] хмѣлю; да съ дрожжами наквасити; а какъ медъ киснетъ, ино дрожжи сымати съ меду ситомъ до чиста, а какъ поспѣетъ, такъ и сливати [Anm.: 4) Ibid. медъ.] въ бочки: -</p>
+        </div>
+        <div type="translation" xml:id="dom-002-trans" xml:lang="de" corresp="#dom-002-orig">
+          <p>Anweisung über den weißen Met. Weißen Met ansetzen: Dazu weißen, reinen Honigseim auswählen und den Seim mit dem Quirl tüchtig schlagen, damit keine kleinen Honigklümpchen bleiben.</p>
+          <p>Den Honig vierfach mit warmem Wasser lösen und Hopfenansatz dazugeben, auf jedes Pud ein Maß Hopfen. Mit Hefe anstellen. Wenn der Met gärt, die Hefe mit dem Sieb sauber vom Met abnehmen. Und wenn er fertig ist, in die Fässer abfüllen.</p>
+          <p>Die zweite Handschrift. Statt warmem Wasser verlangt sie wohl lauwarmes (лѣте теплой). Statt einem Maß Hopfen je Pud nennt sie je ein Viertel (по четверти), ohne zu sagen, wovon.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="honey" orig="патока бѣлая чистая" commodity="wikidata:Q10987" source="#fyndling-ingredient-registry">Honigseim, weiß und rein</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="водою" commodity="wikidata:Q283" source="#fyndling-ingredient-registry">Wasser, warm (vierfach)</ingredient>
+            </item>
+            <item>
+              <ingredient orig="хмѣлю">Hopfen, als Hopfenansatz (ein Maß je Pud)</ingredient>
+            </item>
+            <item>
+              <ingredient orig="дрожжами">Hefe</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#dom-002-trans" resp="#fyndling">Was ist das? Ein Met aus weißem, reinem Seim. Der Seim wird geschlagen, bis er keine Klümpchen mehr hat, in warmem Wasser gelöst und mit einem Hopfenansatz versetzt, der nach dem Hopfen bemessen ist. Dann wird mit Hefe angestellt, die Hefe während der Gärung mit dem Sieb abgenommen und der fertige Met in Fässer gefüllt. Gekocht wird der Honig nicht: Anders als der vorangehende gekochte Met wird er nur gelöst.
+
+Vierfach. An „въ четверо“ hängt die Stärke. Wörtlich heißt es „vierfach“, und so steht es im Text. Wir lesen einen Teil Honig auf vier Teile Wasser; ebenso möglich sind vier Teile im Ganzen, also ein Teil Honig auf drei Teile Wasser. Ob nach Raum oder nach Gewicht gemessen wird, sagt der Eintrag nicht. Ein polnisches Hausbuch derselben Zeit löst den Seim „w miar trzy“, in drei Maß, und zählt dabei nach Knapski 1643 die Teile Wasser (Alter Gewürzmet); für das Russische ist das ein Nachbar, kein Beleg. Das historische Wörterbuch des Russischen erklärt вчетверо nur als „vierfach“ und entscheidet die Frage nicht. Die folgenden Einträge steigern das Zahlwort auf fünffach und sechsfach.
+
+Der Hopfenansatz. „вару положити“ heißt: вар hineingeben. Das Slovar' russkogo jazyka XI-XVII vv. erklärt вар in diesem Abschnitt der Hausordnung als „Закваска из хмеля“, einen Ansatz aus Hopfen zum Bereiten von Getränken; die Überschrift des Abschnitts kündigt eigens an, wie man „варъ варити“, den Ansatz bereitet. Das verwandte polnische und tschechische war heißt bei Linde 1807 und Jungmann 1839 der Sud; für das Russische trägt das Wörterbuch. Bemessen wird der Ansatz nach dem Hopfen, ein Maß auf jedes Pud, gemeint ist wohl jedes Pud Seim. Wie er entsteht, wie viel davon in den Met kommt und wie groß das Maß ist, sagt der Eintrag nicht.
+
+Warm, lauwarm. Der Text löst den Seim in warmem Wasser. Die zweite Handschrift setzt лѣте davor. Im Buch steht dasselbe Wort beim folgenden Met im Haupttext („лѣть тепло“), und beim einfachen Met ersetzt es das „чють“, kaum, der anderen Handschrift: Es mindert die Wärme, gemeint ist wohl lauwarm. Grade nennt keiner der Texte.
+
+Hefe und Sieb. „а какъ медъ киснетъ, ино дрожжи сымати съ меду ситомъ до чиста“: Während der Met gärt, wird die Hefe mit dem Sieb abgenommen, bis er sauber ist, also was obenauf treibt. Wann er fertig ist, misst der Text nicht in Tagen: „а какъ поспѣетъ“, wenn er fertig ist, kommt er in die Fässer.
+
+Für Metmacher: die Zahlen
+
+Modellrechnung, keine Messung: gerechnet mit Literaturwerten für Honig, nicht an einem angesetzten Met.
+
+| Lesart | Zucker | SG (OG) | °Oe | °Brix | Alkohol bis trocken |
+|---|---|---|---|---|---|
+| „въ четверо“ als ein Teil Honig auf vier Teile Wasser | 210-228 g/l | 1,081-1,088 | 81-88 | 19,6-21,2 | 12,5-13,6 % |
+| „въ четверо“ als vier Teile insgesamt (ein Teil Honig auf drei Teile Wasser) | 263-286 g/l | 1,102-1,110 | 102-110 | 24,1-26,0 | 15,6-17,0 % |
+
+„Alkohol bis trocken“ gilt, wenn aller Zucker vergärt. Liegt der Wert über dem, was die Hefe verträgt, hört die Gärung früher auf, und der Met bleibt süß.
+
+Annahmen: das Verhältnis aus dem Text, Honig und Wasser im selben Hohlmaß gemessen, Seim wie Honig gerechnet, kein Einkochen, weil der Text nur löst. Nicht eingerechnet ist der Hopfenansatz, dessen Menge der Text nicht nennt und der den Most verdünnt; der echte Most ist also eher schwächer als die Rechnung.
+
+Praxis. Heutige Hinweise, nicht im Text: Ein ungekochter Honigmost bringt eigene Hefen und Keime mit; eine reichlich zugesetzte Met- oder Weinhefe setzt sich am sichersten durch. Den Hopfenansatz ersetzt man heute meist durch einen Hopfensud aus Dolden oder Pellets in wenig Wasser, abgekühlt zugegeben; die Hopfenmenge legt man selbst fest, weil das Maß unbekannt ist. Ein gärender Met baut im verschlossenen Fass Druck auf; verschlossen wird erst, wenn er ruht.</note>
+        <note type="gloss" target="#dom-002-orig" n="патока" resp="#fyndling">Honigseim, der reine, flüssige Honig. Jungmann (Tschechisch, 1837) erklärt das verwandte patoky als „klarer Honig“, Knapski (Polnisch, 1643) patoka als „Treść miodu“, das Beste vom Honig. Hier soll er weiß und rein sein.</note>
+        <note type="gloss" target="#dom-002-orig" n="сытити" resp="#fyndling">Den Met ansetzen, eigentlich den Honig in Wasser lösen; dasselbe Wort steckt in „разсытить водою“, mit Wasser lösen. Linde (Polnisch, 1807) erklärt das verwandte rozsycić als „Honig zu Meth machen, den Honig zerlassen“; die zweite Handschrift schreibt im ersten Satz „ставити“, ansetzen.</note>
+        <note type="gloss" target="#dom-002-orig" n="мутовкою" resp="#fyndling">Mit dem Quirl, einem Rührholz. Ein russisches Wörterbuchzeugnis fehlt; Jungmann führt das verwandte tschechische mútew als Rührstab und Stößel, mit dem man Wein oder Gehacktes umrührt.</note>
+        <note type="gloss" target="#dom-002-orig" n="пудъ, мѣра" resp="#fyndling">Nach dem Slovar' russkogo jazyka XI-XVII vv. (Bd. 21, s. v. пудъ) hatte das Pud 40 große Griwenki und wog im 16. und 17. Jahrhundert etwa 16 kg, örtlich verschieden; Doursther 1840 gibt für das Petersburger Gesetzesgewicht vierzig Pfund oder 16,38 kg. Wie groß ein „Maß“ Hopfen ist, sagt der Text nicht. Das „Viertel“ der zweiten Handschrift (четверть) ist bei Doursther zugleich ein eigenes Getreidemaß, die Tschetwert zu rund 210 Litern; welches gemeint ist, bleibt offen.</note>
+        <note type="gloss" target="#dom-002-orig" n="дрожжами наквасити" resp="#fyndling">Mit Hefe anstellen, also die Gärung in Gang setzen. Linde erklärt das verwandte polnische nakwasić als „säuern, einsäuern“; beim Bier gebraucht das Hausbuch Mleczko kwasić neben frischer Hefe und Schaum für das Gären. Die Hefe, die während der Gärung mit dem Sieb abgenommen wird, ist die obenauf treibende.</note>
+        <note type="interpretive_choice" target="#dom-002-orig" n="въ четверо разсытить водою" resp="#fyndling" subtype="contextual">Ein Teil Honig auf vier Teile Wasser. Wörtlich steht „vierfach mit Wasser lösen“, und so bleibt es im Text; das Zahlwort steht beim Wasser. Nachbarbeleg, nicht russisch: Das polnische Hausbuch Mleczko löst den Seim „w miar trzy“, und Knapski 1643 zählt beim trójnik die Teile Wasser (mle-002). Ob Raum oder Gewicht gemessen wird, sagt der Text nicht. Das Slovar' russkogo jazyka XI-XVII vv. (Bd. 3, s. v. вчетверо) erklärt das Wort nur als „vierfach“ und „in vier Teile“ und entscheidet die Frage nicht.<list type="alternatives"><item>Vier Teile insgesamt, also ein Teil Honig auf drei Teile Wasser<note type="rationale">Sprachlich ebenso möglich; der Met wird dann stärker. Kein russischer Beleg entscheidet zwischen beiden Lesarten.</note></item></list></note>
+        <note type="interpretive_choice" target="#dom-002-orig" n="вару" resp="#fyndling" subtype="lexical">Hopfenansatz, ein Ansatz aus Hopfen für Getränke. So erklärt das Slovar' russkogo jazyka XI-XVII vv. (Bd. 2, s. v. варъ, Bedeutung 5: „Закваска из хмеля (для приготовления напитков)“) und belegt es mit dem gekochten Met dieses Abschnitts der Hausordnung („положыти в тот мед вару, всякой пуд по полумѣрѣ хмелю“) sowie mit einer zweiten Quelle des 16./17. Jahrhunderts („приложи вару хмелеваго мало“), https://archive.org/details/B-001-004-150. Die Abschnittsüberschrift „варъ варити“ zeigt, dass der Ansatz eigens bereitet wurde; wie, sagt die Hausordnung nicht. Hier wird der Honig nicht gekocht; der Ansatz kommt in den gelösten Seim, angestellt wird danach mit Hefe.<list type="alternatives"><item>Hopfensud, der Hopfen gesondert in Wasser ausgekocht<note type="rationale">Gestützt auf polnisch und tschechisch war, der Sud (Linde 1807, Jungmann 1839), und auf den polnischen Met aus Mir (Mleczko). Das russische historische Wörterbuch stellt die Stelle aber zum Hopfenansatz.</note></item><item>Siedendes Wasser, mit dem der Hopfen zugegeben wird<note type="rationale">Bedeutung 2 desselben Wörterbuchartikels („Кипяток“) und Dal 1880 („кипяток, кипящая вода“). Für die Stelle beim Hopfen nennt das Wörterbuch diese Bedeutung nicht.</note></item></list></note>
+        <note type="interpretive_choice" target="#dom-002-orig" n="взяти медъ" resp="#fyndling" subtype="contextual">Den Honig, genauer den eben geschlagenen Seim. Die zweite Handschrift schreibt hier „та патока“, jenen Seim; Met heißt die Flüssigkeit erst, wenn sie gärt („а какъ медъ киснетъ“).<list type="alternatives"><item>Den Met<note type="rationale">Vor dem Lösen gibt es noch keinen Met; медъ bedeutet beides, der Satz verlangt hier den Honig.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
