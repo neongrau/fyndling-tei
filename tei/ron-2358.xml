@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fünferlei bunter Gallert im Becher</title>
+        <author>
+          <persName ref="https://d-nb.info/gnd/11980851X http://www.wikidata.org/entity/Q110432034">Frantz de Rontzier</persName>
+        </author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-04">2026-12-04</date>
+        <idno type="url">https://fyndling.de/rezepte/ron-2358/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/ron-2358</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Kunstbuch Von mancherley Essen, Gesotten, Gebraten, Posteten, von Hirschen, Vogelen, Wildtprat, vnd andern Schawessen, so auff Fürstlichen, vnd andern Pancketen zuzurichten gehörich</title>
+          <date when="1598">1598</date>
+          <idno type="URI">https://iiif.onb.ac.at/presentation/ABO/Z180803003/resource/NNNNNNNN.txt</idno>
+          <note>Eigene Transkription nach den Seitenscans der Österreichischen Nationalbibliothek (Alt Prunk *44.S.114), an den Scans korrigiert</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (braunschweigische Druckersprache, 16. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="ron-2358">
+        <head>Fünferlei bunter Gallert im Becher</head>
+        <div type="original" xml:id="ron-2358-orig" xml:lang="de-x-fnhd" corresp="#ron-2358-trans">
+          <p>Mann nimbt zu einem jeden Gallert Gewuͤrtz/ Beſtandt vnnd Zucker/ vnnd macht fuͤnfferley Gallert / einen jeden in einem beſundern Topffe/ etc. 1. Roten Gallert mit Mandeln. 2. Weiſſen Gallert mit Mandelen. 3. Gelben Gallert mit Mandelen. 4. Blancken. 5. Gruͤnen von Fenchel vnnd Peterſilgen / gibt ſie zuſamen in einen Becher oder ander Form / ſetzet ſie eine nacht in einen Keller das ſie kalt werden / Man kan auch wol eine bruͤh darzu machen / etc.</p>
+        </div>
+        <div type="translation" xml:id="ron-2358-trans" xml:lang="de" corresp="#ron-2358-orig">
+          <p>Zu jedem Gallert Gewürz, Hausenblase und Zucker nehmen und fünferlei Gallert machen, jeden in einem eigenen Topf.</p>
+          <p>Erstens roten Gallert mit Mandeln. Zweitens weißen Gallert mit Mandeln. Drittens gelben Gallert mit Mandeln. Viertens blanken Gallert. Fünftens grünen von Fenchel und Petersilie.</p>
+          <p>Die Gallerte zusammen in einen Becher oder eine andere Form geben und eine Nacht in einen Keller stellen, damit sie kalt werden. Man kann auch eine Brühe dazu machen.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="spice" orig="Gewuͤrtz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz</ingredient>
+            </item>
+            <item>
+              <ingredient en="isinglass" orig="Beſtandt" commodity="wikidata:Q1255331" source="#fyndling-ingredient-name">Hausenblase</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="Zucker" commodity="wikidata:Q57656231" source="#corema-ingredient-index">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient en="almond" orig="Mandeln" commodity="wikidata:Q184357" source="#corema-ingredient-index">Mandeln</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Fenchel">Fenchelgrün, frisch</ingredient>
+            </item>
+            <item>
+              <ingredient en="parsley" orig="Peterſilgen" commodity="wikidata:Q25284" source="#corema-ingredient-index">Petersilie</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#ron-2358-trans" resp="#fyndling">Welches Gericht ist das? Fünf gezuckerte Gallerte mit Hausenblase, jeder im eigenen Topf angesetzt: rot, weiß und gelb mit Mandeln, ein blanker, also heller und klarer, ohne Mandeln und ein grüner von Fenchel und Petersilie. Im Becher oder einer anderen Form kommen sie zusammen und werden über Nacht im Keller kalt und fest. Am nächsten kommt heute ein mehrfarbiges Schichtgelee.
+
+Wie kommen die Farben in den Becher? Der Text sagt nur „gibt ſie zuſamen in einen Becher“. Für Schichten: Die Gallerte werden erst im Keller kalt, kommen also warm in den Becher; gießt man alle zugleich ein, laufen die Farben ineinander. Rontzier beschreibt den bunten Gallert im Gallertkapitel genau so, eine Farbe nach der anderen, die nächste erst, wenn die vorige fest ist (Bunter Schichtgallert in Scheiben). Für Stücke: Staindl lässt drei Mandelgallerte getrennt fest werden, schneidet sie und legt sie bunt auf die Schüssel (Dreifarbige Mandelgallerte). Offen bleibt, was Rontzier hier meint; die Nacht im Keller spricht eher für Schichten.
+
+Flüssigkeit und Mandeln. Eine Flüssigkeit nennt das Rezept nicht; im Gallertkapitel sind es Wein und Wasser. Wie die Mandeln in den Gallert kommen, steht hier ebenfalls nicht. In Rontziers Mandelgallert werden sie klein gestoßen und mit Wasser und Wein, in dem Zimt gesotten ist, durch ein Haartuch gestrichen (Mandelgallerte mit Zimt); das gibt die milchige Grundlage.
+
+Die Farben. Nur das Grün hat ein Farbmittel im Text, Fenchel und Petersilie. Den grünen Fenchelgallert macht Rontzier aus klein geschnittenem, gestoßenem und durchgestrichenem grünem Fenchel (ron-1281). Für Rot und Gelb nennt das Rezept nichts; im Gallertkapitel färbt er gelb mit Safran (ron-1278), rot mit Rotwein (ron-1283) oder Maulbeersaft (ron-1284). Das sind Möglichkeiten aus anderen Rezepten, keine Vorgaben dieses Rezepts.
+
+Die Brühe. „Man kan auch wol eine bruͤh darzu machen“ nennt keine Zutaten; was für eine Brühe gemeint ist, bleibt offen.
+
+Praxis. Hausenblase bindet erst, wenn sie in warmer Flüssigkeit gelöst ist, und stockt beim Abkühlen. Wer schichtet, lässt jede Lage kühl fest werden, bevor die nächste, nur noch lauwarm, daraufkommt. Danach eine Nacht kalt stellen. Mengen, Gewürze und Zeiten nennt der Text nicht.</note>
+        <note type="gloss" target="#ron-2358-orig" n="Blancken" resp="#fyndling">blank heißt hell, glänzend, weiß (Frühneuhochdeutsches Wörterbuch s. v. blank: ›blinkend, glänzend, hell, weiß‹; Adelung, Grammatisch-kritisches Wörterbuch, s. v. Blank: „Blanker Wein, weißer Wein“, vor allem niedersächsisch). Da der weiße Gallert schon mit Mandeln dasteht, ist der blanke ein heller, klarer Gallert ohne Mandeln. So macht Rontzier einen „blancken Gallert von Kaneil / Zucker vnd blancken Wein“ (ron-2354).</note>
+        <note type="interpretive_choice" target="#ron-2358-orig" n="Beſtandt" resp="#fyndling" subtype="lexical">Hausenblase als Geliermittel. Rontzier erklärt das Wort im Gallertkapitel selbst: „Gallertbruͤh von Wein / Waſſer / Beſtand / welches haußbletter genand wird“ (ron-1254); hûsenblâter ist ein alter Name der Hausenblase (Lexer, Mittelhochdeutsches Handwörterbuch, Bd. 1, Sp. 1401). Im Gruppenkopf des Gallertkapitels tauscht er Bestand gegen Kalbsfüße (ron-1266). Hier gehört er zu jedem der fünf Ansätze.<list type="alternatives"><item>Ein unbestimmter Zusatz, der den Gallert fest werden lässt (zu „beſtehen“, fest werden)<note type="rationale">Das Verb gebraucht Rontzier im Gallertkapitel („wenn er beſtehet“). Bestand führt er aber als eigene Zutat, die man schmilzt, gegen Kalbsfüße tauscht und als Hausblätter erklärt.</note></item></list></note>
+        <note type="interpretive_choice" target="#ron-2358-orig" n="gibt ſie zuſamen in einen Becher oder ander Form" resp="#fyndling" subtype="contextual">Schicht für Schicht: jeden Gallert warm eingießen und die nächste Farbe erst daraufgeben, wenn die vorige fest ist. So beschreibt Rontzier den bunten Gallert im Gallertkapitel: „Weñ ein farb beſtehet / gibt man ein ander ſtracks wider drauff“ (Bunter Schichtgallert in Scheiben). Dazu passt, dass die Gallerte erst im Keller „kalt werden“, also warm in den Becher kommen.<list type="alternatives"><item>Getrennt fest werden lassen, in Stücke schneiden und bunt in den Becher legen<note type="rationale">So verfährt Staindl mit seiner dreifarbigen Mandelgallerte (std-011). Bei Rontzier spricht die Nacht im Keller, „das ſie kalt werden“, eher für warm eingegossene Lagen.</note></item><item>Alle fünf zugleich eingießen<note type="rationale">Der Wortlaut „zuſamen“ ließe es zu, die Farben liefen dann aber ineinander; das widerspricht dem bunten Gallert der Überschrift.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

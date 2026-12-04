@@ -3,9 +3,10 @@
 Dieses Repositorium enthält Material zweier Herkünfte. Beide Ebenen sind in
 jeder Datei im `teiHeader` ausgewiesen.
 
-## 1. Transkriptionen - Dritte, Namensnennung erforderlich
+## 1. Transkriptionen - zwei Herkünfte
 
-Die historischen Texte stammen nicht von uns. Je nach Buch:
+**Übernommen (44 Sammlungen, 6756 Rezepte) - Namensnennung erforderlich.**
+Diese historischen Texte stammen nicht von uns. Je nach Buch:
 
 - **CoReMA - Cooking Recipes of the Middle Ages**, Helmut W. Klug (Hg.),
   Universität Graz - CC BY 4.0
@@ -18,9 +19,16 @@ Die historischen Texte stammen nicht von uns. Je nach Buch:
 Die genaue Quelle steht pro Datei als `<note>` im `sourceDesc`. Wer diese
 Texte weiterverwendet, muss die dort genannte Herkunft nennen.
 
+**Eigene Lesung (25 Sammlungen, 3821 Rezepte) - von Fyndling.de.** Bei
+diesen Sammlungen haben wir den Text selbst am Digitalisat erstellt
+(Texterkennung oder Lesung am Bild). Die Vorlage ist
+gemeinfrei; die Transkription steht unter derselben Lizenz wie unsere
+übrige Arbeit (Abschnitt 2, bzw. die Angabe in der Datei). Die `<note>` im
+`sourceDesc` nennt das Digitalisat, nach dem gelesen wurde.
+
 ## 0. Kurzfassung
 
-Der Bestand ist **gemischt lizenziert**. Für 10406 Rezepte gilt CC BY-SA 4.0,
+Der Bestand ist **gemischt lizenziert**. Für 10556 Rezepte gilt CC BY-SA 4.0,
 für 21 Rezepte aus Haus- und Arzneibuch (792) und Rheinfränkisches Kochbuch gilt CC BY-**NC**-SA 4.0 -
 diese sind nicht kommerziell nutzbar.
 

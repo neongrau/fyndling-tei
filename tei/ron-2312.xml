@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Störpastete mit Datteln</title>
+        <author>
+          <persName ref="https://d-nb.info/gnd/11980851X http://www.wikidata.org/entity/Q110432034">Frantz de Rontzier</persName>
+        </author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-04">2026-12-04</date>
+        <idno type="url">https://fyndling.de/rezepte/ron-2312/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/ron-2312</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Kunstbuch Von mancherley Essen, Gesotten, Gebraten, Posteten, von Hirschen, Vogelen, Wildtprat, vnd andern Schawessen, so auff Fürstlichen, vnd andern Pancketen zuzurichten gehörich</title>
+          <date when="1598">1598</date>
+          <idno type="URI">https://iiif.onb.ac.at/presentation/ABO/Z180803003/resource/NNNNNNNN.txt</idno>
+          <note>Eigene Transkription nach den Seitenscans der Österreichischen Nationalbibliothek (Alt Prunk *44.S.114), an den Scans korrigiert</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (braunschweigische Druckersprache, 16. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="ron-2312">
+        <head>Störpastete mit Datteln</head>
+        <div type="original" xml:id="ron-2312-orig" xml:lang="de-x-fnhd" corresp="#ron-2312-trans">
+          <p>Ein ſtuͤcke vom Stoͤhr legt man auff ein Blat / machts ab mit Muſcaten / zerſtoſſem Ingber / Pfeffer / Saltz / Dadtelen vnd Buttern / ſchlegt dan ein Blat daruͤber vnd leſts eine halbe ſtundt im Ofen ſtehen.</p>
+        </div>
+        <div type="translation" xml:id="ron-2312-trans" xml:lang="de" corresp="#ron-2312-orig">
+          <p>Ein Stück vom Stör auf ein Teigblatt legen und mit Muskatnuss, zerstoßenem Ingwer, Pfeffer, Salz, Datteln und Butter abmachen.</p>
+          <p>Dann ein zweites Teigblatt darüberschlagen und eine halbe Stunde im Ofen stehen lassen.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="ſtuͤcke vom Stoͤhr">Stör</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Blat">Teigblätter</ingredient>
+            </item>
+            <item>
+              <ingredient en="nutmeg" orig="Muſcaten" commodity="wikidata:Q83165" source="#corema-ingredient-index">Muskatnuss</ingredient>
+            </item>
+            <item>
+              <ingredient orig="zerſtoſſem Ingber">Ingwer, zerstoßen</ingredient>
+            </item>
+            <item>
+              <ingredient en="pepper" orig="Pfeffer" commodity="wikidata:Q3143131" source="#corema-ingredient-index">Pfeffer</ingredient>
+            </item>
+            <item>
+              <ingredient en="table salt" orig="Saltz" commodity="wikidata:Q11254" source="#corema-ingredient-index">Salz</ingredient>
+            </item>
+            <item>
+              <ingredient en="date" orig="Dadtelen" commodity="wikidata:Q1652093" source="#fyndling-ingredient-name">Datteln</ingredient>
+            </item>
+            <item>
+              <ingredient en="butter" orig="Buttern" commodity="wikidata:Q34172" source="#corema-ingredient-index">Butter</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#ron-2312-trans" resp="#fyndling">Welches Gericht ist das? Eine Störpastete in ihrer einfachsten Form: ein Stück Stör zwischen zwei Teigblättern, gewürzt mit Muskatnuss, Ingwer, Pfeffer und Salz, dazu Datteln und Butter, eine halbe Stunde im Ofen. Heute erinnert das an Fisch im Teigmantel.
+
+Was ist das „Blat“? Für ein Teigblatt: Das Rezept steht am Anfang der Störpasteten, das zweite Blatt wird „daruͤber“ geschlagen, und die kalten Forellen zwischen Teigblättern folgen derselben Formel mit fast denselben Gewürzen. Aichholzer 1999, S. 26, belegt plat als Teigblatt. Für eine Platte oder ein Blech: Rontzier legt auch Lachs und Kabeljau „auff ein Blat“; ein Wörterbuchbeleg für Blatt als Backblech fand sich nicht. Welchen Teig Rontzier nimmt, bleibt offen; Rumpolt führt den Stör nur als Überschrift „in Pasteten, warm oder kalt“ (rum-0877).
+
+Würzen und Butter. Die Gewürze kommen trocken auf den Fisch, die Butter darauf hält ihn unter dem Deckel saftig. Ob die Datteln ganz bleiben oder geschnitten werden, sagt der Text nicht; in Stör mit Datteln und Rosinen schneidet Rontzier sie klein. Mengen nennt er keine.
+
+Garen. „leſts eine halbe ſtundt im Ofen ſtehen“ ist die einzige Zeitangabe. Sie passt zu einem portionsgroßen Stück; ein dickes Stück braucht länger.
+
+Praxis. Ein Stück Stör auf eine ausgerollte Teigplatte legen, mit Muskatnuss, Ingwer, Pfeffer und Salz bestreuen, entsteinte, kleingeschnittene Datteln und Butterflocken darauf verteilen. Eine zweite Teigplatte darüberschlagen, die Ränder andrücken und eine halbe Stunde im Ofen backen, bis der Teig gebräunt und der Fisch gar ist. Die Zubereitungszeit von etwa einer Stunde ist eine Schätzung; der Text nennt nur die halbe Stunde im Ofen.</note>
+        <note type="interpretive_choice" target="#ron-2312-orig" n="Blat" resp="#fyndling" subtype="lexical">Teigblatt, ein ausgerollter Teigboden, auf dem der Stör liegt, und ein zweites als Deckel, das man „daruͤber“ schlägt. Dafür spricht der Ort: Das Rezept eröffnet bei Rontzier die Störpasteten. Fast dieselbe Formel steht bei den kalten Forellen zwischen Teigblättern: „legt ſie auff ein Bladt … deckt ſie mit einem andern Blat zu“, und bei den gespickten Hühnern mit Talg „legt ſie auff ein Blad“. Aichholzer 1999, S. 26, belegt plat als Teigblatt in den Wiener Kochbüchern des 15. Jahrhunderts.<list type="alternatives"><item>flache Platte oder Blech als Unterlage<note type="rationale">Rontzier legt auch Lachs und Kabeljau „auff ein Blat“. Ein Wörterbuchbeleg für Blatt als Backblech fand sich aber nicht, und ein zweites Blech, das man über den Fisch „schlägt“, passt schlechter als ein Teigdeckel.</note></item><item>Pflanzenblatt als Hülle<note type="rationale">Der Text nennt keine Pflanze; Laub nennt Rontzier sonst beim Namen, etwa Nuss-, Weinbeer- oder Erlenlaub (ron-2015).</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
