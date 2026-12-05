@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weichselmus mit Honig und Ingwer</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-009/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-009</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-009">
+        <head>Weichselmus mit Honig und Ingwer</head>
+        <div type="original" xml:id="sb2-009-orig" xml:lang="de-x-fnhd" corresp="#sb2-009-trans">
+          <p>∴ Genus von weichselen
+
+WIldu machen ein gut gemus von weich selen So tu si in ein hafen vnd secz auf ein glut wenn si nu sieden wirt So laz kalt werden vnd nichtz nicht dar an vnd streich durch ein tuch vnd tüs wider in den hafen vnd laz sieden vnd geus ein honig dar an vnd geüs ez dan in ein vässel vnd da weil es seudet so ruer ez pis es dick wirt Aus dem vasselein magstu es dan geben warmes oder kaltes wie du wild vnd wen du es aufrichtest ynngwer dar auf vnd versalcz sein nicht</p>
+        </div>
+        <div type="translation" xml:id="sb2-009-trans" xml:lang="de" corresp="#sb2-009-orig">
+          <p>Willst du ein gutes Mus von Weichseln machen, so gib sie in einen Topf und setze ihn auf eine Glut. Wenn sie nun zu sieden beginnen, so lass sie kalt werden, gib nichts daran und streiche sie durch ein Tuch und gib es wieder in den Topf.</p>
+          <p>Lass es sieden und gieße Honig daran, und gieße es dann in ein Gefäß, und solange es siedet, rühre es, bis es dick wird.</p>
+          <p>Aus dem Gefäßchen kannst du es dann warm oder kalt geben, wie du willst. Und wenn du es anrichtest, Ingwer darauf, und versalze es nicht.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="sour cherry" orig="weich selen" commodity="wikidata:Q68438267" source="#fyndling-ingredient-name">Weichseln (Sauerkirschen)</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="ein honig" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="ginger" orig="ynngwer" commodity="wikidata:Q15046077" source="#corema-ingredient-index">Ingwer, gemahlen</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-009-trans" resp="#fyndling">Was ist das? Ein Mus aus Sauerkirschen: Die Früchte werden ohne Zugabe aufgekocht, ausgekühlt durch ein Tuch gestrichen und mit Honig gesotten und gerührt, bis das Mus dick ist. Beim Anrichten kommt Ingwer darauf; gegessen wird es warm oder kalt. Mengen und Zeiten nennt der Text nicht.
+
+Nichts daran. Die Weichseln garen im eigenen Saft; gleich beginnende Weichselrezepte schreiben an dieser Stelle „gieß nichts daran“. Es genügt, dass sie zu sieden beginnen. Dann kühlen sie ab, damit man sie durch das Tuch streichen kann; Steine und Häute bleiben im Tuch. Ein Entsteinen vorher nennt der Text nicht.
+
+Wo wird dick gerührt? Nach dem Honig wird das Mus in ein Gefäß gegossen und gerührt, „da weil es seudet“, bis es dick wird. Ob das Gefäß selbst auf die Glut kommt oder ob das Mus darin gerührt wird, solange es noch heiß ist, sagt der Text nicht. Die verwandten Fassungen derselben Rezeptfamilie rühren es im Topf dick, geben geriebenes Brot dazu und füllen es erst dann um; Brot nennt dieser Text nicht. Das Zeichen für das Ende gibt er selbst: „pis es dick wirt“.
+
+Ingwer und Salz. Der Ingwer wird beim Anrichten daraufgegeben, nicht mitgekocht. „versalcz sein nicht“ ist eine verbreitete Schlusswendung der Kochbücher dieser Zeit; sie warnt vor zu viel Salz, sagt aber nicht, ob und wie viel gesalzen wird.
+
+Praxis. Ein Topf auf der Glut, ein sauberes Tuch zum Durchstreichen, ein Gefäß zum Anrichten. Die Honigmenge nennt der Text nicht. Das heiße Honigmus spritzt beim Rühren. Die Zubereitungszeit von etwa zwei Stunden ist eine Schätzung, der Text gibt keine Zeit an; den größten Teil nimmt das Auskühlen ein.</note>
+        <note type="gloss" target="#sb2-009-orig" n="Genus" resp="#fyndling">In der Überschrift hat der Schreiber beim m einen Schaft zu wenig gesetzt. Gemeint ist gemus, Mus, wie es im ersten Satz steht.</note>
+        <note type="gloss" target="#sb2-009-orig" n="vässel / vasselein" resp="#fyndling">Gefäß, Gefäßchen. Das Wort ist eine Verkleinerung von mittelhochdeutsch vaz, das jedes Gefäß bezeichnen kann; im selben Buch steht es auch für das Fässlein, in dem eine Weichselsalse aufbewahrt wird.</note>
+        <note type="interpretive_choice" target="#sb2-009-orig" n="vnd nichtz nicht dar an" resp="#fyndling" subtype="contextual">Nichts daran geben, also keine Flüssigkeit: Die Weichseln garen im eigenen Saft. Das Verb fehlt hier; die gleich beginnende Weichsel-Latwerge dieses Buchs schreibt „gevss nicht dar an“, die Weichsel-Latwerge des Klosterkochbuchs Rott am Inn (Clm 15632) „gewß nichtz dar an“, gieß nichts daran.<list type="alternatives"><item>Nach dem Abkühlen nichts weiter zugeben<note type="rationale">So liest es sich, weil die Wendung hier erst nach dem Abkühlen steht. Sachlich läuft es auf dasselbe hinaus: Vor dem Durchstreichen kommt nichts dazu.</note></item><item>Nichts soll an der Masse bleiben (Steine, Stiele)<note type="rationale">Würde zum Durchstreichen passen, aber die Parallelen haben an derselben Stelle „gieß“ und meinen damit ein Zugießen.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-009-orig" n="geüs ez dan in ein vässel vnd da weil es seudet so ruer ez" resp="#fyndling" subtype="contextual">Wörtlich: Das Mus wird nach dem Honig in ein Gefäß gegossen und dort gerührt, solange es siedet, bis es dick wird. Ob das Gefäß auf der Glut steht oder das Mus nur noch heiß ist, bleibt offen.<list type="alternatives"><item>Erst im Topf dick rühren, dann in das Gefäß gießen<note type="rationale">So halten es die verwandten Fassungen derselben Rezeptfamilie, die außerdem geriebenes Brot dazugeben. Der Wortlaut hier nennt das Umgießen vor dem Rühren.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

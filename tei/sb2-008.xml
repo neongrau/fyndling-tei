@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Latwerge aus Weintrauben</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-008/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-008</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-008">
+        <head>Latwerge aus Weintrauben</head>
+        <div type="original" xml:id="sb2-008-orig" xml:lang="de-x-fnhd" corresp="#sb2-008-trans">
+          <p>∴ Latwarÿ von weinpiren
+
+WIldu machen ein latwarÿ von wein= peren so prich die weinpir ab dem klainen vnd tü si in ein kessel vnd secz auf ein tri= fus vnd ein gute glut dar vnder vnd gewss dar nichs dar an vnd wen es sieden wirt So laz dann kalt werden vnd streich ez durch ein tuch vnd du es wider in den kessel vnd secz wider auf den tri= fus vnd sewd es wol vnd mit guten gewurcz stupp es wol ab vnd gews dan auf ein prot vnd laz dan also kalten vi tag vnd dar nach sneÿd es wÿe du wild klain oder groß vnd wirt gut</p>
+        </div>
+        <div type="translation" xml:id="sb2-008-trans" xml:lang="de" corresp="#sb2-008-orig">
+          <p>Willst du eine Latwerge aus Weinbeeren machen, so brich die Weinbeeren von den kleinen Stielen ab und tu sie in einen Kessel. Setze ihn auf einen Dreifuß, mit einer guten Glut darunter, und gieße nichts daran.</p>
+          <p>Wenn es zu sieden beginnt, so lass es dann kalt werden und streiche es durch ein Tuch. Tu es wieder in den Kessel, setze es wieder auf den Dreifuß und siede es gut. Bestäube es gut mit guten Gewürzen und gieße es dann auf ein Brett. Lass es dann so sechs Tage erkalten.</p>
+          <p>Danach schneide es, wie du willst, klein oder groß, und es wird gut.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="raisin" orig="weinpir" commodity="wikidata:Q13186" source="#fyndling-ingredient-context">Weintrauben, frisch</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="guten gewurcz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürze, gemahlen</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-008-trans" resp="#fyndling">Was ist das? Ein Mus aus frischen Weintrauben, das ohne Wasser, Honig oder Zucker eingekocht, mit Gewürzpulver bestreut und auf einem Brett sechs Tage lang erkaltet wird. Danach ist es fest genug, um es in kleine oder große Stücke zu schneiden.
+
+Frische Trauben. Die Beeren werden von den Stielen gebrochen, und es wird nichts dazugegossen. Trotzdem soll die Masse sieden. Das trägt nur der eigene Saft frischer Trauben. In den anderen Rezepten dieses Buches sind mit Weinbeeren Rosinen gemeint, hier nicht.
+
+Zweimal sieden. Beim ersten Mal nur, bis es zu sieden beginnt. Dann lässt man die Masse kalt werden und streicht sie durch ein Tuch, so bleiben Schalen und Kerne zurück, und niemand verbrüht sich beim Durchstreichen. Danach kommt sie wieder in den Kessel und soll gut sieden. Wie dick sie dabei werden soll, sagt der Text nicht. Die Festigkeit entsteht aus diesem Einkochen und den sechs Tagen auf dem Brett. Heute würde man so lange einkochen, bis ein Löffel am Kesselboden eine Spur zieht, die nur langsam zuläuft; das ist moderne Küchenpraxis, keine Angabe der Handschrift.
+
+Gewürz. stupp es wol ab heißt: mit Gewürzpulver bestreuen. Welche Gewürze, nennt der Text nicht.
+
+Brett. Die Handschrift schreibt prot, im übrigen Buch das Wort für Brot. Alle anderen Fassungen dieses Rezepts im Korpus haben an derselben Stelle das Brett, und das Gießen, Erkalten und Schneiden passt zu einem Brett. Wir übersetzen deshalb Brett.
+
+Praxis. Der Kessel steht auf dem Dreifuß über Glut, nicht über offener Flamme. Menge und Siededauer nennt der Text nicht, deshalb steht hier keine Zeitangabe. Während der sechs Tage die Masse abdecken, damit weder Insekten noch Staub daran kommen (heutiger Hinweis).</note>
+        <note type="gloss" target="#sb2-008-orig" n="latwarÿ" resp="#fyndling">Latwerge: ein durch Einkochen eingedickter Fruchtbrei. Hier wird er so fest, dass man ihn schneiden kann.</note>
+        <note type="gloss" target="#sb2-008-orig" n="stupp es wol ab" resp="#fyndling">Bestäube es gut: die Masse mit Gewürzpulver bestreuen. Welche Gewürze, nennt der Text nicht.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#stupp"/></note>
+        <note type="gloss" target="#sb2-008-orig" n="vi tag" resp="#fyndling">Römisch VI, also sechs Tage. Andere Fassungen desselben Rezepts schreiben „sechs tag“.</note>
+        <note type="interpretive_choice" target="#sb2-008-orig" n="weinpir / weinpiren" resp="#fyndling" subtype="contextual">Frische Weintrauben. Die Beeren werden von den Stielen gebrochen, und ohne jede Flüssigkeit soll die Masse sieden; das trägt nur der Saft frischer Trauben.<list type="alternatives"><item>Rosinen<note type="rationale">So sind Weinbeeren in den übrigen Rezepten dieses Buches gemeint. Rosinen würden ohne Flüssigkeit aber nicht sieden, sondern anbrennen.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-008-orig" n="ab dem klainen" resp="#fyndling" subtype="philological" cert="unknown">Von den kleinen Stielen, also vom Stielgerüst der Traube. Die Handschrift schreibt deutlich „klainen“. Die übrigen Fassungen des Rezepts im Korpus brechen die Beeren an derselben Stelle vom Kamm, dem Stielgerüst: „ab dem kammen“ (ri15632-043), „ab dem chempten“ (mon-035), „von den kempte“ (std-234). Ein Substantiv „das Kleine“ ist im Frühneuhochdeutschen Wörterbuch nur als Kleinfleisch oder Sand belegt, nicht für Trauben.<list type="alternatives"><item>Verschreibung für „kammen“ (Kamm, Stielgerüst)<note type="rationale">Würde zu allen Parallelen passen und ergibt dieselbe Bedeutung; die Handschrift selbst hat aber „klainen“, deshalb bleibt die Übersetzung beim Wortlaut.</note></item><item>Von den kleinen Beeren<note type="rationale">Grammatisch möglich, ergibt mit „abbrechen“ aber keinen Arbeitsschritt.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-008-orig" n="auf ein prot" resp="#fyndling" subtype="lexical" cert="unknown">Auf ein Brett. Alle anderen Fassungen des Rezepts haben an dieser Stelle „pret“, „predt“ oder „prett“, und Gießen, sechs Tage Erkalten und Schneiden passen zu einem Brett. Eine Form „prot“ für Brett ist in Schmellers Bayerischem Wörterbuch nicht belegt.<list type="alternatives"><item>Auf ein Brot<note type="rationale">So heißt „prot“ sonst in diesem Buch (geribens prot). Heißes Traubenmus sechs Tage lang auf einem Brot erkalten zu lassen und dann zu schneiden, wäre aber ohne Parallele.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-008-orig" n="sewd es wol" resp="#fyndling" subtype="contextual">Gut sieden, ohne Angabe, wie dick die Masse werden soll. Die Schnittfestigkeit entsteht aus diesem Einkochen zusammen mit den sechs Tagen Erkalten auf dem Brett.<list type="alternatives"><item>Bis zu einer bestimmten Dicke einkochen, etwa bis ein Löffel eine Spur am Kesselboden zieht<note type="rationale">Heutige Küchenpraxis für Fruchtpasten; der Text nennt kein solches Zeichen.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

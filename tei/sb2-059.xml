@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rehbraten aus Fisch am Spieß</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-059/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-059</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-059">
+        <head>Rehbraten aus Fisch am Spieß</head>
+        <div type="original" xml:id="sb2-059-orig" xml:lang="de-x-fnhd" corresp="#sb2-059-trans">
+          <p>Ein pachens von vischem
+
+WIldu guet pach= en visch machen So müstu haben hecten sleÿnn oder kärphen vnd den Swaÿs von den vischen müsdu han vnd das gibst du dann fuer einen Rech pratten vnd mit güttem gewuercz scholt du ez ab machen vnd auch müskat müst du dacrzẅ han den hack nicht ze klain So wert daz ge= muess guet vnd rain vnd gar wol gesmach vnd wann es nun gehacket ist so maches als an der gestalt Alzs ein Rechpraten ist Wie du es wilt gross oder klain vnd den praten scholtu winden vmb den spis So pist du dez praten freÿ vnd gewiss vnd leg in dann in ein chessel vnd lass in sÿeden wann er nu halber gesoten ist oder halbenbeg So pist du des praten gebbis So nÿmb in aus dem chessel vnd lass in kalt werden vnd pestechk mit ganczen neglein vnd wann man essen wil So schol mon in am erst pratten an die stat schon das er also haÿsser auff den tisch choem So ist er dann wol gestalt etc.</p>
+        </div>
+        <div type="translation" xml:id="sb2-059-trans" xml:lang="de" corresp="#sb2-059-orig">
+          <p>Ein Gebackenes von Fischen: Willst du guten gebackenen Fisch machen, so musst du Hecht, Schleie oder Karpfen haben, und das Blut von den Fischen musst du haben, und das gibst du dann für einen Rehbraten aus.</p>
+          <p>Mit gutem Gewürz sollst du es fertig würzen, und auch Muskat musst du dazu haben. Den Fisch hacke nicht zu klein, so wird das Mus gut und rein und sehr wohlschmeckend.</p>
+          <p>Und wenn es nun gehackt ist, so mach es in der Gestalt, wie ein Rehbraten ist, so groß oder klein, wie du willst. Und den Braten sollst du um den Spieß winden, so bist du des Bratens frei und sicher.</p>
+          <p>Und leg ihn dann in einen Kessel und lass ihn sieden. Wenn er nun halb gesotten ist oder halbwegs, so bist du des Bratens gewiss. So nimm ihn aus dem Kessel und lass ihn kalt werden und bespicke ihn mit ganzen Nelken.</p>
+          <p>Und wenn man essen will, so soll man ihn erst braten, sogleich und schön, damit er so heiß auf den Tisch kommt. So ist er dann wohlgestaltet.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="hecten sleÿnn oder kärphen">Hecht, Schleie oder Karpfen</ingredient>
+            </item>
+            <item>
+              <ingredient en="blood" orig="den Swaÿs von den vischen" commodity="wikidata:Q494268" source="#fyndling-ingredient-context">Fischblut</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="güttem gewuercz" commodity="wikidata:Q42527" source="#fyndling-ingredient-name">Gewürz</ingredient>
+            </item>
+            <item>
+              <ingredient en="nutmeg" orig="müskat" commodity="wikidata:Q83165" source="#fyndling-ingredient-registry">Muskatnuss</ingredient>
+            </item>
+            <item>
+              <ingredient en="clove" orig="ganczen neglein" commodity="wikidata:Q15622897" source="#fyndling-ingredient-name">Gewürznelken, ganz</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-059-trans" resp="#fyndling">Was ist das? Ein Täuschgericht: Gehackter Fisch, Hecht, Schleie oder Karpfen, wird in die Gestalt eines Rehbratens gebracht und als solcher ausgegeben. Dazu gehört das Blut der Fische; wozu es dient, sagt der Text nicht.
+
+Die Masse. Der Fisch soll nicht zu klein gehackt werden, dann wird das „Mus“ gut. Ein Bindemittel nennt der Text nicht, anders als verwandte Fassungen, die geriebenes Brot darunter geben (mon-267, b4-003). Gewürzt wird mit „gutem Gewürz“ und Muskat; welche Gewürze sonst gemeint sind, bleibt offen.
+
+Spieß und Kessel. Die geformte Masse wird um einen Spieß gewunden und so in den Kessel gelegt. Sie siedet nur halb gar, dann kommt sie heraus und wird kalt. Das Vorsieden festigt die Form, im kalten Zustand lassen sich die ganzen Nelken einstecken.
+
+Zuletzt braten. Gebraten wird erst, wenn man essen will, damit der Braten heiß auf den Tisch kommt. Wie und wie lange, sagt der Text nicht; der Spieß, um den die Masse gewunden ist, legt das Braten am Spieß nahe.
+
+Praxis. Zeiten und Mengen nennt die Handschrift nicht. Der halb gare Fisch muss bis zum Braten kühl stehen und dann vollständig durchgebraten werden.</note>
+        <note type="gloss" target="#sb2-059-orig" n="pachens" resp="#fyndling">„Gebackenes“. Die Überschrift nennt das Gericht so, die Anweisung lässt den Braten aber sieden und zuletzt braten. Das Kochbuch des Meisters Hans überschreibt denselben Text ebenso mit „zue pachen“ (mha-255).</note>
+        <note type="gloss" target="#sb2-059-orig" n="Swaÿs" resp="#fyndling">„Schweiß“ heißt hier Blut, wie in der Jägersprache das Blut des Wilds. Gemeint ist das Blut der Fische. Wozu es dient, sagt der Text nicht.</note>
+        <note type="gloss" target="#sb2-059-orig" n="ab machen" resp="#fyndling">Ein Gericht „abmachen“ heißt, es abschließend zubereiten; mit Gewürz also: fertig würzen.</note>
+        <note type="gloss" target="#sb2-059-orig" n="gemuess" resp="#fyndling">„Mus“ meint hier die gehackte Fischmasse, aus der der Braten geformt wird.</note>
+        <note type="interpretive_choice" target="#sb2-059-orig" n="Rech pratten / Rechpraten" resp="#fyndling" subtype="lexical">Rehbraten (mittelhochdeutsch rêch = Reh). Die Handschrift schreibt beide Male Rech- ohne t, und das Gericht soll in der Gestalt eines Bratens erscheinen; so liest auch der frühere Fisch-Rehbraten derselben Handschrift (sb2-038).<list type="alternatives"><item>„ein rechter Braten“, also ein richtiger Fleischbraten<note type="rationale">Die Parallelfassung bei Meister Hans hat an der ersten Stelle „rechts geprattens“ (mha-255). Hier stehen aber beide Male die Formen mit Rech-.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#rech"/></note>
+        <note type="interpretive_choice" target="#sb2-059-orig" n="müskat" resp="#fyndling" subtype="lexical">Muskatnuss. Die Wörterbücher führen muskat als Muskatnuss (BMZ, FWB), und der Text nennt weder ein Schneiden noch eine Zahl, die in dieser Handschrift sonst auf die Muskatblüte weisen. Meister Hans liest im selben Text ebenfalls Muskatnuss (mha-255).<list type="alternatives"><item>Muskatblüte (Macis)<note type="rationale">In den übrigen Rezepten dieses Buchs, in denen Muskat geschnitten oder gezählt wird, ist die Muskatblüte gemeint (sb2-017, sb2-036). Hier fehlt dieser Hinweis.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-059-orig" n="an die stat schon" resp="#fyndling" subtype="lexical">„sogleich und schön“: an der stat heißt im Mittelhochdeutschen auf der Stelle, sogleich (Lexer), schon ist das Adverb „schön“. Gebraten wird erst unmittelbar vor dem Essen, damit der Braten heiß auf den Tisch kommt.<list type="alternatives"><item>„an Ort und Stelle“<note type="rationale">stat ist auch der Ort. Der Zusammenhang „damit er so heiß auf den Tisch kommt“ zielt aber auf die Zeit, nicht auf den Platz.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#schon"/></note>
+      </div>
+    </back>
+  </text>
+</TEI>

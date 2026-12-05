@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gesüffer aus Lebzelten zum gepressten Fisch</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-040/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-040</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-040">
+        <head>Gesüffer aus Lebzelten zum gepressten Fisch</head>
+        <div type="original" xml:id="sb2-040-orig" xml:lang="de-x-fnhd" corresp="#sb2-040-trans">
+          <p>Ein guecz geSuefer
+
+Czẅ einem gesuffer waz du dar czü müst hann daz get von lecelten dar Manndel weinper die nÿmm ingefueg vnd die weinper swaiss schonn dar an Daz schol man ab machen schonn daz ez denn lewten wol gewall vnd nemb einn rainss tüch da pind er denn visch einn Wil er dÿe press gancz han So schol er dÿe haut vom der sleim schonn streichen dar an da vonn wirt sÿ gar wol stan daz du der press nicht enhast So scholtu seÿ legen auff ein tisch vnd leg dar auff alzs swaer alzs daz tüch müg tragen dez nÿm dir guetten met wer sÿ kocht sÿ wirt güt etc.</p>
+        </div>
+        <div type="translation" xml:id="sb2-040-trans" xml:lang="de" corresp="#sb2-040-orig">
+          <p>Was du zu einem Gesüffer haben musst, das kommt von Lebzelten, dazu Mandeln und Rosinen. Die nimm in passendem Maß, und die Rosinen schwitze schön daran. Das soll man schön fertig zubereiten, dass es den Leuten wohl gefalle.</p>
+          <p>Und man nehme ein reines Tuch, darin binde er den Fisch ein. Will er die Presse ganz haben, so soll er die Haut sauber vom Schleim streichen. Davon wird sie sehr gut stehen.</p>
+          <p>Hast du die Presse nicht, so sollst du sie auf einen Tisch legen und so viel Schweres darauflegen, wie das Tuch tragen kann.</p>
+          <p>Dazu nimm dir guten Met. Wer sie kocht - sie wird gut. Und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="fish" orig="visch" commodity="wikidata:Q600396" source="#corema-ingredient-index">Fisch</ingredient>
+            </item>
+            <item>
+              <ingredient en="gingerbread for sauce" orig="lecelten" commodity="wikidata:Q1468150" source="#fyndling-ingredient-name">Lebzelten (Lebkuchen)</ingredient>
+            </item>
+            <item>
+              <ingredient en="almond" orig="Manndel" commodity="wikidata:Q184357" source="#corema-ingredient-index">Mandeln</ingredient>
+            </item>
+            <item>
+              <ingredient en="raisin" orig="weinper" commodity="wikidata:Q13186" source="#fyndling-ingredient-context">Rosinen</ingredient>
+            </item>
+            <item>
+              <ingredient orig="met">Met</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-040-trans" resp="#fyndling">Was ist das? Ein gepresster Fisch mit einer Beigabe aus Lebzelten, Mandeln und Rosinen, die der Text „Gesüffer“ nennt. Erhalten ist nur die zweite Hälfte des Verfahrens: die Beigabe, das Einbinden des Fisches ins Tuch und das Pressen.
+
+Was fehlt. Der Text sagt „den Fisch“, als wäre er schon vorbereitet. Wie er gegart, entgrätet und zusammengelegt wird, steht nicht da. In den vollständigen Fassungen im Korpus (mha-236, mha-038, b4-190) wird der Fisch gesotten, von den Gräten gelöst und mit Hausenblase gebunden, bevor er ins Tuch kommt; das ist Ergänzung aus den Parallelen, nicht dieser Text.
+
+Das Gesüffer. Lebzelten, Mandeln und Rosinen, die Rosinen „schwitzen“ darin. Eine Flüssigkeit nennt der Text nicht, auch nicht, ob die Lebzelten gerieben oder geröstet werden. Die Beigabe soll so fertig gemacht werden, „dass es den Leuten wohl gefalle“; das ist das einzige Zeichen für das Ende.
+
+Die Presse. Das Tuch hält den Fisch zusammen. Die Haut wird vorher sauber abgestrichen, damit die Presse „sehr gut steht“, also zusammenhält. Ohne Pressgerät kommt der eingebundene Fisch auf einen Tisch und wird beschwert, aber nur so schwer, wie das Tuch tragen kann: Es soll nicht reißen.
+
+Der Met. „Nimm dir guten Met“ steht ohne Arbeitsschritt da. Dass der Fisch darin gekocht wird, sagt der Text nicht; die verwandten Fassungen haben an dieser Stelle die Redensart „nimm dir guten Mut“.
+
+Praxis. Wer das Gericht nachkochen will, braucht für Garen und Binden eine der vollständigen Fassungen. Gegarter, gepresster Fisch gehört bis zum Essen an einen kühlen Ort. Eine Zubereitungszeit gibt der Text nicht, und weil Garen und Pressdauer fehlen, lässt sie sich nicht schätzen.</note>
+        <note type="gloss" target="#sb2-040-orig" n="Gesüffer" resp="#fyndling">Von „saufen, schlürfen“ gebildet; das Grimmsche Wörterbuch kennt „Gesüff“ als Getränk. Hier heißt so die Beigabe aus Lebzelten, Mandeln und Rosinen zum Fisch. Welche Flüssigkeit sie hat, sagt der Text nicht.</note>
+        <note type="gloss" target="#sb2-040-orig" n="Lebzelten" resp="#fyndling">Lebkuchen, ein flacher Honigkuchen. Das Frühneuhochdeutsche Wörterbuch erklärt lebzelte als ›Lebkuchen, Honigkuchen‹.</note>
+        <note type="gloss" target="#sb2-040-orig" n="Presse" resp="#fyndling">Das Wort steht zweimal. Zuerst meint es das Gericht selbst, den im Tuch gepressten Fisch („will er die Presse ganz haben“), danach das Pressgerät, das man durch einen Tisch und Gewichte ersetzen kann („hast du die Presse nicht“).</note>
+        <note type="interpretive_choice" target="#sb2-040-orig" n="ingefueg" resp="#fyndling" subtype="lexical">„in gefüege“, in passendem Maß: die Zutaten so nehmen, wie es passt. Lexer erklärt gevüege als ›angemessen, passend‹, das Buch von guter Speise hat „man neme gefüege hechede“ im selben Sinn.<list type="alternatives"><item>Ingwer als weitere Zutat<note type="rationale">Die Schwesterhandschrift in Pannonhalma liest an dieser Stelle „Ingebir“. In dieser Handschrift steht deutlich „ingefueg“, und eine dritte Fassung hat „nym sein gefür“, also ebenfalls ein Maßwort.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-040-orig" n="swaiss" resp="#fyndling" subtype="lexical">schwitzen lassen, die Rosinen in der Beigabe ziehen lassen, bis sie Saft geben. Althochdeutsch sweizen heißt ›schmoren, dünsten‹ (Splett); so auch „swaissen“ im folgenden Rezept dieser Handschrift.<list type="alternatives"><item>rösten, heiß machen<note type="rationale">Lexer kennt sweizen transitiv auch so. Ein Fett zum Rösten nennt der Text nicht.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-040-orig" n="vom der sleim" resp="#fyndling" subtype="philological" cert="unknown">Schleim: die Haut sauber vom Schleim streichen, damit sie glatt anliegt und die Presse hält. So steht das Wort da, und zwei Schwesterhandschriften schreiben „von dem schleim“.<list type="alternatives"><item>Schleie: „die Haut von der Schleie streichen“<note type="rationale">Der weibliche Artikel „der“ passt zu Schleie, nicht zu Schleim. Die Wolfenbütteler Fassung derselben Fischpresse (Cod. Guelf. 16.3 Aug. 4°) schreibt „hawt von slein strichen“ und nennt Schleien als besten Fisch dafür, ebenso Meister Hans (mha-038). In dieser Handschrift heißt die Schleie an anderer Stelle „sleÿnn“.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-040-orig" n="guetten met" resp="#fyndling" subtype="philological" cert="unknown">Met, wie geschrieben: „Dazu nimm dir guten Met.“ Wofür, sagt der Text nicht; vom Kochen des Fisches im Met steht nichts da.<list type="alternatives"><item>„guten Mut“: nimm dir guten Mut, wer sie kocht, sie wird gut<note type="rationale">Die Schwesterhandschriften und die Wolfenbütteler Fassung haben an dieser Stelle die Redensart „nim dir guoten muot“, die sich auf „gut“ reimt. Dann wäre „met“ hier ein Schreibfehler. In dieser Handschrift steht aber deutlich „met“.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

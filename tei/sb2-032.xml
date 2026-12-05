@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Karfreitagssuppe aus Mandeln und Wein</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-032/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-032</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-032">
+        <head>Karfreitagssuppe aus Mandeln und Wein</head>
+        <div type="original" xml:id="sb2-032-orig" xml:lang="de-x-fnhd" corresp="#sb2-032-trans">
+          <p>∴ Charfreÿtag ein suppen an dem tag
+
+WIldu machen ein gutte prue von mandel vnd von wein so stoss den mandel klain vnd streich in durch mit dem wein vnd tu ÿmber dar ein vnd ein durren visch prue auch ein winczgis dar vnder ob du der visch prue nicht hiest so geuss ein winczigs wasser dar vnder vnd mach es gel alz du es anrichtest so sneÿd gepat semel dar ein wurfflot vnd solt geben an dem Charfreÿtag fur ein suppen oder wan du wild</p>
+        </div>
+        <div type="translation" xml:id="sb2-032-trans" xml:lang="de" corresp="#sb2-032-orig">
+          <p>Willst du eine gute Brühe aus Mandeln und aus Wein machen, so stoße die Mandeln klein und streiche sie mit dem Wein durch. Gib Ingwer hinein und auch ein klein wenig Brühe von dürrem Fisch darunter. Hast du die Fischbrühe nicht, so gieße ein klein wenig Wasser darunter, und mach es gelb.</p>
+          <p>Wenn du es anrichtest, so schneide geröstete Semmel würfelig hinein. Du sollst es am Karfreitag als Suppe geben oder wann du willst.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="almond" orig="mandel" commodity="wikidata:Q184357" source="#corema-ingredient-index">Mandeln</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="ginger" orig="ÿmber" commodity="wikidata:Q15046077" source="#fyndling-ingredient-registry">Ingwer</ingredient>
+            </item>
+            <item>
+              <ingredient en="fish stock" orig="ein durren visch prue" commodity="wikidata:Q5454675" source="#fyndling-ingredient-context">Brühe von getrocknetem Fisch (Stockfisch)</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="winczigs wasser" commodity="wikidata:Q283" source="#fyndling-ingredient-registry">Wasser (wenn keine Fischbrühe da ist)</ingredient>
+            </item>
+            <item>
+              <ingredient orig="gepat semel">Semmel, geröstet, in Würfeln</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-032-trans" resp="#fyndling">Was ist das? Eine Suppe aus Mandeln und Wein für den Karfreitag. Die gestoßenen Mandeln werden mit Wein durchgestrichen, so entsteht eine Mandel-Wein-Milch. Ingwer würzt sie, ein klein wenig Brühe von getrocknetem Fisch oder ersatzweise Wasser verdünnt sie, gelbe Farbe und geröstete Semmelwürfel kommen beim Anrichten dazu.
+
+Durchstreichen. Der Text sagt nur „streich in durch mit dem wein“. Eine andere Fassung desselben Rezepts nennt dafür ein Tuch.
+
+Die gelbe Farbe. Ein Mittel nennt der Text nicht. In derselben Handschrift wird ein anderes Gericht ausdrücklich mit Safran gelb gemacht; für diese Suppe bleibt das eine Annahme.
+
+Warm oder kalt? Einen Garschritt nennt der Text nicht, ob die Brühe erhitzt wird, bleibt offen. Wer sie heute warm anrichtet, trifft eine eigene Entscheidung.
+
+Mengen. Der Text nennt keine Mengen. Nur Fischbrühe und Wasser sollen „ein winczigs“ sein, ein klein wenig: Die Suppe bleibt eine Mandel-Wein-Brühe.
+
+Praxis. Mandeln im Mörser fein stoßen, nach und nach Wein dazugeben und durch ein Tuch drücken. Ingwer und wenig Fischbrühe oder Wasser einrühren und die Brühe gelb machen. Die Semmel am Feuer rösten, würfeln und beim Anrichten hineingeben. Die Zubereitungszeit von etwa 30 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#sb2-032-orig" n="ÿmber" resp="#fyndling">Ingwer. Andere Fassungen desselben Rezepts schreiben an dieser Stelle ausdrücklich „Ingwer“.</note>
+        <note type="gloss" target="#sb2-032-orig" n="gepat semel … wurfflot" resp="#fyndling">Gebähte, also am Feuer geröstete Semmel, würfelig geschnitten. Bähen heißt Brot rösten, würfeleht heißt würfelförmig.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#semel"/></note>
+        <note type="interpretive_choice" target="#sb2-032-orig" n="durren visch prue" resp="#fyndling" subtype="lexical">Brühe von dürrem, also getrocknetem Fisch wie Stockfisch. Eine andere Fassung desselben Rezepts schreibt „prue von den durren vischenn“, und die Fassung im Mondseer Kochbuch wird ebenso als getrocknete Fischbrühe gelesen.<list type="alternatives"><item>Eingekochte, konzentrierte Fischbrühe<note type="rationale">So liest die Fassung im Regensburger Kochbuch (Cgm 5919) das Wort. „Dürr“ heißt aber trocken, und die Wendung „von den dürren Fischen“ in der Parallele spricht für getrockneten Fisch.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-032-orig" n="mach es gel" resp="#fyndling" subtype="contextual">Die Brühe gelb machen, ohne dass der Text ein Mittel nennt. Deshalb steht kein Farbmittel in der Zutatenliste.<list type="alternatives"><item>Mit Safran färben<note type="rationale">In derselben Handschrift heißt es bei einem anderen Gericht „saffrian Wann da wirt ez gel“. Für diese Suppe nennt weder diese Handschrift noch eine der Parallelen ein Mittel.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

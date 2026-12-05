@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kroseier mit Petersilien-Dotterfüllung</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-033/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-033</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-033">
+        <head>Kroseier mit Petersilien-Dotterfüllung</head>
+        <div type="original" xml:id="sb2-033-orig" xml:lang="de-x-fnhd" corresp="#sb2-033-trans">
+          <p>Chrus aÿr WIldu machen krus aÿr So seud dir aÿr daz di tutter waich werdent vnd moch dan ein sawblocz lochel oben in dein spicz vnd tu den tutter her aus vnd das daz weis in der schal pleib vnd hack petersil klain vnd den reib in einen reibscherben vnd reib die tutter dar vnder vnd tu ein smalcz in ein pfann vnd rür es dan durch ein ander pis es sein genug gebingt vnd mach es nicht ze hertt ob dem fewr vnd full es wider in die schal hin ein vnd sewd es in einer guten fleisch prue ob es war ein vastag so sewd si in wasser vnd laz hertt sieden vnd schel si dan scon Also mach sy in einer gütten prue vnd röst sÿ wol in smalcz also ganncz vnd gib sÿ dann hin denn herren</p>
+        </div>
+        <div type="translation" xml:id="sb2-033-trans" xml:lang="de" corresp="#sb2-033-orig">
+          <p>Kroseier. Willst du Kroseier machen, so siede dir Eier, sodass die Dotter weich werden. Mach dann ein rundes Löchlein oben in die Spitze und nimm den Dotter heraus, sodass das Weiße in der Schale bleibt.</p>
+          <p>Hacke Petersilie klein und reibe sie in einer Reibschale, und reibe die Dotter darunter. Gib Schmalz in eine Pfanne und rühre es dann durcheinander, bis es genug hat, und mach es über dem Feuer nicht zu hart.</p>
+          <p>Fülle es wieder in die Schale hinein und siede es in einer guten Fleischbrühe. Wäre es ein Fasttag, so siede sie in Wasser und lass sie hart sieden, und schäle sie dann sauber.</p>
+          <p>So bereite sie in einer guten Brühe zu und röste sie gut in Schmalz, und zwar ganz, und gib sie dann den Herren.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="chicken egg" orig="aÿr" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Eier</ingredient>
+            </item>
+            <item>
+              <ingredient en="parsley" orig="petersil" commodity="wikidata:Q25284" source="#corema-ingredient-index">Petersilie</ingredient>
+            </item>
+            <item>
+              <ingredient en="animal fat" orig="smalcz" commodity="wikidata:Q1423543" source="#fyndling-ingredient-context">Schmalz</ingredient>
+            </item>
+            <item>
+              <ingredient en="meat stock" orig="einer guten fleisch prue" commodity="wikidata:Q67860017" source="#corema-ingredient-index">Fleischbrühe</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-033-trans" resp="#fyndling">Was ist das? Gefüllte Eier in der Schale: Die Eier werden so gesotten, dass die Dotter weich bleiben, durch ein rundes Löchlein in der Spitze geleert, die Dotter mit geriebener Petersilie in Schmalz gerührt und in die Schale zurückgefüllt. Dann werden die Eier noch einmal gesotten, geschält, in Brühe zubereitet und ganz in Schmalz geröstet.
+
+Das Löchlein. Das Weiße soll in der Schale bleiben, nur der weiche Dotter kommt heraus. Wie das Loch beim zweiten Sieden verschlossen bleibt, sagt der Text nicht. Heute würde man die Eier aufrecht und sachte sieden lassen, das ist ein moderner Behelf, keine Anweisung der Handschrift.
+
+Bis es genug hat. In der Pfanne wird die Dottermasse durcheinandergerührt, bis sie gar genug ist, aber „nicht ze hertt“: Sie muss sich noch in die Schale zurückfüllen lassen.
+
+Brühe und Schmalz. Hier folgen Zubereiten in guter Brühe und Rösten in Schmalz aufeinander. Die verwandte Fassung m5919-027 bietet das Rösten als zweite Möglichkeit an; wer nachkocht, kann beides tun oder eines wählen.
+
+Praxis. Die Zubereitungszeit von etwa 60 Minuten ist eine Schätzung, der Text gibt keine Zeit an. Geschälte, feuchte Eier spritzen in heißem Schmalz; vorher gut abtropfen lassen.</note>
+        <note type="gloss" target="#sb2-033-orig" n="Chrus aÿr / krus aÿr" resp="#fyndling">Kroseier, Name einer Familie von Eiergerichten, bei denen die Eimasse bearbeitet und in die Schale zurückgefüllt wird. Die Salzburger Handschrift schreibt chrus und krus, die verwandten Fassungen kroß (m5919-027) und chros (mon-109). Woher der Name kommt, ist offen.</note>
+        <note type="gloss" target="#sb2-033-orig" n="reibscherben" resp="#fyndling">Reibschale. Das Grimmsche Wörterbuch führt reibscherbe „wie reibeschale“ unter den Küchengeräten, neben dem Mörser.</note>
+        <note type="gloss" target="#sb2-033-orig" n="scon" resp="#fyndling">Sauber, ordentlich, nicht „schön“: „schäle sie sauber“.</note>
+        <note type="interpretive_choice" target="#sb2-033-orig" n="sawblocz lochel" resp="#fyndling" subtype="lexical">Ein rundes Löchlein. Das Wort gehört zu mhd. schîbeleht „scheibenförmig, rund“ (Lexer). Die verwandten Fassungen schreiben an derselben Stelle „ain scheiblat loch“ (m5919-027) und „ein scheiblichs lochelein“ (koe-033); die Salzburger Schreibung sawblocz ist eine entstellte Form desselben Wortes.<list type="alternatives"><item>Ein sauberes Löchlein (zu sûber)<note type="rationale">Lautlich naheliegend, erklärt aber die Endung -blocz nicht, und keine Parallelfassung hat an dieser Stelle ein Wort für „sauber“.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-033-orig" n="pis es sein genug gebingt" resp="#fyndling" subtype="lexical">Bis es genug hat: gebingt steht für gewinnt (b für w), die Wendung sein genug gewinnen heißt „genug davon bekommen“. So lautet die Stelle in m5919-027: „pis es sein gnug gewint“. Gemeint ist, dass die Dottermasse im Schmalz gar genug ist; der folgende Satz begrenzt das: nicht zu hart.<list type="alternatives"><item>Bis es genug gebunden hat<note type="rationale">Sachlich ähnlich, aber kein Wort für „binden“ steht da; die Parallelen haben alle das Verb gewinnen.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-033-orig" n="laz hertt sieden vnd schel si dan scon" resp="#fyndling" subtype="contextual">Hartsieden und Schälen gelten für alle gefüllten Eier, gleich ob in Brühe oder am Fasttag in Wasser gesotten; danach folgen Brühe und Rösten.<list type="alternatives"><item>Hartsieden und Schälen gehören nur zur Fasttag-Fassung<note type="rationale">Die Sätze sind nur mit „und“ gereiht. Weil aber auch die Fleischbrühe-Fassung danach geschält und geröstet werden muss, gilt der Satz eher für beide Fälle.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-033-orig" n="vnd röst sÿ wol in smalcz also ganncz" resp="#fyndling" subtype="contextual">Die Salzburger Fassung reiht beides: in guter Brühe zubereiten und die ganzen Eier gut in Schmalz rösten. Der Text wird so übersetzt, wie er dasteht.<list type="alternatives"><item>Rösten als zweite Möglichkeit statt der Brühe<note type="rationale">So in m5919-027: „vnd gib es also hin weg vnd auch magstu sy gancz wol rosten In ainem smalcz“. Die Salzburger Handschrift hat an dieser Stelle aber nur „vnd“.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

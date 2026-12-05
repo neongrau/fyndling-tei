@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Blancmanger von Huhn und Hecht</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-020/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-020</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-020">
+        <head>Blancmanger von Huhn und Hecht</head>
+        <div type="original" xml:id="sb2-020-orig" xml:lang="de-x-fnhd" corresp="#sb2-020-trans">
+          <p>∴ Plamantschir
+
+WIldu machen plamantschir so nÿm alte hunr vnd die seud vnd nÿmb daz praet von den prusten vnd hack es klain vnd nÿmb ein dickke mandl milch vnd leg daz praet dar ein vnd gar ein winczigs Reisch dar vnder vnd tu es in ein schone pfann vnd zukkeres genug vnd tu ein hulczein loffel dar ein vnd gar ein gucz sweines smalcz vnd secz auf ein gute glutt vnd ruee es daz es klares vnd weisses pleib Also magstu aucht plamatschir von guten hechtten vnd die sew in wasser vnd tü di graet aus vnd hackk daz praet klain vnd tues in ein dichke mandl milch vnd zukkers genug dar ein vnd auch gutten putter vnd tues in ein schone pfan vnd secz auf ein gute gluett vnd ruer es daz es also klares vnd weisses pleib vnd versalcz nicht so ist ez gut</p>
+        </div>
+        <div type="translation" xml:id="sb2-020-trans" xml:lang="de" corresp="#sb2-020-orig">
+          <p>Willst du Blancmanger machen, so nimm alte Hühner und siede sie. Nimm das Fleisch von den Brüsten und hacke es klein. Nimm eine dicke Mandelmilch, lege das Fleisch hinein und ganz wenig Reis darunter. Gib es in eine saubere Pfanne und genug Zucker, gib einen hölzernen Löffel hinein und ein recht gutes Schweineschmalz. Setze es auf eine gute Glut und rühre es, damit es klar und weiß bleibt.</p>
+          <p>So kannst du auch Blancmanger von guten Hechten machen. Siede sie in Wasser, nimm die Gräten heraus und hacke das Fleisch klein. Gib es in eine dicke Mandelmilch, dazu genug Zucker und auch gute Butter. Gib es in eine saubere Pfanne, setze es auf eine gute Glut und rühre es, damit es ebenso klar und weiß bleibt. Versalze es nicht, so ist es gut.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="alte hunr">Alte Hühner (Suppenhühner)</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="wasser" commodity="wikidata:Q283" source="#corema-ingredient-index">Wasser</ingredient>
+            </item>
+            <item>
+              <ingredient en="almond milk" orig="ein dickke mandl milch" commodity="wikidata:Q975953" source="#fyndling-ingredient-name">Mandelmilch, dick</ingredient>
+            </item>
+            <item>
+              <ingredient orig="winczigs Reisch">Reis, ganz wenig</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="zukkeres genug" commodity="wikidata:Q57656231" source="#fyndling-ingredient-registry">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient en="lard" orig="gucz sweines smalcz" commodity="wikidata:Q72827" source="#fyndling-ingredient-name">Schweineschmalz</ingredient>
+            </item>
+            <item>
+              <ingredient en="northern pike" orig="guten hechtten" commodity="wikidata:Q83363026" source="#fyndling-ingredient-registry">Hecht</ingredient>
+            </item>
+            <item>
+              <ingredient en="butter" orig="gutten putter" commodity="wikidata:Q34172" source="#corema-ingredient-index">Butter</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-020-trans" resp="#fyndling">Was ist das? Ein Blancmanger, also ein weißes Gericht: gehacktes Fleisch in dicker Mandelmilch, mit Zucker und Fett auf der Glut gerührt. Das Rezept gibt zwei Fassungen, zuerst mit Hühnerbrust und Schweineschmalz, dann mit Hecht und Butter.
+
+Das Fleisch. Die alten Hühner werden gesotten, verwendet wird nur das Brustfleisch, klein gehackt. Was mit dem übrigen Fleisch und der Brühe geschieht, sagt der Text nicht. Der Hecht wird in Wasser gesotten und von den Gräten befreit; die Gräten sorgfältig auslesen, bevor gehackt wird.
+
+Der Reis. Der Text will nur „gar ein winczigs“, also ganz wenig, und nur in der Hühnerfassung. Ob ganze Körner oder gemahlener Reis gemeint ist und ob er vorher gekocht wird, sagt er nicht. Die verwandten Blancmanger im Buch von guter Speise und in der Berliner Handschrift binden mit Reismehl; Fassungen mit ganzem Reis, etwa im toskanischen Libro della cocina, kochen ihn vorher.
+
+Löffel und Glut. Der hölzerne Löffel kommt in die Pfanne, gerührt wird auf „einer guten Glut“. Das einzige Zeichen, das der Text nennt, ist das Ziel: Die Masse soll „klar und weiß“ bleiben. Wann das Gericht fertig ist, sagt er nicht.
+
+Praxis. Mengen nennt der Text nicht, außer „genug“ Zucker und ganz wenig Reis; beim Hecht warnt er davor, zu versalzen. Die Zubereitungszeit von etwa zweieinhalb Stunden ist eine Schätzung, der Text gibt keine Zeit an. Sie gilt für die Fassung mit alten Hühnern; die Hechtfassung braucht das lange Sieden nicht.</note>
+        <note type="gloss" target="#sb2-020-orig" n="Plamantschir" resp="#fyndling">Blancmanger, im Mittelhochdeutschen blâmensier, aus französisch blanc manger, „weiße Speise“: ein Gericht von Geflügel oder Fisch mit weißer Mandelmilch. Mehr zum Gericht auf der Seite Blancmanger.</note>
+        <note type="gloss" target="#sb2-020-orig" n="praet" resp="#fyndling">Das Fleisch, mittelhochdeutsch brât „Fleisch, Weichteile“. Gemeint ist hier das gesottene Brustfleisch der Hühner und das Fleisch des Hechts, kein rohes Brät.</note>
+        <note type="interpretive_choice" target="#sb2-020-orig" n="gar ein winczigs Reisch" resp="#fyndling" subtype="contextual">„Ganz wenig Reis“, wörtlich nach dem Text; ob ganze Körner oder gemahlen, bleibt offen. Der fast gleichlautende Text im Mondseer Kochbuch (mon-245) hat ebenfalls „reisch“.<list type="alternatives"><item>Reismehl<note type="rationale">Die verwandten Blancmanger im Buch von guter Speise (bgs-076, „ris mele“) und in der Berliner Handschrift (b4-134, „reyzz mel“) binden mit Reismehl. Der Wortlaut hier nennt nur Reis.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-020-orig" n="gar ein gucz sweines smalcz" resp="#fyndling" subtype="lexical">„Ein recht gutes Schweineschmalz“: gar steigert, gucz ist „gutes“. Eine Menge nennt der Text nicht.<list type="alternatives"><item>„ein wenig gutes Schweineschmalz“<note type="rationale">So steht es im Mondseer Kochbuch (mon-245, „ein wenigs guecz“). Hier steht aber deutlich gar, nicht wenigs; die Mondseer Menge wird nicht übernommen.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rebhuhnwurst mit Mandelsalse</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-026/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-026</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-026">
+        <head>Rebhuhnwurst mit Mandelsalse</head>
+        <div type="original" xml:id="sb2-026-orig" xml:lang="de-x-fnhd" corresp="#sb2-026-trans">
+          <p>∴Wurst von Rephunern
+
+WIldu machen gut wurst von rephuner so nÿm Rephuhn vnd sweines praet vnd loz daz praet schon ab den Rephuhn vnd habstu des sweines praet nicht / So nÿm kelberans an die stat vnd hack klain durch ein ander vnd sneÿd grü spechk auch dar vnder wurfflot vnd tu auch kumy dar vnder vnd wil du sÿ rotleichen haben so sneÿd muskat dar vnder vnd nÿm dan ein sweinens smalcz dar ? an vnd fuls dar ein vnd prat si schon vnd mach dar czw ein Salsen vnd mandel vnd mit wein vnd von ÿmber vnd gib es daz hin</p>
+        </div>
+        <div type="translation" xml:id="sb2-026-trans" xml:lang="de" corresp="#sb2-026-orig">
+          <p>Willst du eine gute Wurst von Rebhühnern machen, so nimm Rebhühner und Schweinefleisch und löse das Fleisch sauber von den Rebhühnern ab. Hast du das Schweinefleisch nicht, so nimm Kalbfleisch an seine Stelle und hacke es klein durcheinander. Schneide auch frischen Speck in Würfeln darunter und gib auch Kümmel darunter. Willst du sie rötlich haben, so schneide Muskatblüte darunter. Nimm dann einen Schweinsdarm und Schweineschmalz, fülle die Masse hinein und brate sie gründlich.</p>
+          <p>Mach dazu eine Salse von Mandeln, mit Wein und von Ingwer, und gib es dann hin.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="partridge" orig="Rephuhn" commodity="wikidata:Q26106" source="#fyndling-ingredient-name">Rebhühner</ingredient>
+            </item>
+            <item>
+              <ingredient en="pork" orig="sweines praet" commodity="wikidata:Q191768" source="#fyndling-ingredient-context">Schweinefleisch, roh</ingredient>
+            </item>
+            <item>
+              <ingredient orig="grü spechk">Speck, frisch und ungeräuchert</ingredient>
+            </item>
+            <item>
+              <ingredient en="caraway" orig="kumy" commodity="wikidata:Q22978145" source="#corema-ingredient-index">Kümmel</ingredient>
+            </item>
+            <item>
+              <ingredient en="mace" orig="muskat" commodity="wikidata:Q1882876" source="#fyndling-ingredient-context">Muskatblüte (Macis), nach Wunsch</ingredient>
+            </item>
+            <item>
+              <ingredient en="lard" orig="sweinens smalcz" commodity="wikidata:Q72827" source="#corema-ingredient-index">Schweineschmalz</ingredient>
+            </item>
+            <item>
+              <ingredient en="almond" orig="mandel" commodity="wikidata:Q184357" source="#corema-ingredient-index">Mandeln</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="ginger" orig="ÿmber" commodity="wikidata:Q15046077" source="#fyndling-ingredient-registry">Ingwer</ingredient>
+            </item>
+            <item>
+              <ingredient en="hog casing" orig="dar ?">Schweinsdarm</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-026-trans" resp="#fyndling">Was ist das? Eine Bratwurst aus dem abgelösten Fleisch von Rebhühnern und rohem Schweinefleisch, ersatzweise Kalbfleisch, mit Würfeln von frischem Speck, Kümmel und, wenn sie rötlich werden soll, Muskatblüte. Dazu kommt eine Salse aus Mandeln, Wein und Ingwer.
+
+Die Masse. Das Fleisch wird von Hand klein gehackt und durcheinandergearbeitet, der Speck kommt in Würfeln dazu und bleibt in der Masse sichtbar. Mengenverhältnisse nennt der Text nicht.
+
+Darm und Schmalz. Hier ist die Handschrift verderbt: Sie schreibt „sweinens smalcz dar“, setzt einen Buchstaben an und bricht ab. Alle Parallelfassungen nehmen an dieser Stelle einen Schweinsdarm, in den die Masse gefüllt wird, und die Pariser Fassung nennt Darm und Schmalz nebeneinander. Die Übersetzung folgt ihnen. Ob das Schmalz in die Masse oder zum Braten gehört, sagt keine Fassung.
+
+Braten. „Prat si schon“ heißt gründlich braten; ob in der Pfanne oder auf dem Rost, sagt der Text nicht. Eine rohe Masse aus Geflügel und Schwein muss ganz durchgebraten sein.
+
+Die Salse. Genannt sind nur Mandeln, Wein und Ingwer; wie sie verarbeitet werden, steht nicht da. Ob die Mandeln gestoßen und mit dem Wein angemacht werden und ob die Salse warm oder kalt kommt, bleibt offen.
+
+Praxis. Die Zubereitungszeit von etwa zwei Stunden ist eine Schätzung, der Text gibt keine Zeit an: Ablösen des Rebhuhnfleischs, Hacken von Hand, Füllen, Braten und die Salse.</note>
+        <note type="gloss" target="#sb2-026-orig" n="praet" resp="#fyndling">Brät: das rohe Fleisch des Tiers, nicht ein Braten. Es wird vom Rebhuhn abgelöst und gehackt.</note>
+        <note type="gloss" target="#sb2-026-orig" n="kelberans" resp="#fyndling">Kälbernes, also Kalbfleisch; im Oberdeutschen als Wort für Kalbfleisch belegt.</note>
+        <note type="gloss" target="#sb2-026-orig" n="grü spechk" resp="#fyndling">Grüner Speck: frischer, ungeräucherter Speck.</note>
+        <note type="gloss" target="#sb2-026-orig" n="Salsen" resp="#fyndling">Salse: eine kalte oder warme Tunke zum Fleisch, hier aus Mandeln, Wein und Ingwer.</note>
+        <note type="interpretive_choice" target="#sb2-026-orig" n="dar ? an" resp="#fyndling" subtype="philological" cert="unknown">„darm“: Gemeint ist ein Schweinsdarm, in den die Masse gefüllt wird. Alle Parallelen nennen ihn: das Regensburger Kochbuch (m5919-095) „einen sweinen darme vnd full dar ein“, die Pariser Fassung „einen schweinen darmm vnd sch malcz vnd fuls dar eyn“, dazu die Wolfenbütteler und die Erlanger Fassung. Die Pariser Fassung hat Darm und Schmalz nebeneinander; hier ist beim Abschreiben wohl „darm vnd“ verrutscht, sodass „sweinens smalcz dar-“ übrig blieb. Galka 2019, Kommentar zu Er2 Nr. 130, S. 179 f., liest ebenfalls Schweinedarm.<list type="alternatives"><item>„daran“: So steht es dem Bild nach da. Nach „dar“ setzt der Schreiber einen Buchstaben an, der eher wie ein v als wie ein m aussieht, bricht ab und schreibt „an“ weiter. So gelesen nimmt man Schweineschmalz „daran“, und die Hülle bleibt ungenannt.<note type="rationale">Am Bild (fol. 325r) ist kein m zu erkennen. Ohne Hülle hat „fülle es hinein“ aber kein Ziel, und alle Parallelen haben den Darm; deshalb folgt die Übersetzung den Parallelen.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-026-orig" n="vnd mandel" resp="#fyndling" subtype="philological">Salse „von Mandeln“, also Mandeln als Zutat der Salse, wie in der Parallelfassung „von mandel vnd von wein“.<list type="alternatives"><item>Salse und dazu Mandeln als eigene Beilage<note type="rationale">So stünde es wörtlich, die folgende Reihe „mit wein vnd von ÿmber“ beschreibt aber die Zutaten der Salse.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mus aus Bratfisch und Rosinen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-056/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-056</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-056">
+        <head>Mus aus Bratfisch und Rosinen</head>
+        <div type="original" xml:id="sb2-056-orig" xml:lang="de-x-fnhd" corresp="#sb2-056-trans">
+          <p>Von pratvischen
+
+WIldu haben ein guet gemüss So nym einen guetten pratvisch vnd guet weinper dar czẅ vnd stoss sÿ durich einander vnd nÿm dar czẅ guetten wein So wirt daz ge= muess fein zuckkers Salcz uergisnicht dar an vnd muest auch guet gewuercz han etc.</p>
+        </div>
+        <div type="translation" xml:id="sb2-056-trans" xml:lang="de" corresp="#sb2-056-orig">
+          <p>Willst du ein gutes Mus haben, so nimm einen guten Bratfisch und gute Rosinen dazu und stoße sie durcheinander. Und nimm guten Wein dazu, so wird das Mus fein.</p>
+          <p>Vergiss Zucker und Salz nicht daran, und du musst auch gutes Gewürz haben, und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="roasted fish" orig="einen guetten pratvisch" commodity="wikidata:Q899617" source="#corema-ingredient-index">Gebratener Fisch</ingredient>
+            </item>
+            <item>
+              <ingredient en="raisin" orig="guet weinper" commodity="wikidata:Q13186" source="#fyndling-ingredient-context">Rosinen</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="guetten wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="zuckkers" commodity="wikidata:Q57656231" source="#fyndling-ingredient-registry">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient en="table salt" orig="Salcz" commodity="wikidata:Q11254" source="#corema-ingredient-index">Salz</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="guet gewuercz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-056-trans" resp="#fyndling">Was ist das? Ein Mus aus gebratenem Fisch und Rosinen, die zusammen gestoßen, mit Wein verdünnt und mit Zucker, Salz und Gewürz abgeschmeckt werden.
+
+Der Bratfisch. Das Wort kann einen schon gebratenen Fisch meinen oder einen Fisch, der sich zum Braten eignet. Das Rezept selbst nennt keinen Garschritt; die fast gleichlautende Fassung bei Meister Hans (mha-252) spricht von gebratenem Fisch. Welche Art, bleibt offen.
+
+Was der Text offen lässt. Mengen, Fischart und Gewürze fehlen, der Eintrag endet mit „usw.“. Das einzige Zeichen für das Ende ist der Satz „so wird das Mus fein“: Der Wein macht die gestoßene Masse geschmeidig. Ob das Mus danach noch erhitzt wird, steht nicht da; auch die Parallelen im Mondseer Kochbuch nennen kein Aufkochen.
+
+Praxis. Heute liegt es nahe, durchgebratenen Fisch zu nehmen und vor dem Stoßen alle Gräten auszulösen; das ist ein moderner Behelf, kein Schritt der Handschrift. Wein, Zucker, Salz und Gewürz nach Geschmack zugeben, der Text nennt keine Mengen. Gegarter Fisch verdirbt ungekühlt schnell. Die Zubereitungszeit von etwa 30 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#sb2-056-orig" n="gemüss" resp="#fyndling">Ein Mus ist eine gestoßene, breiige Masse, hier aus Fisch und Rosinen. Mit Gemüse im heutigen Sinn hat das Wort nichts zu tun.</note>
+        <note type="gloss" target="#sb2-056-orig" n="weinper" resp="#fyndling">Weinbeeren, hier getrocknete, also Rosinen. So lesen auch die gleichlautenden Rezepte im Mondseer Kochbuch und im Kochbuch des Meisters Hans.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#weinper"/></note>
+        <note type="interpretive_choice" target="#sb2-056-orig" n="pratvisch" resp="#fyndling" subtype="lexical">Gebratener Fisch. Die fast gleichlautende Fassung im Kochbuch des Meisters Hans (mha-252) schreibt ausdrücklich „gepraten visch“, und das Frühneuhochdeutsche Wörterbuch verzeichnet Bratfisch auch als „gebratener Fisch“.<list type="alternatives"><item>Ein Fisch, der sich zum Braten eignet, oder eine bestimmte Fischart<note type="rationale">Das Frühneuhochdeutsche Wörterbuch und das Grimmsche Wörterbuch nennen zuerst „zum Braten geeigneter Fisch“, der steirische Wortschatz von Unger und Khull (1903) führt Bratfisch als Namen der Nase. Dann setzte das Rezept das Braten stillschweigend voraus; einen Garschritt nennt es nicht. Die Parallele bei Meister Hans spricht für den schon gebratenen Fisch.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

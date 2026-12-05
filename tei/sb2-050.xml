@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gefüllte Hühnerfüße in Brühe</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-050/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-050</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-050">
+        <head>Gefüllte Hühnerfüße in Brühe</head>
+        <div type="original" xml:id="sb2-050-orig" xml:lang="de-x-fnhd" corresp="#sb2-050-trans">
+          <p>Ein guet gemüss von huenr fuessen
+
+WIldu ein guette kost han daz get von hünr fuessenn dar die lass fuellen vnd hack magers gücz fleisch klain Vnd mit guetten gewuercz mach es ab vnd wirff gancze negel in die fuell Wildu es auff ein essen So nÿm czwaÿ aÿer dar an Wann die fuell dann perait seÿ So mach chlaine chnoedel da uon vnd tue dÿ fuell in die chloew vnd lass ein fleisch prue sÿeden in einer phann vnd tue dann die chloew dar ein Wenn sÿ nun gestrekcht seÿn So nÿm ein guette suesse prue in ein kessel vnd an die stat lass sieden Alss lang pÿss sÿ sein genüg haben Vnd wart eben daz sÿ sich nicht uer= sieden Ein guette prue die solt du dar czẅ machen vom haupp chragen vnd der leber daz hack mit guettem gewurcz chlain So wirt die prue rain vnd slach seÿ durch ein tuech etc.</p>
+        </div>
+        <div type="translation" xml:id="sb2-050-trans" xml:lang="de" corresp="#sb2-050-orig">
+          <p>Willst du ein gutes Gericht haben, das von Hühnerfüßen kommt, so lass sie füllen. Hacke gutes mageres Fleisch klein und schmecke es mit guten Gewürzen ab, und wirf ganze Nelken in die Füllung. Willst du es für ein Gericht haben, so nimm zwei Eier daran.</p>
+          <p>Wenn die Füllung dann bereit ist, so mach kleine Knödel daraus und tu die Füllung in die Klauen. Lass eine Fleischbrühe in einer Pfanne sieden und tu dann die Klauen hinein.</p>
+          <p>Wenn sie sich nun gestreckt haben, so nimm eine gute süße Brühe in einen Kessel und lass sie sogleich sieden, so lange, bis sie genug haben. Und achte genau darauf, dass sie nicht verkochen.</p>
+          <p>Eine gute Brühe sollst du dazu machen vom Kopf, vom Hals und von der Leber. Das hacke mit gutem Gewürz klein, so wird die Brühe rein, und schlag sie durch ein Tuch, und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="chicken feet" orig="huenr fuessen" commodity="wikidata:Q41384" source="#fyndling-ingredient-name">Hühnerfüße</ingredient>
+            </item>
+            <item>
+              <ingredient en="meat" orig="magers gücz fleisch" commodity="wikidata:Q10990" source="#fyndling-ingredient-context">Mageres Fleisch</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="guetten gewuercz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürzmischung</ingredient>
+            </item>
+            <item>
+              <ingredient en="clove" orig="gancze negel" commodity="wikidata:Q15622897" source="#corema-ingredient-index">Gewürznelken, ganz</ingredient>
+            </item>
+            <item><ingredient en="chicken egg" orig="czwaÿ aÿer" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Eier</ingredient> - 2</item>
+            <item>
+              <ingredient en="meat stock" orig="ein fleisch prue" commodity="wikidata:Q67860017" source="#corema-ingredient-index">Fleischbrühe</ingredient>
+            </item>
+            <item>
+              <ingredient en="stock" orig="ein guette suesse prue" commodity="wikidata:Q3075310" source="#fyndling-ingredient-context">Süße Brühe</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken liver" orig="haupp chragen vnd der leber" commodity="wikidata:Q67210929" source="#fyndling-ingredient-context">Hühnerkopf, Hals und Leber</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-050-trans" resp="#fyndling">Was ist das? Hühnerfüße, in deren Klauen kleine Knödel aus gehacktem, gewürztem Fleisch mit ganzen Nelken kommen. Sie sieden zweimal: zuerst in Fleischbrühe in der Pfanne, bis sich die Zehen gestreckt haben, dann in einer süßen Brühe im Kessel, „pÿss sÿ sein genüg haben“. Dazu gehört eine eigene Brühe aus Kopf, Hals und Leber, mit Gewürz klein gehackt und durch ein Tuch geschlagen.
+
+Wie kommt die Füllung in die Klauen? Der Text sagt nur „mach chlaine chnoedel da uon vnd tue dÿ fuell in die chloew“. Die verwandten Fassungen im Korpus geben die Kügelchen ebenfalls in die Klauen (mha-247 „thue denn die kugelein In die kloe“), und b4-144 sagt, die Füße würden im zweiten Sud krumm, „das sy peleiben“: die Krallen schließen sich um die Knödel und halten sie. Dass man die Füße entbeint und die Haut als Tasche füllt, steht in keiner Fassung; das ist ein heutiger Weg.
+
+Welches Fleisch? Die Handschrift sagt nur „magers gücz fleisch“, gutes mageres Fleisch. Die verwandten Fassungen nennen an derselben Stelle Kalbfleisch (b4-144, mha-247).
+
+Die Eier. „auff ein essen“ ist in den Kochbüchern des Korpus eine Mengenangabe: zwei Eier auf ein Gericht. Wozu sie dienen, sagt der Text nicht; naheliegend ist, dass sie die Knödel binden.
+
+Die süße Brühe. Was die zweite Brühe süß macht, sagt der Text nicht, ein Süßungsmittel nennt er nicht. „Süß“ heißt im Frühneuhochdeutschen auch wohlschmeckend und mild.
+
+Die Brühe dazu. Ob Kopf und Hals vorher gesotten werden, steht nicht da; der Text nennt nur das Hacken mit Gewürz und das Durchschlagen durch ein Tuch. Wie die Brühe zu den Füßen kommt, lässt er offen.
+
+Praxis. Die Zeitangaben der Handschrift sind ihre Endzeichen: im ersten Sud, bis die Zehen gestreckt sind, im zweiten, bis es genug hat, und nicht verkochen lassen. Die Knödel zwischen den Krallen garen langsamer als frei liegende; Füllung, Geflügel und Leber müssen durchgegart sein. Die Zubereitungszeit von etwa zwei Stunden ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#sb2-050-orig" n="gestrekcht" resp="#fyndling">Gestreckt. Die Zehen der Füße strecken sich im ersten Sud; das ist das Zeichen, sie in die zweite Brühe zu geben.</note>
+        <note type="gloss" target="#sb2-050-orig" n="suesse prue" resp="#fyndling">Süße Brühe. „Süß“ heißt im Frühneuhochdeutschen auch wohlschmeckend und mild; Zucker oder Honig nennt der Text nicht.</note>
+        <note type="gloss" target="#sb2-050-orig" n="haupp chragen" resp="#fyndling">Kopf und Kragen, also Kopf und Hals, mit der Leber die Grundlage der Brühe dazu.</note>
+        <note type="interpretive_choice" target="#sb2-050-orig" n="auff ein essen" resp="#fyndling" subtype="lexical">Für ein Gericht: eine Mengenangabe, zwei Eier auf ein Gericht. So steht die Formel im Korpus regelmäßig (b4-012, b4-047, b4-157, b4-183).<list type="alternatives"><item>Wenn man es als eigenes Gericht haben will<note type="rationale">So liest b4-144 die gleichlautende Stelle; die Formel bezeichnet im Korpus aber sonst eine Menge.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-050-orig" n="an die stat" resp="#fyndling" subtype="lexical">Sogleich, auf der Stelle (Lexer: „an der stat“), wie im selben Buch sb2-047 und sb2-048.<list type="alternatives"><item>An ihrer Stelle, also anstelle der ersten Brühe<note type="rationale">Im Buch steht „an die stat“ in diesem Sinn nur mit einem ausdrücklich ersetzten Ding (sb2-017, sb2-026, sb2-039); hier fehlt es.</note></item><item>Bis zum rechten Punkt<note type="rationale">mha-247 „sieden pisz an die stat das es sein genuog hat“ lässt das zu; in der Salzburger Handschrift steht „an die stat“ aber vor dem Verb, und „bis sie genug haben“ folgt eigens.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-050-orig" n="tue dÿ fuell in die chloew" resp="#fyndling" subtype="contextual">Die Knödel kommen zwischen die Krallen, die sich im Sud darum schließen: mha-247 „thue denn die kugelein In die kloe“, b4-144 „So werden sy chrumpp das sy peleiben“.<list type="alternatives"><item>Die Füße werden entbeint und die Haut als Tasche gefüllt<note type="rationale">So rekonstruiert b4-144 den Arbeitsgang; das Entbeinen nennt keine Fassung.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-050-orig" n="magers gücz fleisch" resp="#fyndling" subtype="contextual">Gutes mageres Fleisch ohne Tierart; „gücz“ ist eine Schreibung von „gutes“, ein Tierwort steht in der Handschrift nicht.<list type="alternatives"><item>Kalbfleisch<note type="rationale">So die verwandten Fassungen (b4-144 „Chalppfleisch“, mha-247 „kalbflaisch“); die Salzburger Handschrift nennt es nicht.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

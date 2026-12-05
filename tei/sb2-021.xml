@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Geislitz von Kalbsfüßen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-021/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-021</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-021">
+        <head>Geislitz von Kalbsfüßen</head>
+        <div type="original" xml:id="sb2-021-orig" xml:lang="de-x-fnhd" corresp="#sb2-021-trans">
+          <p>∴ Gÿÿslies von kelber fussen
+
+WIldu machen gut geÿsslies von kelber fussen / So uerseued die in wein gar wol vnd wen si nu gesoten sein so tu si aus der prüe vnd stoz in einen morsär vnd streichs mit der prue durch ein prüe duch vnd tu honig dar ein vnd gutes geburcz vnd laz wider sieden vnd fa= yms schon vnd geuss auf ein klaine pfann vnd laz sten vncz pis es gar hert werd vnd tus dan vber ein herd vnd zulks pald her wider ab vnd slach auf ein pannckch so sneÿdestu es dan wie du wild vnd uersalcz daz nicht So ist es gut</p>
+        </div>
+        <div type="translation" xml:id="sb2-021-trans" xml:lang="de" corresp="#sb2-021-orig">
+          <p>Willst du ein gutes Geislitz von Kalbsfüßen machen, so koche sie in Wein sehr gut aus. Und wenn sie nun gesotten sind, so nimm sie aus der Brühe und stoße sie in einem Mörser. Streiche es mit der Brühe durch ein Tuch und gib Honig hinein und gutes Gewürz.</p>
+          <p>Lass es wieder sieden und schäume es sauber ab. Gieße es auf eine kleine Pfanne und lass es stehen, bis es ganz fest wird.</p>
+          <p>Stelle es dann über einen Herd und zieh es rasch wieder herunter. Schlage es auf eine Bank, so schneidest du es dann, wie du willst. Und versalze es nicht, so ist es gut.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="calf's trotters" orig="kelber fussen" commodity="wikidata:Q1722084" source="#fyndling-ingredient-name">Kalbsfüße</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honig" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="gutes geburcz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-021-trans" resp="#fyndling">Was ist das? Eine Sülze aus Kalbsfüßen. Die Füße werden in Wein ausgekocht, im Mörser gestoßen und mit ihrer Brühe durch ein Tuch gestrichen, mit Honig und Gewürz noch einmal aufgekocht und abgeschäumt. Dann steht die Masse in einer kleinen Pfanne, bis sie „gar hert“, also ganz fest ist, wird gestürzt und geschnitten. Fest wird sie allein durch die Kalbsfüße; ein weiteres Bindemittel nennt der Text nicht.
+
+Auskochen und Stoßen. „gar wol“ verlangt, dass die Füße sehr gut auskochen; ein Zeichen, wann es genug ist, gibt der Text nicht. Ob die Knochen vor dem Stoßen ausgelöst werden, sagt er ebenfalls nicht.
+
+Gewürz und Salz. „gutes Gewürz“ steht ohne Einzelnennung, die Mischung bleibt offen. Salz kommt nur in der Warnung vor, die Sülze nicht zu versalzen, also nicht zu stark zu salzen. Mengen nennt der Text für keine Zutat.
+
+Stürzen. Die Pfanne kommt kurz über den Herd und wird rasch wieder weggezogen. Vermutlich wärmt das den Boden nur so weit an, dass sich die feste Masse löst, wenn man sie auf die Bank schlägt.
+
+Praxis. Kalbsfüße beim Metzger vorbestellen. Beim Durchstreichen ist die Brühe heiß; die fertige Sülze kühl halten. Die Zubereitungszeit von etwa vier Stunden ist eine Schätzung, der Text gibt keine Zeit an. Die Zeit zum Festwerden ist darin nicht enthalten.</note>
+        <note type="gloss" target="#sb2-021-orig" n="Gÿÿslies" resp="#fyndling">Geislitz ist ein Speisename, der für verschiedene Gerichte steht, etwa für den sauren Hafer-Brei in mha-132. Hier ist es eine Masse aus Kalbsfüßen, die in der Pfanne fest wird und geschnitten wird. Das Grimmsche Wörterbuch kennt das Wort auch für Speisen in Gallertform und nennt eine Geislitz von Ochsenfüßen aus dem 17. Jahrhundert.</note>
+        <note type="gloss" target="#sb2-021-orig" n="fayms schon" resp="#fyndling">Von feimen, abschäumen: „schäume es sauber ab“. Das schon heißt hier sauber, gründlich, nicht schön.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#schon"/></note>
+        <note type="interpretive_choice" target="#sb2-021-orig" n="zulks pald her wider ab" resp="#fyndling" subtype="philological">„zuck es bald wieder herab“, also: zieh es rasch wieder vom Herd. Die Handschrift schreibt deutlich zulks; die übrigen Fassungen desselben Textes, auch das Regensburger Kochbuch (m5919-015), haben zuck es. zucken heißt im Mittelhochdeutschen schnell ziehen (Lexer).<list type="alternatives"><item>ein eigenes Verb zulken<note type="rationale">In keinem der geprüften Wörterbücher (Lexer, Schmeller, Grimm, Frühneuhochdeutsches Wörterbuch) in einer passenden Bedeutung belegt.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-021-orig" n="ein prüe duch" resp="#fyndling" subtype="philological">„ein Tuch“: Das prüe vor duch wiederholt das prue unmittelbar davor; die übrigen Fassungen desselben Textes haben nur durch ein tuech.<list type="alternatives"><item>„Brühtuch“, ein eigenes Wort für ein Tuch zum Durchseihen der Brühe<note type="rationale">In keinem Wörterbuch belegt. In der Sache ändert sich nichts, weil die Masse in beiden Fällen mit der Brühe durch ein Tuch gestrichen wird.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

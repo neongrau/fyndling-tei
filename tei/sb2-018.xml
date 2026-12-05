@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rindfleischpastete im Roggenteig-Topf</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-018/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-018</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-018">
+        <head>Rindfleischpastete im Roggenteig-Topf</head>
+        <div type="original" xml:id="sb2-018-orig" xml:lang="de-x-fnhd" corresp="#sb2-018-trans">
+          <p>∴ Posteten von Rindfleisch
+
+WIldu machen possteten von Rindfleisch so sneÿd magers Rintfleisch klain vnd das das drittail seÿ vnslit vnd daz nur die czwaÿ tail fleisch seÿ vnd nÿm dar vnder vogel oder tawben oder hünr vnd misch dar vnder vnd stupps wol ab vnd mach die hafen aus Rockkem melb vnd prue daz melb mit haissen wasser ab vnd tu dan in di full in die hafen vmb vmb vnd pricht dan ein loch ober dar ein vnd steuss in den hafen vnd laz wol pachen Alo magst si auch machen von guten vischen wen du faists von vischen habst wo du dez faisten nicht enhabst da nÿm putter an di stat vnd schneid die visch wol grosser dan das Rindfleisch vnd versalcz nicht so wir ez gut</p>
+        </div>
+        <div type="translation" xml:id="sb2-018-trans" xml:lang="de" corresp="#sb2-018-orig">
+          <p>Willst du Pasteten von Rindfleisch machen, so schneide mageres Rindfleisch klein, und zwar so, dass ein Drittel Talg ist und nur zwei Teile Fleisch sind. Nimm Vögel oder Tauben oder Hühner darunter, mische sie darunter und bestäube es gut.</p>
+          <p>Mache die Töpfe aus Roggenmehl und brühe das Mehl mit heißem Wasser ab. Gib dann die Füllung rundherum in die Töpfe und brich dann oben ein Loch hinein. Schiebe sie in den Ofen und lass sie gut backen.</p>
+          <p>Von Fischen: So kannst du sie auch von guten Fischen machen, wenn du Fett von Fischen hast. Hast du das Fett nicht, so nimm Butter an seine Stelle. Schneide die Fische gut größer als das Rindfleisch und versalze nicht, so wird es gut.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="beef" orig="magers Rintfleisch" commodity="wikidata:Q192628" source="#fyndling-ingredient-context">Rindfleisch, mager</ingredient>
+            </item>
+            <item>
+              <ingredient orig="vnslit">Talg (Unschlitt), ein Drittel der Füllung</ingredient>
+            </item>
+            <item>
+              <ingredient orig="vogel oder tawben oder hünr">Vögel, Tauben oder Hühner</ingredient>
+            </item>
+            <item>
+              <ingredient orig="(implied)">Gewürzpulver zum Bestäuben</ingredient>
+            </item>
+            <item>
+              <ingredient en="rye flour" orig="Rockkem melb" commodity="wikidata:Q10658708" source="#fyndling-ingredient-name">Roggenmehl</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="haissen wasser" commodity="wikidata:Q283" source="#fyndling-ingredient-name">Wasser, heiß</ingredient>
+            </item>
+            <item>
+              <ingredient en="fish" orig="guten vischen" commodity="wikidata:Q600396" source="#corema-ingredient-index">Fisch (Fischvariante)</ingredient>
+            </item>
+            <item>
+              <ingredient orig="faists von vischen">Fischfett (Fischvariante)</ingredient>
+            </item>
+            <item>
+              <ingredient en="butter" orig="putter" commodity="wikidata:Q34172" source="#corema-ingredient-index">Butter (Fischvariante, anstelle des Fischfetts)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-018-trans" resp="#fyndling">Was ist das? Eine Fleischpastete in einer selbst geformten Hülle aus Roggenteig, der mit heißem Wasser angebrüht wird. Gefüllt wird sie mit Rindfleisch, Talg und Geflügel; im Anhang folgt dieselbe Pastete aus Fisch.
+
+Die Füllung. Das magere Rindfleisch wird klein geschnitten, ein Drittel der Füllung ist Talg, zwei Teile sind Fleisch. Dazu kommen Vögel, Tauben oder Hühner; ob roh oder vorgegart, ob mit oder ohne Knochen, sagt der Text nicht. Gewürzt wird durch Bestäuben mit Gewürzpulver, ohne dass ein Gewürz genannt wird. Salz erwähnt das Rezept nur bei der Fischvariante, als Warnung vor dem Versalzen.
+
+Die Töpfe und der fehlende Deckel. Aus dem abgebrühten Roggenteig werden Töpfe geformt; Größe und Wandstärke nennt der Text nicht. Die Füllung kommt rundherum hinein, dann wird oben ein Loch hineingebrochen, vermutlich als Abzug für den Dampf. Ein Loch oben setzt eine Decke voraus: Die Parallelfassungen im Mondseer und im Regensburger Kochbuch legen an dieser Stelle Teigblätter über die Füllung. Hier fehlt dieser Satz.
+
+Topf oder Ofen? Die Handschrift schickt die Pasteten „in den hafen“, in den Topf, und lässt sie dann gut backen. Alle Parallelfassungen schreiben an dieser Stelle „ofen“. Wahrscheinlich ist das Wort aus der Zeile davor wiederholt; die Übersetzung folgt deshalb den Parallelen und schreibt „Ofen“. Wörtlich genommen hieße es, die Teigtöpfe in einem Topf zu backen; das beschreibt keine Fassung.
+
+Die Fischvariante. Welche Fische „gut“ sind, sagt der Text nicht. An die Stelle des Talgs tritt Fett vom Fisch, ersatzweise Butter, und der Fisch wird gut größer geschnitten als das Rindfleisch. Ob auch hier Geflügel hineinkommt, bleibt offen.
+
+Praxis. Gebacken wird nach den Parallelfassungen im Ofen. Hitze und Backzeit nennt der Text nicht, nur „laz wol pachen“: gut backen, bis die Hülle fest ist. Geflügel, Fleisch und Fisch müssen durchgegart sein.</note>
+        <note type="gloss" target="#sb2-018-orig" n="stupps wol ab" resp="#fyndling">Von „stuppen“, mit feinem Pulver bestäuben, in der Küche mit Gewürzpulver; in den Nachbarrezepten heißt es ausdrücklich „mit guten gewurcz stupp es wol ab“. Welche Gewürze, nennt der Text hier nicht.</note>
+        <note type="interpretive_choice" target="#sb2-018-orig" n="steuss in den hafen" resp="#fyndling" subtype="philological" cert="unknown">In der Übersetzung nach den Parallelfassungen zu „in den Ofen“ gebessert. Die Handschrift schreibt eindeutig hafen (Topf); die Parallelfassungen im Mondseer Kochbuch („schewß es dann in den offen“) und im Regensburger Kochbuch („scheus es dan In den ofen“) haben an dieser Stelle den Ofen, und das folgende „laz wol pachen“ passt dazu. Wahrscheinlich hat der Schreiber das Wort hafen wiederholt, mit dem er unmittelbar davor zweimal die Teigtöpfe bezeichnet.<list type="alternatives"><item>in den Topf (wörtlich)<note type="rationale">So steht es in der Handschrift (Schmeller: Hafen = Topf). Einen Arbeitsgang, bei dem die Teigtöpfe in einem irdenen Topf gebacken werden, beschreibt keine Fassung des Rezepts.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#hafen"/></note>
+        <note type="interpretive_choice" target="#sb2-018-orig" n="vmb vmb" resp="#fyndling" subtype="contextual">Rundherum: Die Füllung kommt ringsum in die Teigtöpfe.<list type="alternatives"><item>Rest eines ausgefallenen Satzes über den Teigdeckel<note type="rationale">In anderen Fassungen dieses Rezepts steht „vmb vnd vmb“ bei den Teigblättern, die über die Füllung gelegt werden („mach pleter dar vber … vmb vnd vmb“). Dieser Satz fehlt hier; das folgende „oben ein Loch“ setzt eine solche Decke voraus.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

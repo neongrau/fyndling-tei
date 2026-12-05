@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mörserkoch aus Semmel und Eiern</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-036/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-036</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-036">
+        <head>Mörserkoch aus Semmel und Eiern</head>
+        <div type="original" xml:id="sb2-036-orig" xml:lang="de-x-fnhd" corresp="#sb2-036-trans">
+          <p>Moerser koch
+
+WIldu machen moerser koch So reÿb se= mbel vnd aÿer dar v̈nder vnd mach es gel vnd stupps wol ab vnd sneÿdt dreÿ muskat klainn dar vnder vnd tue dann ein smalcz inden moerser vnd secz in auff ein glütt vnd geuss dann dar ein vnd lass pachen vnd wenn ess gepachen ist So sneÿd ess czü scheiben vnd gib es hinn dass ist guet am vaschangtag etc.</p>
+        </div>
+        <div type="translation" xml:id="sb2-036-trans" xml:lang="de" corresp="#sb2-036-orig">
+          <p>Willst du einen Mörserkoch machen, so reibe Semmel und Eier darunter und mache es gelb und bestäube es gut. Schneide drei Muskatblüten klein darunter.</p>
+          <p>Tu dann Schmalz in den Mörser und setze ihn auf eine Glut. Gieße es dann hinein und lass es backen.</p>
+          <p>Und wenn es gebacken ist, so schneide es in Scheiben und gib es zu Tisch. Das ist gut am Faschingstag.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="reÿb se= mbel">Semmel, gerieben</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="aÿer" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Eier</ingredient>
+            </item>
+            <item><ingredient en="mace" orig="dreÿ muskat" commodity="wikidata:Q1882876" source="#fyndling-ingredient-registry">Muskatblüte (Macis)</ingredient> - 3</item>
+            <item>
+              <ingredient en="animal fat" orig="smalcz" commodity="wikidata:Q1423543" source="#fyndling-ingredient-context">Schmalz</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-036-trans" resp="#fyndling">Was ist das? Ein Mörserkoch: geriebene Semmel und Eier, gelb gemacht, mit Gewürz bestäubt und mit drei klein geschnittenen Muskatblüten, in einem Mörser mit Schmalz auf der Glut gebacken und in Scheiben geschnitten. Fleisch kommt nicht hinein.
+
+Der Mörser als Backform. Der Mörser bekommt Schmalz und wird auf eine Glut gesetzt, die Hitze kommt also von unten. Aus welchem Material er ist und ob er zugedeckt wird, sagt der Text nicht. Fertig ist der Mörserkoch, „wenn ess gepachen ist“: Er muss so fest sein, dass er sich in Scheiben schneiden lässt.
+
+Gelb und bestäubt. Womit die Masse gelb gemacht wird, sagt der Text nicht, und auch die verwandten Fassungen nennen kein Färbemittel. stupp ab heißt mit Gewürzpulver bestreuen; welches Gewürz, bleibt offen.
+
+Drei Muskat. Gezählt und klein geschnitten wird hier die Muskatblüte (Macis), die man schneiden kann; die harte Muskatnuss würde man reiben, und drei Nüsse für ein Gericht wären viel zu viel.
+
+Praxis. Mengen nennt der Text nur für die Muskatblüte. Die Masse muss gießbar sein, sonst lässt sie sich nicht in den Mörser gießen. Die Eier ganz durchbacken; heißes Schmalz in einem schweren Gefäß vorsichtig handhaben. Die Zubereitungszeit von etwa 45 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#sb2-036-orig" n="moerser koch" resp="#fyndling">Der Mörser ist hier die Backform: Schmalz kommt hinein, der Mörser auf die Glut, die Masse wird hineingegossen. Koch heißt im Bairischen und Österreichischen ein Mus oder Brei; hier wird die breiige Masse im Mörser fest gebacken und in Scheiben geschnitten.</note>
+        <note type="gloss" target="#sb2-036-orig" n="vaschangtag" resp="#fyndling">Faschingstag, Fastnacht: der letzte Tag vor der Fastenzeit.</note>
+        <note type="interpretive_choice" target="#sb2-036-orig" n="stupps wol ab" resp="#fyndling" subtype="lexical">„Bestäube es gut“, mit Gewürzpulver, das der Text nicht nennt. stuppen heißt mit Pulver bestreuen, nach Schmeller die Speisen mit Pfeffer oder anderen gepulverten Gewürzen; die Königsberger Fassung (koe-021) hat an derselben Stelle „wurtz es woll“, würze es gut. Im Buch durchgehend „bestäuben“ (sb2-004, sb2-005, sb2-006).<list type="alternatives"><item>Mit Mehl bestäuben<note type="rationale">stupp kann auch Mehlstaub sein. Hier wird aber eine gießbare Masse gewürzt und nichts vor dem Ankleben geschützt; dafür sorgt das Schmalz im Mörser.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

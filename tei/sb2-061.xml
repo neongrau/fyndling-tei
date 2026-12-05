@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Honigsülze mit gelber Safranmilch</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-061/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-061</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-061">
+        <head>Honigsülze mit gelber Safranmilch</head>
+        <div type="original" xml:id="sb2-061-orig" xml:lang="de-x-fnhd" corresp="#sb2-061-trans">
+          <p>Von mandel etc.
+
+VOn dem well wir nicht lan wir wellen mer von mandel han da scholt du machen sulcz von hoenig muest dar czẅ han wenn sÿ wirt süss da von wil du daz dÿ sulcz ste So müstu hausen pletter haben Wenn sÿ nu gestanden ist So sneÿd seÿ wil du wild vnd leg dann die sulcz auff ein tisch in ein schuessel vnd geuss ein gelbew milich dar auff dÿe gmacht seÿ mit czuckker vnd safrian vnd die milich mit den hausenpletter scholt du nicht sÿeden lan Aber slach seÿ durch etc. hunc libellum cum agitatione conscriptum vestrae paternitati Ex informationem domini Ottonis prioris etc. offert etc. deuotus vester Michael Streÿtwicz etc.</p>
+        </div>
+        <div type="translation" xml:id="sb2-061-trans" xml:lang="de" corresp="#sb2-061-orig">
+          <p>Davon wollen wir nicht lassen, wir wollen mehr von Mandeln haben.</p>
+          <p>Da sollst du eine Sülze machen. Von Honig musst du dazu haben, denn davon wird sie süß. Willst du, dass die Sülze steht, so musst du Hausenblase haben.</p>
+          <p>Wenn sie nun gestanden ist, so schneide sie, wie du willst, und lege die Sülze dann auf einen Tisch in eine Schüssel und gieße eine gelbe Milch darauf, die mit Zucker und Safran gemacht sein soll. Und die Milch mit der Hausenblase sollst du nicht sieden lassen, sondern schlage sie durch. Und so weiter.</p>
+          <p>Schlussvermerk. Dieses Büchlein, in Eile geschrieben, überreicht Eurer Paternität auf Anweisung des Herrn Otto, des Priors, und so weiter, Euer ergebener Michael Streytwicz. Und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="honey" orig="hoenig" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="isinglass" orig="hausen pletter" commodity="wikidata:Q1255331" source="#fyndling-ingredient-name">Hausenblase</ingredient>
+            </item>
+            <item>
+              <ingredient en="milk" orig="milich" commodity="wikidata:Q8495" source="#fyndling-ingredient-registry">Milch</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="czuckker" commodity="wikidata:Q57656231" source="#corema-ingredient-index">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient en="saffron" orig="safrian" commodity="wikidata:Q25434" source="#corema-ingredient-index">Safran</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-061-trans" resp="#fyndling">Was ist das? Eine süße Sülze, die mit Hausenblase fest wird und mit Honig gesüßt ist. Ist sie gestanden, wird sie geschnitten, in eine Schüssel gelegt und mit einer gelben Milch aus Zucker und Safran übergossen.
+
+Woraus besteht die Sülze? Der Text nennt nur den Honig, der sie süß macht, und die Hausenblase, die sie stehen lässt. Die Flüssigkeit, in der beides zusammenkommt, nennt er nicht, ebenso keine Mengen. Die Überschrift ‚Von mandel‘ und das einleitende Reimpaar sprechen für Mandelmilch; im Rezept selbst steht das nicht.
+
+Die Milch nicht sieden. Fast dieselbe Anweisung steht in Mandelkäse-Rezepten des Korpus: Die Hausenblase wird in Wasser ausgesotten, die Mandeln werden damit durchgeschlagen, und die Milch soll danach nicht mehr sieden (w1-034, mha-004). Danach bekommt auch die gelbe Milch hier Hausenblase und wird nur durchgeschlagen, nicht gekocht. Ob sie über der Sülze ebenfalls fest werden soll, sagt der Text nicht.
+
+Praxis. Statt Hausenblase nimmt man heute meist Blattgelatine nach Packungsangabe; das ist ein heutiger Ersatz. Wie lange die Sülze stehen muss, sagt der Text nicht, sie muss nur fest genug zum Schneiden sein. Die gelbe Milch wird mit Zucker gesüßt und mit Safran gefärbt und, wenn sie Hausenblase enthält, nur so weit erwärmt, dass diese sich löst, ohne zu sieden.</note>
+        <note type="gloss" target="#sb2-061-orig" n="sulcz" resp="#fyndling">Sülze: eine Speise, die mit einem Geliermittel fest wird, sie ‚steht‘. Diese hier ist süß und ohne Fleisch.</note>
+        <note type="gloss" target="#sb2-061-orig" n="hausen pletter" resp="#fyndling">Hausenblase: die getrocknete Schwimmblase des Hausen, eines Störs. Ausgesotten macht sie eine Flüssigkeit beim Erkalten fest.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#hausen"/></note>
+        <note type="gloss" target="#sb2-061-orig" n="slach seÿ durch" resp="#fyndling">Durchschlagen: durch ein Tuch passieren; an anderer Stelle sagt das Buch ausdrücklich ‚slach seÿ durch ein tuech‘.</note>
+        <note type="gloss" target="#sb2-061-orig" n="vestrae paternitati" resp="#fyndling">Eurer Paternität: lateinische Anrede, mit der man hohe Geistliche ansprach.</note>
+        <note type="interpretive_choice" target="#sb2-061-orig" n="muest dar czẅ han" resp="#fyndling" subtype="lexical">‚musst dazu haben‘ (2. Person von ‚müssen‘): ‚Von Honig musst du dazu haben, denn davon wird sie süß.‘ Dieselbe Wendung steht im Buch mehrfach, etwa ‚czückker müstu dar czw han wann es wert suess da von‘; muost/muest für ‚musst‘ ist im Bairischen gut belegt.<list type="alternatives"><item>Substantiv ‚Mus‘ (Mandelmus): ‚und Mus dazu haben‘<note type="rationale">Mus schreibt das Buch ‚müss‘ oder ‚gemüss‘, ohne -t, und der Satz hätte dann kein Verb.</note></item><item>‚eine Sülze aus Honig machen‘, mit ‚von hoenig‘ zur Sülze gezogen<note type="rationale">Ebenso möglich; am Sinn ändert es nichts, der Honig süßt die Sülze.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-061-orig" n="die milich mit den hausenpletter" resp="#fyndling" subtype="contextual">Die gelbe Milch bekommt ebenfalls Hausenblase und darf dann nicht sieden, sondern wird durchgeschlagen. So steht es fast gleich in Mandelkäse-Rezepten des Korpus (w1-034, mha-004): Hausenblase in Wasser aussieden, damit durchschlagen, die Milch nicht mehr sieden.<list type="alternatives"><item>Die Hausenblase gehört nur zur Sülze; der Satz warnt davor, Milch und Hausenblase zusammen zu kochen.<note type="rationale">Der Wortlaut lässt es zu; dann bleibt die gelbe Milch flüssig.</note></item><item>‚Milch‘ meint Mandelmilch.<note type="rationale">Die Überschrift ‚Von mandel‘ und die Mandelkäse-Rezepte, in denen ‚Milch‘ die Mandelmilch ist, sprechen dafür; der Text sagt nur ‚Milch‘.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-061-orig" n="cum agitatione" resp="#fyndling" subtype="lexical" cert="unknown">‚in Eile‘: Das Mittelniederdeutsche Handwörterbuch (Lübben/Walther) gibt jaginge ‚Eile‘ mit lat. agitatio wieder; in einer Widmung passt das als Bescheidenheitsformel.<list type="alternatives"><item>‚mit Mühe, mit Fleiß‘<note type="rationale">agitatio heißt auch Betätigung, Übung (Dasypodius 1535: ‚einübung‘); dann rühmt der Schreiber seine Arbeit.</note></item><item>‚in Unruhe‘<note type="rationale">agitatio als Bewegung, Erregung (Godefroy: ‚esmouvement‘); ohne weiteren Anhalt im Vermerk.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

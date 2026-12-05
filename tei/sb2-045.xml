@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mandelkäse mit Nussmilch</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-045/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-045</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-045">
+        <head>Mandelkäse mit Nussmilch</head>
+        <div type="original" xml:id="sb2-045-orig" xml:lang="de-x-fnhd" corresp="#sb2-045-trans">
+          <p>Ein mandel kaess
+
+DAss lass wir nu stan Von Mandel wellen wier mer han Von muss machen einen mandel kaess Wann dÿe mandel milich nu gesoten ist So slach dÿe mandel auff ein tuech vnd auff ein essen muestu czücker han Wann die milich nu gesoten ist So tue seÿ auff ain schuessel vnd daz sÿ scheiblig in der schuessel ste vnd geuss nuss milich dar an die muest du mit czuckker güt machen Wildu dez kaess han So pesteck in yn mit nuss cheren gar schon</p>
+        </div>
+        <div type="translation" xml:id="sb2-045-trans" xml:lang="de" corresp="#sb2-045-orig">
+          <p>Das lassen wir nun stehen, von Mandeln wollen wir mehr haben.</p>
+          <p>Aus Mus einen Mandelkäse machen. Wenn die Mandelmilch nun gesotten ist, so schlage die Mandeln auf ein Tuch, und für ein Gericht musst du Zucker haben.</p>
+          <p>Wenn die Milch nun gesotten ist, so gib sie auf eine Schüssel, sodass sie scheibenförmig in der Schüssel steht, und gieße Nussmilch daran; die musst du mit Zucker gut machen.</p>
+          <p>Willst du den Käse haben, so bestecke ihn sehr schön mit Nusskernen.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="almond milk" orig="mandel milich" commodity="wikidata:Q975953" source="#corema-ingredient-index">Mandelmilch</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="czücker" commodity="wikidata:Q57656231" source="#corema-ingredient-index">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient en="nut milk" orig="nuss milich" commodity="wikidata:Q107246657" source="#corema-ingredient-index">Nussmilch</ingredient>
+            </item>
+            <item>
+              <ingredient en="nut" orig="nuss cheren" commodity="wikidata:Q11009" source="#corema-ingredient-index">Nusskerne</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-045-trans" resp="#fyndling">Was ist das? Ein Mandelkäse: Mandelmilch wird gesotten, das Feste auf einem Tuch gesammelt und auf einer Schüssel als flache, runde Scheibe angerichtet. Darüber kommt mit Zucker gesüßte Nussmilch, obenauf werden Nusskerne gesteckt. Ein Milchprodukt enthält das Gericht nicht.
+
+Woraus der Käse wird. Der Text setzt eine fertige Mandelmilch voraus und nennt kein Bindemittel. Fest wird nur, was beim Sieden und auf dem Tuch zurückbleibt; die Mandelmilch muss dafür vermutlich noch reichlich Mandelmasse enthalten. Wie dick sie sein soll, wie lange sie siedet und wie lange sie abtropft, steht nicht da.
+
+Das Tuch. Ob die Masse auf dem Tuch nur abtropft oder durchgeschlagen wird, lässt der Satz offen. Das Buch von guter Speise schüttet sie auf ein Tuch und lässt sie erkalten (bgs-072), Meister Hans schlägt sie durch (mha-243).
+
+Zucker und Nussmilch. Zucker verlangt der Text „auf ein Essen“, ohne Menge. Die Nussmilch setzt man wie Mandelmilch aus gestoßenen Nusskernen an; welche Nüsse, sagt der Text nicht. Das Mondseer Kochbuch nimmt für eine ebenso gesüßte Nussmilch „gross nuss“ (mon-226).
+
+Praxis. Eine dicke Mandelmilch aufsieden, auf ein Tuch geben und abtropfen lassen, die Masse auf einer Schüssel zu einer runden Scheibe formen. Nussmilch mit Zucker süßen und daran gießen, den Käse mit Nusskernen bestecken. Das Gericht besteht ganz aus Mandeln und Nüssen und verdirbt in der Wärme schnell; es gehört bald gegessen.</note>
+        <note type="gloss" target="#sb2-045-orig" n="mandel kaess" resp="#fyndling">Ein „Käse“ aus Mandelmilch: Was nach dem Sieden auf dem Tuch zurückbleibt, wird wie ein Käselaib als Scheibe angerichtet. Ein Milchprodukt steckt nicht darin.</note>
+        <note type="gloss" target="#sb2-045-orig" n="scheiblig" resp="#fyndling">Scheibenförmig, flach und rund; das Deutsche Wörterbuch erklärt „scheibelich“ als flachrund, kreisförmig. Die Masse soll in der Schüssel als Scheibe stehen.</note>
+        <note type="gloss" target="#sb2-045-orig" n="nuss milich" resp="#fyndling">Nussmilch ist ein weißer Saft aus gestoßenen Nusskernen, angesetzt wie Mandelmilch. Welche Nüsse gemeint sind, sagt der Text nicht.</note>
+        <note type="interpretive_choice" target="#sb2-045-orig" n="Von muss machen einen mandel kaess" resp="#fyndling" subtype="philological">„Aus Mus einen Mandelkäse machen“: In der Handschrift steht deutlich „Von muss“. Als „Mus“ verstanden (vgl. „Mandel cheren müss“ in sb2-043) hängt der Infinitiv am „wellen wier“ des Reims davor.<list type="alternatives"><item>„Man muss einen Mandelkäse machen.“<note type="rationale">So haben es die verwandten Fassungen dieses Rezepts, etwa „man mus machen ain mandel=käs“ im Regensburger Kochbuch (m5919-042); „Von“ wäre dann ein Schreibversehen für „man“. Das bleibt eine Vermutung, solange dieser Text „Von“ hat.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-045-orig" n="slach dÿe mandel auff ein tuech" resp="#fyndling" subtype="contextual">Die gesottene Mandelmasse auf ein Tuch geben, damit sie abtropft und das Feste zurückbleibt. Das Buch von guter Speise schüttet beim Mandelkäse die gesottene Mandelmilch ebenso „vf ein tuoch“ und lässt sie erkalten (bgs-072).<list type="alternatives"><item>Durch ein Tuch schlagen, also passieren.<note type="rationale">So versteht das Kochbuch des Meisters Hans die gleiche Stelle (mha-243). Auch dann bleibt die feste Masse im Tuch und kommt danach in die Schüssel; dort wird allerdings die Milch, hier „die mandel“ auf das Tuch geschlagen.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-045-orig" n="Wann die milich nu gesoten ist So tue seÿ auff ain schuessel" resp="#fyndling" subtype="contextual">Wiederaufnahme des ersten Satzes: Gemeint ist die Masse nach dem Tuch, die nun auf die Schüssel kommt; „seÿ“ ist „sie“, die Milch.<list type="alternatives"><item>Ein zweites Sieden nach dem Tuch.<note type="rationale">Der Wortlaut ließe es zu, aber kein Schritt dazwischen verlangt es. Meister Hans hat an dieser Stelle „wann die milich gesibt ist“, also nach dem Durchsieben (mha-243).</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-045-orig" n="auff ein essen muestu czücker han" resp="#fyndling" subtype="lexical">„Für ein Gericht musst du Zucker haben“: „essen“ ist hier die Speise oder Portion, wie in „genueg ... zu einem essen“ (w1-066). Eine Menge nennt dieser Text nicht; Meister Hans hat „ain vierdung zucker den muost du vf ein essen haben“ (mha-243).<list type="alternatives"><item>Zucker zum Essen bereithalten, also erst bei Tisch dazugeben.<note type="rationale">So übersetzt Meister Hans die Stelle (mha-243). Der Satz sagt aber nur, dass man Zucker haben muss; wohin er kommt, sagt erst die Nussmilch, die „mit czuckker güt“ gemacht wird.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

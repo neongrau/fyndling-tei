@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kalbspresse mit Semmel-Wein-Brühe</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-034/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-034</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-034">
+        <head>Kalbspresse mit Semmel-Wein-Brühe</head>
+        <div type="original" xml:id="sb2-034-orig" xml:lang="de-x-fnhd" corresp="#sb2-034-trans">
+          <p>∴ Ein press von einem kalb
+
+WIldü machen ein güte press von einem kalb So prue daz kalb alss ein saw vnd czeuch im dÿe haut ab vnd slach seÿ cze stück= en vnd seud sÿ schon vnd laz dÿe haut auch sieden dar vnder wenn ez gesoten ist So hack daz fleisch klain vnd pheffers vnd stuphs genueg darein Vnd tuess dann in ein kessel vnd heb ez vber denn herd vnd geuss ein winczigs dar an vnd nÿmm dann ein tuech vnd leg aÿn taÿl der heut dar auff vnd streich dÿe haut vmb vnd vmb dar ann vnd tue daz geheck dar auff vnd slach dann daz tuech wol dar= vmb vnd leg dann ain prot dar auff vnd swer staine vnd mach ain guette prue vonn gepetten semelen vnd hoenig vnd gutten weinen vnd hab ez dann mit einander vber daz fewer vnd lass sÿeden vnd streichs durch ein tuech vnd machs es ab mit mit gütten stupp vnd laz dann dÿe prue kalt werden vnd sneÿd dÿe press dann dar ein also von kelberss köphenn magstu sÿ auch machen vnd die seint güt dar czü vnd wenn man sweinn köph hat So waÿss man wol wÿe mann dÿe machen schol ein ÿeder maÿster</p>
+        </div>
+        <div type="translation" xml:id="sb2-034-trans" xml:lang="de" corresp="#sb2-034-orig">
+          <p>Willst du eine gute Presse von einem Kalb machen, so brühe das Kalb ab wie eine Sau und ziehe ihm die Haut ab. Zerhaue es in Stücke und siede es ordentlich, und lass die Haut auch darunter mitsieden. Wenn es gesotten ist, so hacke das Fleisch klein, pfeffere es und streue genug Gewürzpulver darein.</p>
+          <p>Und gib es dann in einen Kessel, setze ihn über den Herd und gieße ein wenig daran. Nimm dann ein Tuch, lege einen Teil der Haut darauf und streiche die Haut rundherum daran. Gib das Gehackte darauf, schlage dann das Tuch gut darum, lege dann ein Brett darauf und schwere Steine.</p>
+          <p>Und mache eine gute Brühe von gerösteten Semmeln, Honig und gutem Wein. Halte es dann miteinander über das Feuer und lass es sieden. Streiche es durch ein Tuch und schmecke es mit gutem Gewürzpulver ab. Lass dann die Brühe kalt werden und schneide die Presse dann hinein.</p>
+          <p>So kannst du sie auch von Kalbsköpfen machen, und die sind gut dazu. Und wenn man Schweinsköpfe hat, so weiß man wohl, wie man die machen soll, ein jeder Meister.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="veal" orig="kalb" commodity="wikidata:Q957434" source="#corema-ingredient-index">Kalb</ingredient>
+            </item>
+            <item>
+              <ingredient orig="dÿe haut">Kalbshaut, mitgesotten</ingredient>
+            </item>
+            <item>
+              <ingredient en="pepper" orig="pheffers" commodity="wikidata:Q3143131" source="#corema-ingredient-index">Pfeffer</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="stupp" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürzpulver</ingredient>
+            </item>
+            <item>
+              <ingredient orig="gepetten semelen">Semmeln, geröstet</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="hoenig" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="gutten weinen" commodity="wikidata:Q282" source="#fyndling-ingredient-registry">Wein</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-034-trans" resp="#fyndling">Was ist das? Eine Presse von einem Kalb: Das gesottene Kalbfleisch wird klein gehackt, gepfeffert und mit Gewürzpulver bestreut, kurz im Kessel mit ein wenig Flüssigkeit erwärmt, dann auf die mitgesottene Haut in ein Tuch gelegt, eingeschlagen und unter einem Brett mit schweren Steinen gepresst. Gegessen wird sie kalt, in eine Brühe aus gerösteten Semmeln, Honig und Wein hineingeschnitten.
+
+Was in den Kessel kommt. Der Text sagt nur „gieße ein wenig daran“, nicht was. Die Parallelfassungen derselben Anweisung nennen an dieser Stelle Brühe; naheliegend ist also die Kochbrühe vom Sieden.
+
+Das Pressen. Die Haut liegt unten auf dem Tuch und wird rundherum an das Gehackte gestrichen, das Tuch darüber geschlagen, Brett und Steine obenauf. Wie lange gepresst wird und woran man erkennt, dass die Presse fest genug zum Schneiden ist, sagt der Text nicht. Ein Bindemittel nennt er ebenfalls nicht.
+
+Die Brühe. Geröstete Semmeln, Honig und Wein werden zusammen gesotten und durch ein Tuch gestrichen; die Semmel gibt der Brühe Körper. Abgeschmeckt wird mit „gutem“ Gewürzpulver, welche Gewürze das sind, bleibt offen. Erst wenn die Brühe kalt ist, kommt die Presse hinein.
+
+Praxis. Für den Nachbau braucht man gesottenes Kalbfleisch mit Haut; der Text erlaubt ausdrücklich auch Kalbsköpfe. Die Presse wird kalt gegessen: Das gesottene Fleisch bis zum Anschneiden kühl halten. Zeiten und Mengen gibt der Text nicht an, sie müssen am Herd gefunden werden.</note>
+        <note type="gloss" target="#sb2-034-orig" n="press" resp="#fyndling">Gepresste Fleischspeise: das gesottene, gehackte Fleisch wird mit der Haut in ein Tuch geschlagen und unter Brett und Steinen beschwert. Heute verwandt sind Presskopf und Presssack.</note>
+        <note type="gloss" target="#sb2-034-orig" n="prue daz kalb alss ein saw" resp="#fyndling">Abbrühen mit heißem Wasser, wie man es beim geschlachteten Schwein macht, bevor die Haut abgezogen wird.</note>
+        <note type="gloss" target="#sb2-034-orig" n="stuphs / stupp" resp="#fyndling">Stupp ist Gewürzpulver; „stuphs“ heißt „streue Gewürzpulver darauf“. Welche Gewürze gemeint sind, sagt der Text nicht.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#stupp"/></note>
+        <note type="gloss" target="#sb2-034-orig" n="machs es ab" resp="#fyndling">„Abmachen“ heißt abschmecken, fertig würzen.</note>
+        <note type="interpretive_choice" target="#sb2-034-orig" n="ain prot" resp="#fyndling" subtype="philological">„Ein Brett“: Die Handschrift schreibt deutlich „prot“, im Bairischen sonst die Schreibung für Brot. Brett und Steine pressen hier das eingeschlagene Fleisch; die Parallelfassungen schreiben an derselben Stelle „pret“, „prett“ und „prest“.<list type="alternatives"><item>„Ein Brot“, wörtlich<note type="rationale">Ein Brot unter schweren Steinen ergibt als Pressbrett keinen Sinn; die gleichlautenden Fassungen haben Brett.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-034-orig" n="gepetten semelen" resp="#fyndling" subtype="lexical">„Geröstete Semmeln“: von bähen, rösten (Frisch: „Brod ... bähen“; Adelung: Brot, Semmeln bähen; DWB bähen); eine Parallelfassung schreibt „paeten“.<list type="alternatives"><item>„Gebackene Semmeln“<note type="rationale">Eine Parallelfassung schreibt „packnen semln“; für die Brühe ändert das wenig.</note></item><item>„Geriebene Semmel“<note type="rationale">Für „gepetten“ in keinem Wörterbuch belegt.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-034-orig" n="geuss ein winczigs dar an" resp="#fyndling" subtype="contextual">„Gieße ein wenig daran“, gemeint ist wohl die Kochbrühe vom Sieden: Die Parallelfassungen schreiben „ein winczigs prue“.<list type="alternatives"><item>Wein oder eine andere Flüssigkeit<note type="rationale">Der Text nennt die Flüssigkeit nicht; Wein kommt erst in der Brühe zum Anrichten vor.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Wildbret aus Rindfleisch nachgemacht</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-004/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-004</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-004">
+        <head>Wildbret aus Rindfleisch nachgemacht</head>
+        <div type="original" xml:id="sb2-004-orig" xml:lang="de-x-fnhd" corresp="#sb2-004-trans">
+          <p>Wilpraet von rintfleissch
+
+WIldu machen wilpraet So nÿm ma= gers rintfleisch vnd hack es klain vnd nym ein wein vnd vah ein swais von einem kalb vnd tue den wein dar ein vnd secz auf einen kolen vnd ruer es pis es si= den wirt vnd geuss es dan auf daz fleisch ∴ So veaht es die stalt als wilprat vnd hack dar vnder aÿr vnd geribens prot vnd stupps wol vnd mach dan palen dar aus als die faẅst vnd seued es in einer fleischprüe vnd sneid es dann klain als daz wilprat vnd mach ein guten pfeffern dar zw vnd stupp in wol ab mit guten gewurczen vnd leg daz wilprät dar ein vnd versalcz sein nicht so ist es gut</p>
+        </div>
+        <div type="translation" xml:id="sb2-004-trans" xml:lang="de" corresp="#sb2-004-orig">
+          <p>Wildbret aus Rindfleisch: Willst du ein Wildbret machen, so nimm mageres Rindfleisch und hacke es klein. Nimm einen Wein, fange Blut von einem Kalb auf und gieße den Wein hinein. Setze es auf die Kohlen und rühre es, bis es zu sieden beginnt, und gieße es dann über das Fleisch.</p>
+          <p>So nimmt es die Gestalt an wie Wildbret. Hacke Eier und geriebenes Brot darunter und bestäube es gut. Mache dann Ballen daraus, so groß wie die Fäuste, und siede sie in einer Fleischbrühe. Schneide es dann klein wie das Wildbret.</p>
+          <p>Mache einen guten Pfeffer dazu und bestäube ihn gut mit guten Gewürzen. Lege das Wildbret hinein und versalze es nicht, so ist es gut.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="beef" orig="magers rintfleisch" commodity="wikidata:Q192628" source="#fyndling-ingredient-context">Rindfleisch, mager</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="ein wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="calf blood" orig="ein swais von einem kalb" commodity="wikidata:Q107246442" source="#fyndling-ingredient-context">Kalbsblut</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="aÿr" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Eier</ingredient>
+            </item>
+            <item>
+              <ingredient en="breadcrumb" orig="geribens prot" commodity="wikidata:Q54082577" source="#corema-ingredient-index">Brot, gerieben</ingredient>
+            </item>
+            <item>
+              <ingredient en="meat stock" orig="fleischprüe" commodity="wikidata:Q67860017" source="#fyndling-ingredient-context">Fleischbrühe</ingredient>
+            </item>
+            <item>
+              <ingredient en="pepper" orig="ein guten pfeffern" commodity="wikidata:Q3143131" source="#fyndling-ingredient-registry">Pfeffer (gewürzte Sauce, ohne Rezept)</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="guten gewurczen" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürze</ingredient>
+            </item>
+            <item>
+              <ingredient en="table salt" orig="versalcz sein nicht" commodity="wikidata:Q11254" source="#fyndling-ingredient-registry">Salz (sparsam)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-004-trans" resp="#fyndling">Was ist das? Ein nachgemachtes Wildbret: Mageres Rindfleisch wird klein gehackt und mit heißem Kalbsblut in Wein übergossen, mit Eiern und geriebenem Brot zu faustgroßen Ballen geformt, in Fleischbrühe gesotten, klein geschnitten und in einen Pfeffer gelegt.
+
+Das Blut. Mit „swais“ ist Blut gemeint, nicht Schweiß: In der Jägersprache heißt das Blut des Wildes Schweiß, und die mittelhochdeutschen Wörterbücher kennen „sweizen“ auch als „bluten“. Dieselbe Wendung steht im Kochbuch des Meister Hans (mha-245), wo echtes Hirschwildbret in Wein gesotten und mit dem Blut vom Kalb vermischt wird. Hier wird zuerst das Blut aufgefangen, dann der Wein dazugegossen, beides auf der Glut gerührt, bis es zu sieden beginnt, und heiß über das gehackte Fleisch gegossen. Den Zweck nennt der Text selbst: Danach nimmt das Fleisch die Gestalt an wie Wildbret, das helle Rindfleisch wird also dunkel gefärbt. Wie viel Blut und Wein, sagt das Rezept nicht.
+
+Bestäuben. „Stuppen“ heißt mit feinem Pulver bestäuben, in der Küche meist mit Gewürzpulver. Beim ersten Mal nennt der Text kein Gewürz, beim zweiten Mal nur „gute Gewürze“. Welche gemeint sind, bleibt offen.
+
+Ballen und Pfeffer. Wie lange die Ballen in der Brühe sieden, sagt der Text nicht. Danach werden sie klein geschnitten wie Wildbret und in einen Pfeffer gelegt, eine gewürzte Sauce, die das Rezept nicht beschreibt. Wie ein Pfeffer zu Wildbret gemacht wird, zeigt im Korpus etwa das Kalbs-Wildbret der Berliner Handschrift Ms. germ. qu. 1187 (b4-160): Dort wird Pfefferbrot geröstet, dazu kommen Zwiebel, Apfel und Fett vom Fleisch.
+
+Praxis. Die rohe Masse aus Hackfleisch, Blut und Eiern nach heutigem Maßstab bis zum Sieden kühl halten und die Ballen ganz durchgaren. Salz nur sparsam, der Text warnt ausdrücklich vor dem Versalzen.</note>
+        <note type="gloss" target="#sb2-004-orig" n="veaht es die stalt" resp="#fyndling">Wörtlich „es fängt die Gestalt“, also: es nimmt das Aussehen an, hier das von Wildbret.</note>
+        <note type="gloss" target="#sb2-004-orig" n="stupps" resp="#fyndling">Von „stuppen“, mit feinem Pulver bestäuben, in der Küche meist mit Gewürzpulver. Beim ersten Mal nennt der Text kein Gewürz, beim zweiten Mal „gute Gewürze“.</note>
+        <note type="gloss" target="#sb2-004-orig" n="pfeffern" resp="#fyndling">Ein „Pfeffer“ ist hier eine gewürzte Sauce, in die das Fleisch gelegt wird, nicht das Gewürz allein. Woraus sie besteht, sagt das Rezept nicht.</note>
+        <note type="interpretive_choice" target="#sb2-004-orig" n="swais" resp="#fyndling" subtype="lexical">Blut, vom Kalb aufgefangen. Gestützt durch mhd. „sweizen“ = bluten (Benecke/Müller/Zarncke; Lexer, Nachträge), das Wildblut der Jägersprache, das Kalbsblut in Wein bei Meister Hans (mha-245) und die gleichlautenden Rezepte im Königsberger Kochbuch (koe-007) und bei Philippine Welser (phw-229). Der Zweck im Text, dem Fleisch das Aussehen von Wildbret zu geben, verlangt einen Farbstoff.<list type="alternatives"><item>Schweiß oder Fleischsaft eines Kalbes<note type="rationale">Das heutige Wort liegt nahe, ergibt aber weder Farbe noch Sinn; kein Wörterbuch stützt es für die Küche.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

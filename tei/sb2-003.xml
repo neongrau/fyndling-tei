@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eidottermus mit welschem Wein</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-003/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-003</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-003">
+        <head>Eidottermus mit welschem Wein</head>
+        <div type="original" xml:id="sb2-003-orig" xml:lang="de-x-fnhd" corresp="#sb2-003-trans">
+          <p>Ein gemus von tuttern WIldu machen ein gutes gemus von aÿr= tuettern So nÿm darczw guten walisch= wein vnd ein winczigs semell vnd streich ez dan durch ein tuech mit ein ander vnd tue zukker dar ein habstu dez zuckker nicht so nÿmb honig an di stat vnd tue es in ein klaines hefen vnd secz auf ein kolen vnd ruer ez albeg dar vnd als pald es dan dick wirt So heb es her wider ab vnd versalcz es nicht</p>
+        </div>
+        <div type="translation" xml:id="sb2-003-trans" xml:lang="de" corresp="#sb2-003-orig">
+          <p>Ein Mus von Eidottern: Willst du ein gutes Mus von Eidottern machen, so nimm dazu guten welschen Wein und ein klein wenig Semmel und streiche es dann miteinander durch ein Tuch. Gib Zucker hinein. Hast du keinen Zucker, so nimm Honig an seiner Stelle.</p>
+          <p>Gib es in einen kleinen Topf, setze ihn auf die Kohlen und rühre es ständig. Sobald es dick wird, hebe es wieder herab und versalze es nicht.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="yolk" orig="aÿr= tuettern" commodity="wikidata:Q16336079" source="#fyndling-ingredient-registry">Eidotter</ingredient>
+            </item>
+            <item>
+              <ingredient orig="guten walisch= wein">Welscher Wein, guter</ingredient>
+            </item>
+            <item>
+              <ingredient orig="ein winczigs semell">Semmel, ein klein wenig</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="zukker" commodity="wikidata:Q57656231" source="#corema-ingredient-index">Zucker</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-003-trans" resp="#fyndling">Was ist das? Eine warme, gerührte Eigelbcreme mit Wein, gesüßt mit Zucker oder ersatzweise Honig und mit etwas Semmel gebunden. Sie erinnert an eine Weinschaumcreme, wird aber nicht aufgeschlagen, sondern gerührt, bis sie dick ist.
+
+Die Eidotter. Sie stehen nur in der Überschrift und im ersten Satz ("ein gutes gemus von aÿr tuettern"); ein eigenes "nimm" für sie fehlt. Sie werden zusammen mit Wein und Semmel durch das Tuch gestrichen, das macht die Masse glatt, bevor sie auf die Glut kommt.
+
+Die Semmel. "Ein winczigs semell" heißt ein klein wenig Semmel, nicht eine kleine ganze Semmel. Semmel kann das feine Weizenbrot ebenso meinen wie das feine Weizenmehl; die verwandten Fassungen nennen geriebene Semmel, eine Semmelmehl. Heute nimmt man am einfachsten etwas geriebene Weißbrotkrume; feines Weizenmehl ist die historische Alternative.
+
+Mengen und Ende. Ein Verhältnis von Dottern zu Wein nennt der Text nicht, auch keine Zeit. Das Zeichen für das Ende gibt er selbst: Sobald es dick wird, wird der Topf herabgehoben. Das ständige Rühren auf den Kohlen verhindert, dass das Eigelb ansetzt oder gerinnt.
+
+Praxis. Dotter, Wein und etwas geriebene Krume durch ein Tuch streichen (heute geht auch ein feines Sieb), Zucker oder Honig einrühren, im kleinen Topf auf mäßiger Glut ständig rühren, bis die Masse dick ist, und sofort vom Feuer nehmen. Salz höchstens sparsam. Die Zubereitungszeit von etwa 20 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#sb2-003-orig" n="walisch wein" resp="#fyndling">Welscher Wein ist Wein aus romanischen Ländern, etwa aus Italien. Ob er süß oder trocken sein soll, sagt der Text nicht; er verlangt nur guten.</note>
+        <note type="interpretive_choice" target="#sb2-003-orig" n="semell" resp="#fyndling" subtype="lexical">Semmel, also feines Weizenbrot, von dem ein klein wenig mit den Dottern und dem Wein durch das Tuch gestrichen wird. Verwandte Fassungen sprechen von 'ein wenig geriben semel' (Rott am Inn) und 'ein wenig semel' (Regensburg).<list type="alternatives"><item>Semmelmehl, feines Weizenmehl<note type="rationale">Mittelhochdeutsch sëmel bedeutet auch das feine Weizenmehl selbst (Lexer), und das Michaelbeurer Kochbuch schreibt an dieser Stelle 'ein wenig semel mel'. Die Handschrift sagt nur 'semell', beides bindet beim Durchstreichen.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

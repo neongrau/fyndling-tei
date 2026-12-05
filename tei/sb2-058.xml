@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Grünes Gebackenes: gefüllte Fladenrollen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-058/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-058</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-058">
+        <head>Grünes Gebackenes: gefüllte Fladenrollen</head>
+        <div type="original" xml:id="sb2-058-orig" xml:lang="de-x-fnhd" corresp="#sb2-058-trans">
+          <p>WIldu grünn Gepachens von gruen plettern plettern Pachen So muestu gücz gewurcz han vnd die fuell get von aÿren dar vnd die fäll streich auff das plat vnd wind daz plat vnd wann es vmb vnd vmb gewunden ist so tue saffrian dar czẅ vnd wildu es nicht von aÿren haben So nÿmb wein an die stat vnd wenn der taig nun gmacht ist So nÿm ein Smalcz in ein phann vnd stos die oerter paÿdew in den taig vnd pach es an die stat vnd wen es gepachen ist So leg es fuer dich auff den tisch vnd sneÿd es nach der leng oder nach der twiricht oder wie du wild vnd tue nach edlen lauff vnd schuet czuckker dar auff</p>
+        </div>
+        <div type="translation" xml:id="sb2-058-trans" xml:lang="de" corresp="#sb2-058-orig">
+          <p>Willst du grüne Fladen backen, so musst du gutes Gewürz haben. Die Füllung kommt von Eiern. Streiche die Füllung auf den Fladen und wickle den Fladen. Wenn er rundherum gewickelt ist, so gib Safran dazu. Willst du es nicht von Eiern haben, so nimm Wein an ihrer Statt.</p>
+          <p>Wenn der Teig nun gemacht ist, so nimm Schmalz in eine Pfanne, stoße beide Enden in den Teig und backe es sogleich. Wenn es gebacken ist, so leg es vor dich auf den Tisch und schneide es der Länge nach oder quer oder wie du willst. Verfahre nach edlem Brauch und schütte Zucker darauf.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="flatbread" orig="gruen plettern" commodity="wikidata:Q666242" source="#fyndling-ingredient-name">Fladen</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="aÿren" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Eier</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="gücz gewurcz" commodity="wikidata:Q42527" source="#fyndling-ingredient-name">Gutes Gewürz</ingredient>
+            </item>
+            <item>
+              <ingredient en="saffron" orig="saffrian" commodity="wikidata:Q25434" source="#corema-ingredient-index">Safran</ingredient>
+            </item>
+            <item>
+              <ingredient orig="taig">Teig</ingredient>
+            </item>
+            <item>
+              <ingredient en="animal fat" orig="Smalcz" commodity="wikidata:Q1423543" source="#fyndling-ingredient-context">Schmalz</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="czuckker" commodity="wikidata:Q57656231" source="#corema-ingredient-index">Zucker</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-058-trans" resp="#fyndling">Was ist das? Dünne Fladen werden mit einer Füllung aus Eiern bestrichen und aufgewickelt, an beiden Enden in einen Teig gestoßen und sogleich in Schmalz gebacken. Danach schneidet man sie der Länge nach oder quer und gibt Zucker darauf. Heute erinnert das an gebackene, gefüllte Palatschinken.
+
+Fladen und Teig. Woraus Fladen und Teig sind, sagt das Rezept nicht. Dieses Buch backt seine Fladen sonst aus Eiern in der Pfanne, und das Mondseer Kochbuch backt gefüllte Fladen in einem Teig aus Eiern. Heute nimmt man für den Teig meist einen dickflüssigen Ausbackteig aus Mehl und Ei; das ist eine moderne Annahme.
+
+Die Enden. Der Teig an beiden Enden verschließt die Rolle, so bleibt die Eierfüllung beim Backen darin. Der Text nennt nur die Enden, nicht die ganze Rolle.
+
+Safran und Wein. Der Safran kommt nach dem Aufwickeln dazu; wohin, sagt der Text nicht. Ebenso offen bleibt, ob der Wein, der die Eier ersetzen kann, in die Füllung oder in den Teig gehört.
+
+Praxis. Fladen backen, die Eierfüllung aufstreichen, aufwickeln, die Enden in den Teig stoßen und sofort in heißem Schmalz backen; die Eierfüllung muss in der Rolle durchgaren. Heißes Schmalz spritzt beim Einlegen. Die Zubereitungszeit von etwa 60 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#sb2-058-orig" n="plettern / plat" resp="#fyndling">Wörtlich ‚Blätter‘, ‚Blatt‘: dünne Fladen aus der Pfanne, wie dieses Buch sie auch für den dreifarbigen Eierfladen und für die Morcheln auf dem Fladen braucht. Wie sie hier gemacht werden, sagt das Rezept nicht.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#plat"/></note>
+        <note type="gloss" target="#sb2-058-orig" n="oerter" resp="#fyndling">Die Enden (mittelhochdeutsch ort, Ende, Spitze), hier die beiden offenen Enden des aufgewickelten Fladens. paÿdew heißt ‚beide‘.</note>
+        <note type="gloss" target="#sb2-058-orig" n="twiricht" resp="#fyndling">Quer, zu mittelhochdeutsch twerch ‚quer, schräg‘ (Lexer, Benecke/Müller/Zarncke).</note>
+        <note type="interpretive_choice" target="#sb2-058-orig" n="grünn / gruen plettern" resp="#fyndling" subtype="lexical" cert="unknown">‚Grün‘ bleibt wörtlich stehen. Lexer belegt grüene als Farbe und als ‚frisch, roh‘ (grüenez vleisch). Ein Färbemittel nennt der Text nicht, deshalb wird keines ergänzt.<list type="alternatives"><item>grün gefärbt, etwa mit Petersilie<note type="rationale">Im selben Buch (dreifarbiger Eierfladen) und im Mondseer Kochbuch (mon-174) werden Eierfladen mit Petersilie grün gefärbt. Hier steht keine Petersilie.</note></item><item>frisch, roh: noch ungebackene Fladen<note type="rationale">Lexer kennt ‚frisch, roh‘. Dagegen spricht, dass solche Fladen sonst in der Pfanne gebacken werden, bevor man sie füllt.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-058-orig" n="stos die oerter paÿdew in den taig" resp="#fyndling" subtype="contextual">Beide Enden der Rolle werden in den Teig gestoßen, der eben gemacht wurde (‚wenn der taig nun gmacht ist‘); der Teig verschließt die Enden. Das Mondseer Kochbuch backt gefüllte Fladen ebenso in einem Teig (mon-174: ‚mach ein taig von airen vnd pachs dar Inne‘).<list type="alternatives"><item>Die Ränder werden zusammengedrückt, bis sie verschmelzen<note type="rationale">So deutet das Kochbuch des Meisters Hans (mha-254) seine Fassung ‚in ainen taig‘. Hier steht der bestimmte Artikel ‚den taig‘, der auf den gemachten Teig zurückweist.</note></item><item>Die ganze Rolle durch den Teig ziehen<note type="rationale">Der Text nennt nur die beiden Enden.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-058-orig" n="nÿmb wein an die stat" resp="#fyndling" subtype="contextual">Wein an Stelle der Eier. Ob er die Eier in der Füllung oder im Teig ersetzt, sagt der Text nicht; der Satz steht zwischen dem Safran und ‚wenn der taig nun gmacht ist‘.<list type="alternatives"><item>nur im Teig<note type="rationale">Das Kochbuch des Meisters Hans (mha-254) verbindet den Satz mit dem Anmachen des Teigs; eine Füllung aus Wein allein ließe sich nicht aufstreichen.</note></item><item>nur in der Füllung<note type="rationale">Die Füllung ist das Einzige, das der Text ausdrücklich ‚von aÿren‘ nennt.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-058-orig" n="nach edlen lauff" resp="#fyndling" subtype="lexical" cert="unknown">‚Nach edlem Brauch‘: lauf als Gewohnheit, Sitte (Frisch 1741: ‚Lauf, die Gewohnheit, mos, consuetudo‘). Lexer und Benecke/Müller/Zarncke führen louf nur als Lauf, Gang, Umlauf; ein Beleg aus der Küchensprache fehlt.<list type="alternatives"><item>Rest einer Anweisung zum Zucker<note type="rationale">Im Kochbuch des Meisters Hans (mha-254) steht an dieser Stelle ‚thue oder sae zucker darauf‘; die Wendung ‚nach edlen lauff‘ hat keine der Parallelfassungen.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

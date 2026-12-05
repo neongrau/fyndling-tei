@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Latwerge aus Regelbirnen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-006/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-006</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-006">
+        <head>Latwerge aus Regelbirnen</head>
+        <div type="original" xml:id="sb2-006-orig" xml:lang="de-x-fnhd" corresp="#sb2-006-trans">
+          <p>Latwarÿ von Regelpiren WIldu machen gut latwarÿ von Regel= piren So schel dÿ piren schon vnd sneÿt si zw virtailen vnd tue di keren dar aus vnd tü si dan di piren in ein hefen vnd secz sÿ auf ein glut vnd geuss ein virtail wasser dan an vnd vermach den hafen daz der tumst nicht aus ge wenn si sein dan geinug haben So stoss si klain vnd tu es in ein ke= ssel vnd secz auf einen drifuz vber ein gute glut vnd ruer es albeg vnd ÿe peÿ ein weil so geüss ein winczigs honig dar an vnd stupp si wol ab mit gutem geburcz so werdent si gar gut</p>
+        </div>
+        <div type="translation" xml:id="sb2-006-trans" xml:lang="de" corresp="#sb2-006-orig">
+          <p>Willst du eine gute Latwerge aus Regelbirnen machen, so schäle die Birnen sauber und schneide sie in Viertel. Nimm die Kerne heraus und gib die Birnen dann in einen Topf. Setze ihn auf eine Glut, gieß ein Viertel Wasser daran und verschließ den Topf, damit der Dampf nicht entweicht.</p>
+          <p>Wenn sie dann genug haben, stoße sie klein, gib es in einen Kessel und setze ihn auf einen Dreifuß über eine gute Glut. Rühre es ständig und gieß von Zeit zu Zeit ein winziges bisschen Honig daran. Bestäube sie gut mit gutem Gewürz, so werden sie sehr gut.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="pear" orig="Regelpiren" commodity="wikidata:Q13099586" source="#corema-ingredient-index">Regelbirnen</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="wasser" commodity="wikidata:Q283" source="#corema-ingredient-index">Wasser, ein Viertel</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honig" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="gutem geburcz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-006-trans" resp="#fyndling">Was ist das? Eine Latwerge aus Birnen: Die Regelbirnen werden geschält, geviertelt und entkernt, im verschlossenen Topf mit einem Viertel Wasser auf der Glut gegart, klein gestoßen und dann im Kessel auf dem Dreifuß unter ständigem Rühren eingekocht, mit kleinen Gaben Honig und gutem Gewürz.
+
+Zwei Garstufen. Zuerst bleibt der Topf zu, „daz der tumst nicht aus ge“: Die Birnen garen im eigenen Dampf, bis sie „genug haben“, also weich genug zum Stoßen sind. Erst das Mus kommt in den offenen Kessel. Wie dick es am Ende sein soll, sagt der Text nicht; die Weichsel-Latwerge zwei Rezepte zuvor kocht so lange, bis man sie nicht mehr rühren kann.
+
+Honig und Gewürz. Der Honig kommt nur „ein winczigs“ auf einmal, aber immer wieder, solange gerührt wird. Das Gewürz ist nicht benannt; welche Gewürze man nimmt, bleibt offen.
+
+Praxis. Der Kessel steht über Glut, nicht über offener Flamme, und das Mus will ständig gerührt sein, sonst setzt es an. Eindickendes Mus spritzt, also mit Abstand rühren. Die Zubereitungszeit von etwa zwei Stunden ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#sb2-006-orig" n="Latwarÿ" resp="#fyndling">Latwerge: ein durch Einkochen dick gewordenes Fruchtmus, hier mit Honig und Gewürz. Das Wort kommt vom lateinischen electuarium und bezeichnete auch eine Arznei in Breiform; dieses Rezept nennt keinen Heilzweck.</note>
+        <note type="gloss" target="#sb2-006-orig" n="virtail wasser" resp="#fyndling">Ein Viertel ist ein altes Flüssigkeitsmaß. Wie groß es hier ist, sagt der Text nicht.</note>
+        <note type="gloss" target="#sb2-006-orig" n="stupp si wol ab mit gutem geburcz" resp="#fyndling">stuppen heißt mit Pulver bestreuen, auch allgemein würzen; geburcz ist Gewürz. Welche Gewürze, nennt der Text nicht.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#stupp"/></note>
+        <note type="interpretive_choice" target="#sb2-006-orig" n="Regelpiren" resp="#fyndling" subtype="lexical">Regelbirnen, eine alte Birnensorte: Lexer nennt die regelbir eine Abart der Königsbirne, das Frühneuhochdeutsche Wörterbuch eine Birnensorte, das Grimmsche Wörterbuch eine Birnenart. Der Text spricht danach zweimal nur von „piren“. Welche heutige Sorte gemeint ist, bleibt offen.<list type="alternatives"><item>Mispeln<note type="rationale">Verworfen: kein Wörterbuch stützt das, und der Text nennt die Früchte ausdrücklich Birnen.</note></item><item>Birnen allgemein<note type="rationale">Für das Nachkochen gleichwertig, aber „Regel-“ bezeichnet eine benannte Sorte, keine beliebige Birne.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

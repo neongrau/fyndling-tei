@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weißes Mus mit Schweinefleisch</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-055/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-055</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-055">
+        <head>Weißes Mus mit Schweinefleisch</head>
+        <div type="original" xml:id="sb2-055-orig" xml:lang="de-x-fnhd" corresp="#sb2-055-trans">
+          <p>Ein weiss gemuess
+
+WIldu haben ein weisses gemüss daz get von mandel dar vnd darczwe müstu sweinens fleisch han ein magers vnd ein faistes vnd lass daz sÿeden an dÿe stat vnd hack daz klain So wirt das gemuess rainn czückker müstu dar czw han wann es wert suess da von etc.</p>
+        </div>
+        <div type="translation" xml:id="sb2-055-trans" xml:lang="de" corresp="#sb2-055-orig">
+          <p>Willst du ein weißes Mus haben, das aus Mandeln gemacht wird, so musst du dazu Schweinefleisch haben, ein mageres und ein fettes. Lass es sogleich sieden und hacke es klein.</p>
+          <p>So wird das Mus rein. Zucker musst du dazu haben, denn davon wird es süß. Und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="almond" orig="mandel" commodity="wikidata:Q184357" source="#corema-ingredient-index">Mandeln</ingredient>
+            </item>
+            <item>
+              <ingredient en="pork" orig="sweinens fleisch han ein magers" commodity="wikidata:Q191768" source="#fyndling-ingredient-context">Schweinefleisch, mager</ingredient>
+            </item>
+            <item>
+              <ingredient en="fat" orig="ein faistes" commodity="wikidata:Q912613" source="#corema-ingredient-index">Schweinefleisch, fett</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="czückker" commodity="wikidata:Q57656231" source="#corema-ingredient-index">Zucker</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-055-trans" resp="#fyndling">Was ist das? Ein weißes Mus, dessen Grundlage Mandeln sind, mit magerem und fettem Schweinefleisch, das gesotten und klein gehackt wird, und mit Zucker gesüßt. Der Text endet nach dem Zucker mit „etc.“: Womit das Fleisch gesotten wird, wie die Mandeln verarbeitet werden und wie alles zum Mus zusammenkommt, sagt er nicht.
+
+Mager und fett. Verlangt sind beide Sorten Fleisch. In der Küche gibt das fette Stück dem gehackten Fleisch Schmelz, das magere die Substanz.
+
+Sogleich sieden. „an dÿe stat“ heißt sogleich: Das Fleisch kommt ohne weitere Vorbereitung zum Sieden. Eine Dauer nennt der Text nicht; gar muss es sein, damit es sich klein hacken lässt.
+
+Die Mandeln. Offen ist, wie sie ins Mus kommen. Naheliegend ist der Weg, den das Buch beim Blancmanger von Huhn und Hecht (sb2-020) beschreibt: gesottenes, gehacktes Fleisch in eine dicke Mandelmilch, gezuckert, auf der Glut gerührt, damit es weiß bleibt. Für dieses Rezept ist das eine Hypothese. Heute einfacher, und ausdrücklich modern: gemahlene Mandeln mit etwas Sud vom Fleisch anrühren.
+
+Rein. „So wirt das gemuess rainn“: Das Mus soll rein, also hell und sauber werden. Ein Gewürz nennt der Text nicht.
+
+Praxis. Mageres und fettes Schweinefleisch sieden, bis es gar ist, und auf dem Brett klein hacken. Mit den Mandeln zu einem Mus verbinden und mit Zucker süßen. Mengen und Flüssigkeit nach Gefühl, der Text gibt keine an. Schweinefleisch vollständig durchgaren.</note>
+        <note type="gloss" target="#sb2-055-orig" n="gemuess" resp="#fyndling">Mus, eine breiige gekochte Speise, nicht Gemüse im heutigen Sinn.</note>
+        <note type="gloss" target="#sb2-055-orig" n="rainn" resp="#fyndling">Rein im Sinn von sauber, hell, schön. Dasselbe Wort beschreibt im Buch eine gelungene Salsenfarbe und eine klare Brühe.</note>
+        <note type="interpretive_choice" target="#sb2-055-orig" n="an dÿe stat" resp="#fyndling" subtype="lexical">„sogleich, auf der Stelle“: Schmeller (Bayerisches Wörterbuch) führt „an der Statt, an Statt, an Stett“ als „auf der Stelle, sogleich“, Lexer „an der stat“ ebenso. Im selben Buch wird die Wendung beim Sieden durchweg so gelesen.<list type="alternatives"><item>„sieden, bis es gar ist“<note type="rationale">So geben die fast wortgleichen Fassungen im Mondseer Kochbuch und im Regensburger Kochbuch die Stelle wieder. Ein Wörterbuch belegt diese Bedeutung nicht; im Kochbuch des Meisters Hans steht dafür „pisz an die stat“ mit „bis“, das hier fehlt.</note></item><item>„anstatt“<note type="rationale">So steht die Wendung im Buch nur, wenn ein ersetztes Ding genannt ist; hier fehlt es.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-055-orig" n="daz get von mandel dar" resp="#fyndling" subtype="contextual">„das aus Mandeln gemacht wird“: Die Mandeln sind die Grundlage des Muses; wie sie verarbeitet werden, sagt der Text nicht.<list type="alternatives"><item>Mandelmilch als Grundlage, in die das gehackte Fleisch kommt<note type="rationale">So verfährt das Buch beim Blancmanger von Huhn und Hecht. Hier ist keine Milch genannt, deshalb bleibt es eine Hypothese.</note></item><item>gestoßene Mandeln, mit dem gehackten Fleisch vermengt<note type="rationale">Ebenso möglich; der Text bricht ab, bevor er die Mandeln wieder aufnimmt.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kolbeneier am Hölzchen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-037/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-037</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-037">
+        <head>Kolbeneier am Hölzchen</head>
+        <div type="original" xml:id="sb2-037-orig" xml:lang="de-x-fnhd" corresp="#sb2-037-trans">
+          <p>Kolblatÿ aÿr
+
+WIldu machen kolblat aÿer So reib reib ein winczigs semmel klain vnd muskat vnd salcz ein wincziges vnd prich dann die aÿr peÿ dem Spiczs auff vnd tue daz weÿss her auss vnd mach inn ÿecz aÿ ain helczel vnd ? tue dann die fuell dar ein vnd ruer ess mit dem hoelczel d durch ein ander vnd lass dÿe hoelczel dar inn stecken vnd leg ez czü dem fewer vnd lass pratten vnd an dreÿ musskatten hastu ge= ueg czwe czweliff aÿeren vnd gib ess dann hin etc.</p>
+        </div>
+        <div type="translation" xml:id="sb2-037-trans" xml:lang="de" corresp="#sb2-037-orig">
+          <p>Willst du Kolbeneier machen, so reibe ein klein wenig Semmel klein und Muskatblüte und ein klein wenig Salz. Brich dann die Eier an der Spitze auf und tu das Weiße heraus. Steck in jedes Ei ein Hölzchen und tu dann die Füllung hinein. Rühr es mit dem Hölzchen durcheinander und lass die Hölzchen darin stecken. Leg es zum Feuer und lass es braten.</p>
+          <p>An drei Muskatblüten hast du genug für zwölf Eier. Dann trag es auf.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item><ingredient en="chicken egg" orig="czweliff aÿeren" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Eier</ingredient> - 12</item>
+            <item>
+              <ingredient orig="ein winczigs semmel">Semmel, ein klein wenig, klein gerieben</ingredient>
+            </item>
+            <item><ingredient en="mace" orig="muskat" commodity="wikidata:Q1882876" source="#fyndling-ingredient-context">Muskatblüte (Macis), drei auf zwölf Eier</ingredient> - 3</item>
+            <item>
+              <ingredient orig="salcz ein wincziges">Salz, ein klein wenig</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-037-trans" resp="#fyndling">Was ist das? Eier, die in der eigenen Schale mit einer Füllung aus geriebener Semmel, Muskatblüte und Salz gebraten werden. Ein Hölzchen in jedem Ei dient erst zum Rühren und bleibt dann als Stiel stecken; so gleicht das Ei einem kleinen Kolben, daher der Name.
+
+Der Dotter bleibt im Ei. Herausgenommen wird nur das Weiße. Die Füllung kommt zum Dotter in die Schale und wird dort mit dem Hölzchen verrührt; die Semmel bindet die Masse.
+
+Am Feuer. „leg ez czü dem fewer“: die Eier kommen an das Feuer, nicht hinein. Ob sie liegen oder aufrecht in der heißen Asche stehen, sagt der Text nicht. Eine Garzeit oder ein Zeichen, wann sie fertig sind, nennt er ebenfalls nicht.
+
+Muskatblüte. Drei Muskatblüten reichen nach dem Text für zwölf Eier. Gemeint ist die Blüte, nicht die Nuss.
+
+Praxis. Heute stellt man die Eier am einfachsten aufrecht in die heiße Asche neben der Glut. Sie sind fertig, wenn die Masse in der Schale fest geworden ist; der Dotter muss durchgaren. Die Schale wird heiß, man fasst das Ei am Hölzchen.</note>
+        <note type="gloss" target="#sb2-037-orig" n="winczigs / wincziges" resp="#fyndling">„Ein winzig“ heißt ein klein wenig. Eine genaue Menge für Semmel und Salz nennt der Text nicht.</note>
+        <note type="interpretive_choice" target="#sb2-037-orig" n="kolblat aÿer" resp="#fyndling" subtype="lexical">Kolbeneier, also kolbenförmige Eier: „kolblat“ ist ein Form-Adjektiv zu „Kolben“ (Keule) wie bairisch „kolbet, kölwat“ = kolbig (Goetze, Frühneuhochdeutsches Glossar) und steirisch „kolbet“ = kolbenförmig (Unger-Khull). Im Wiener Handwerksordnungsbuch stehen Messergriffe „kolblat oder gespitzlatt“. Das Ei mit dem Hölzchen darin gleicht einem kleinen Kolben am Stiel. Das Regensburger Kochbuch nennt dasselbe Gericht „kolbat ayr“.<list type="alternatives"><item>Kohlblatt-Eier<note type="rationale">„kôlblat“ = Kohlblatt ist ein Hauptwort (Mittelniederdeutsches Wörterbuch; Frühneuhochdeutsches Wörterbuch unter kol). Im Rezept kommen weder Kohl noch ein Blatt vor, daher verworfen.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-037-orig" n="muskat / dreÿ musskatten" resp="#fyndling" subtype="lexical">Muskatblüte (Macis). Gezählt wird „an dreÿ musskatten“ für zwölf Eier; drei ganze Nüsse wären dafür viel zu viel. Das Regensburger Kochbuch liest in derselben Anweisung Muskatblüte.<list type="alternatives"><item>Muskatnuss<note type="rationale">„muskât“ heißt in den Wörterbüchern meist die Nuss (Benecke/Müller/Zarncke; Frühneuhochdeutsches Wörterbuch). Die Menge von drei Stück auf zwölf Eier spricht dagegen.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-037-orig" n="vnd ? tue dann die fuell" resp="#fyndling" subtype="philological">Kein Wort fehlt. Der Schreiber hat nach „ain helczel“ zu „dar inn stöckhen“ (darin stecken) angesetzt, das gestrichen, einen Buchstaben begonnen und abgebrochen und dann mit „tue dann die fuell dar ein“ weitergeschrieben. Die Anweisung, die Hölzchen stecken zu lassen, folgt weiter unten.<list type="alternatives"><item>An der Stelle ist ein Arbeitsschritt verloren<note type="rationale">In der Handschrift stehen dort nur die Streichung und ein abgebrochener Buchstabe; die verwandten Fassungen gehen ebenfalls direkt vom Hölzchen zur Füllung.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-037-orig" n="tue daz weÿss her auss" resp="#fyndling" subtype="contextual">Nur das Eiweiß kommt heraus, der Dotter bleibt in der Schale und wird mit der Füllung verrührt.<list type="alternatives"><item>Das ganze Ei wird geleert<note type="rationale">Der Text nennt nur „das Weiße“; das Rühren „durch ein ander“ in der Schale setzt etwas voraus, mit dem die Füllung vermischt wird.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

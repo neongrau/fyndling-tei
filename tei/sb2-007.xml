@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mus von Kuhlunge mit Speckwürfeln</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-007/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-007</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-007">
+        <head>Mus von Kuhlunge mit Speckwürfeln</head>
+        <div type="original" xml:id="sb2-007-orig" xml:lang="de-x-fnhd" corresp="#sb2-007-trans">
+          <p>∴Ein gemus von kuelungelen
+
+WIldu machen ein gemus von kuelun= gelen wen di nu gesoten ist / So ha= kk seÿ klain vnd tue seÿ in ein gute fleisch= prue vnd secz auf ein gute glut vnd laz mer sieden vnd reib ein prot darin vnd stuppz wol ab vnd sneÿd dar in speckch klain vnd wurffellot vnd smelcz in ein pfann wen du das gemus an richtest So tü den speckch dar an vnd versalcz nicht so ist es gut</p>
+        </div>
+        <div type="translation" xml:id="sb2-007-trans" xml:lang="de" corresp="#sb2-007-orig">
+          <p>Willst du ein Mus von Kuhlunge machen: Wenn sie nun gesotten ist, so hacke sie klein und gib sie in eine gute Fleischbrühe. Setze es auf eine gute Glut, lass es weiter sieden und reibe ein Brot hinein. Bestäube es gut mit Gewürzpulver.</p>
+          <p>Schneide dazu Speck klein und würfelig und lass ihn in einer Pfanne aus. Wenn du das Mus anrichtest, so gib den Speck darauf. Versalze es nicht, so ist es gut.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="kuelungelen">Rinderlunge</ingredient>
+            </item>
+            <item>
+              <ingredient en="meat stock" orig="ein gute fleischprue" commodity="wikidata:Q67860017" source="#fyndling-ingredient-context">Fleischbrühe</ingredient>
+            </item>
+            <item>
+              <ingredient en="bread" orig="ein prot" commodity="wikidata:Q7802" source="#corema-ingredient-index">Brot, gerieben</ingredient>
+            </item>
+            <item>
+              <ingredient orig="stuppz wol ab">Gewürzpulver</ingredient>
+            </item>
+            <item>
+              <ingredient en="bacon" orig="speckch" commodity="wikidata:Q11106" source="#fyndling-ingredient-registry">Speck</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-007-trans" resp="#fyndling">Was ist das? Ein herzhaftes Mus aus Kuhlunge, das die gesottene Lunge voraussetzt: Der Text beginnt mit „wenn sie nun gesotten ist“ und sagt nicht, wie lange oder worin sie vorher gesotten wird.
+
+Bindung und Würze. Die gehackte Lunge zieht in Fleischbrühe auf der Glut weiter, also bei gleichmäßiger, nicht zu starker Hitze. Das hineingeriebene Brot bindet die Brühe zum Mus. Danach wird es mit Gewürzpulver bestäubt; welche Gewürze, lässt der Text offen.
+
+Der Speck. Er wird klein gewürfelt, in der Pfanne ausgelassen und erst beim Anrichten auf das Mus gegeben, nicht mitgekocht. Die einzige Warnung des Textes gilt dem Salz: Brühe und Speck bringen schon Salz mit.
+
+Praxis. Die Lunge vollständig gar sieden, bevor sie gehackt wird; beim Speckauslassen mit dem heißen Fett vorsichtig sein. Die Zubereitungszeit von etwa 90 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#sb2-007-orig" n="kuelungelen" resp="#fyndling">Kuhlunge: kue ist die Kuh, lungel eine alte, vor allem oberdeutsche Nebenform zu Lunge (so bei Lexer und im Grimmschen Wörterbuch).</note>
+        <note type="gloss" target="#sb2-007-orig" n="gemus" resp="#fyndling">Mus meint hier eine breiige, mit Brot gebundene Speise aus Fleischware und Brühe, kein Obstmus.</note>
+        <note type="interpretive_choice" target="#sb2-007-orig" n="stuppz wol ab" resp="#fyndling" subtype="lexical">Bestäube es gut mit Gewürzpulver. stuppz ist stupp es; stuppen heißt im Bairischen, eine Speise mit gepulvertem Gewürz bestreuen (Schmeller, Bayerisches Wörterbuch, s. v. Stupp: Speisen stuppen mit Pfeffer oder andern pulverisierten Gewürzen). Im selben Buch steht das Wort ebenso für Gewürzpulver. Welches Gewürz, sagt der Text nicht.<list type="alternatives"><item>Bestreue es dann (ohne Angabe, womit)<note type="rationale">So übersetzt die fast gleichlautende Fassung im Mondseer Kochbuch vorsichtig. Das Wort selbst trägt aber schon die Bedeutung Gewürzpulver; ein anderes Pulver nennt der Text nicht.</note></item><item>Mit Mehl bestäuben<note type="rationale">stuppen kann im Teig-Zusammenhang auch Mehl meinen. Hier bindet das geriebene Brot, ein Mehlschritt passt nicht.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-007-orig" n="sneÿd dar in speckch" resp="#fyndling" subtype="contextual">Schneide dazu Speck: Der Speck wird für das Mus zubereitet, in der Pfanne ausgelassen und erst beim Anrichten daraufgegeben (so tü den speckch dar an). Die fast gleichlautende Fassung im Mondseer Kochbuch hat an dieser Stelle kein dar in.<list type="alternatives"><item>Schneide Speck in das Mus hinein<note type="rationale">Wörtlich möglich, dann käme der Speck zweimal ins Gericht; der folgende Pfannen- und Anrichteschritt spricht dagegen.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

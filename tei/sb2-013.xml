@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Riesenei aus dreißig Eiern</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-013/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-013</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-013">
+        <head>Riesenei aus dreißig Eiern</head>
+        <div type="original" xml:id="sb2-013-orig" xml:lang="de-x-fnhd" corresp="#sb2-013-trans">
+          <p>∴ Dreÿssigk aÿr zw ainem
+
+WIldu machen dreissigk oder vir= czigk aÿr czw ainem So nÿmb czwo saw Sawplatern ain klaine vnd ain grossew vnd nÿm dan die klainen die swaib ÿnen mit wasser schon vnd klop dÿ aÿr vnd schaid den tater pesunder vnd daz weis pesunder vnd geus den den klopfften tutter in di klaine plater vnd nea si zw wan si vol seÿ wordem vnd wirff seÿ in einen hafen vnd laz den tutter also siden pis er hert werd vnd nÿm den di grosse platter vnd swaib die auch gar schon vnd sneÿd oben ein loch hin ein als groß als der tuter seÿ vnd den schewb dan hin ein aber di plater sneÿd vnd laz am ersten schon von dem tutter vnd nae dan die grossen plater schon czw nur daz ein trachtir mog gesteken vnd klopp dan daz weis durch einander vnd geuss durch den trachter hin ein auf den gesoten tutter pis di selb plater von den weÿssen vol werd vnd nae si dan gar czw vnd wirff auf ein fleisch od in ein hafen vnd laz sieden / So wirt es dan ain aÿ vnd gib es dan hin vnd ein essig darzw</p>
+        </div>
+        <div type="translation" xml:id="sb2-013-trans" xml:lang="de" corresp="#sb2-013-orig">
+          <p>Willst du dreißig oder vierzig Eier zu einem machen, so nimm zwei Saublasen, eine kleine und eine große. Nimm dann die kleine, schwenke sie innen mit Wasser sauber aus. Klopfe die Eier auf und scheide den Dotter für sich und das Weiße für sich.</p>
+          <p>Gieß den geschlagenen Dotter in die kleine Blase und nähe sie zu, wenn sie voll geworden ist. Wirf sie in einen Topf und lass den Dotter so lange sieden, bis er hart wird.</p>
+          <p>Nimm dann die große Blase und schwenke auch sie ganz sauber aus. Schneide oben ein Loch hinein, so groß, wie der Dotter ist, und schiebe ihn dann hinein. Die Blase aber schneide und löse sie zuerst sauber vom Dotter.</p>
+          <p>Nähe dann die große Blase sauber zu, nur so, dass ein Trichter hineingesteckt werden kann. Schlage dann das Weiße durcheinander und gieß es durch den Trichter hinein auf den gesottenen Dotter, bis dieselbe Blase vom Weißen voll wird. Nähe sie dann ganz zu, wirf sie auf ein Fleisch oder in einen Topf und lass sie sieden.</p>
+          <p>So wird es dann ein Ei. Gib es dann hin und einen Essig dazu.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="dreissigk oder vir= czigk aÿr">Eier, dreißig oder vierzig</ingredient>
+            </item>
+            <item>
+              <ingredient en="vinegar" orig="essig" commodity="wikidata:Q41354" source="#corema-ingredient-index">Essig</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-013-trans" resp="#fyndling">Was wird hier gemacht? Aus dreißig oder vierzig Eiern entsteht ein einziges großes Ei. Der geschlagene Dotter siedet in einer kleinen, zugenähten Saublase, bis er hart ist. Dann wird die Blase abgelöst und die Dotterkugel durch ein Loch in eine größere Blase geschoben. Diese wird bis auf eine Öffnung für den Trichter zugenäht, das geschlagene Weiße hineingegossen, die Blase ganz geschlossen und gesotten, auf einem Fleisch oder in einem Topf. Aufgetragen wird das Ei mit Essig.
+
+Funktioniert das? Die Blase hält die Masse in Form, solange sie im siedenden Wasser fest wird. Ein Zeichen für das Ende nennt der Text nur beim Dotter: Er soll hart sein. Wie lange das Weiße siedet, sagt er nicht, auch nicht, ob die Dotterkugel in der Mitte bleibt.</note>
+        <note type="gloss" target="#sb2-013-orig" n="Sawplatern / plater" resp="#fyndling">Saublase, die Harnblase des Schweins. Hier die Hülle, in der zuerst der Dotter und dann das ganze Ei siedet.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#plater"/></note>
+        <note type="gloss" target="#sb2-013-orig" n="swaib" resp="#fyndling">Von mittelhochdeutsch sweiben, schwenken, schwenkend spülen: Die Blase wird mit Wasser ausgespült.</note>
+        <note type="gloss" target="#sb2-013-orig" n="schon" resp="#fyndling">Heißt hier „sauber, ordentlich“, nicht „schön“.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#schon"/></note>
+        <note type="gloss" target="#sb2-013-orig" n="trachter / trachtir" resp="#fyndling">Trichter. Die Form mit a ist bairisch und schwäbisch; Schmeller führt Trachter neben Trichter.</note>
+        <note type="interpretive_choice" target="#sb2-013-orig" n="aber di plater sneÿd vnd laz am ersten schon von dem tutter" resp="#fyndling" subtype="contextual">Die kleine Blase wird aufgeschnitten und zuerst sauber vom hart gesottenen Dotter gelöst, bevor die Dotterkugel in die große Blase kommt. Das „aber … am ersten“ holt den Schritt nach, der dem Hineinschieben vorausgeht. Das Mondseer Kochbuch sagt an dieser Stelle „schell dy platteren ab dem tutter“.<list type="alternatives"><item>Gemeint ist die große Blase, die man am Loch aufschneidet.<note type="rationale">Das Loch ist im Satz davor schon geschnitten, und „von dem tutter“ passt nur zur Blase, die den Dotter umschließt.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#plater"/></note>
+        <note type="interpretive_choice" target="#sb2-013-orig" n="wirff auf ein fleisch od in ein hafen" resp="#fyndling" subtype="contextual" cert="unknown">Die zugenähte Blase siedet entweder zusammen mit einem Fleisch, das gerade gesotten wird, oder für sich in einem Topf; „vnd laz sieden“ gilt für beide Fälle.<list type="alternatives"><item>Die Blase wird auf ein fertiges Fleisch gelegt.<note type="rationale">Dann bliebe offen, wie das rohe Weiße gar wird; das folgende „laz sieden“ spricht dagegen.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#hafen"/></note>
+      </div>
+    </back>
+  </text>
+</TEI>

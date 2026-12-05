@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pfefferbrot-Sauce mit Zimt und Honig</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-064/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-064</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-064">
+        <head>Pfefferbrot-Sauce mit Zimt und Honig</head>
+        <div type="original" xml:id="sb2-064-orig" xml:lang="de-x-fnhd" corresp="#sb2-064-trans">
+          <p>¶ Item Salsa Recipe panem piperatum cite tenue et crema ut piper panis sit coque in patella et exprime per pannum ut piper adde zucer zinamoni etc. modicum mellis Da mit wels Auf einer pfann et da adde salem vel zuckkarum</p>
+        </div>
+        <div type="translation" xml:id="sb2-064-trans" xml:lang="de" corresp="#sb2-064-orig">
+          <p>Eine Sauce: Nimm Pfefferbrot, rasch und dünn, und röste es, damit es ein Pfeffer aus Brot werde. Koche es in einer Pfanne und drücke es durch ein Tuch wie einen Pfeffer.</p>
+          <p>Gib Zucker, Zimt und so weiter dazu, ein wenig Honig. Damit lass es in einer Pfanne aufwallen, und dann gib Salz oder Zucker dazu.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="gingerbread for sauce" orig="panem piperatum" commodity="wikidata:Q1468150" source="#fyndling-ingredient-name">Pfefferbrot (Pfefferkuchen)</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="zucer" commodity="wikidata:Q57656231" source="#fyndling-ingredient-registry">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient en="cinnamon" orig="zinamoni" commodity="wikidata:Q28165" source="#fyndling-ingredient-name">Zimt</ingredient>
+            </item>
+            <item>
+              <ingredient orig="etc.">weitere Gewürze, nicht genannt</ingredient>
+            </item>
+            <item>
+              <ingredient orig="modicum mellis">Honig, ein wenig</ingredient>
+            </item>
+            <item>
+              <ingredient en="table salt" orig="salem" commodity="wikidata:Q11254" source="#fyndling-ingredient-registry">Salz</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-064-trans" resp="#fyndling">Was ist das? Eine Salse aus Pfefferbrot, also aus Pfefferkuchen: Das Gebäck wird geröstet, in der Pfanne gekocht und durch ein Tuch gedrückt, dann mit Zucker, Zimt, weiteren Gewürzen und ein wenig Honig gewürzt und noch einmal aufgewallt. Heute steht ihr die Lebkuchensauce am nächsten.
+
+Rasch und dünn. Der Text sagt nur, das Pfefferbrot rasch und dünn zu nehmen; ein Verb fehlt. Gemeint ist sehr wahrscheinlich dünnes Schneiden: Die fast gleiche Salse im Königsberger Kochbuch beginnt mit „schneidt In din“, und die Apfelfülle auf derselben Seite verlangt, die Äpfel so dünn zu schneiden, wie man kann.
+
+Rösten. Der Schreiber hat das Verb abgekürzt. Wir lesen es als crema, röste; die CoReMA-Transkription löst es als macera auf, weiche ein. Das Rösten passt zum Zweck, den der Text nennt: Das Brot soll „ein Pfeffer“ werden, und die klassische schwarze Pfeffersauce bekommt Farbe und Tiefe von dunkel geröstetem Brot. Eine Flüssigkeit zum Kochen nennt der Text nicht. Die Königsberger Fassung siedet den Lebkuchen mit Wein; das ist eine Möglichkeit aus einer anderen Handschrift, nicht aus dieser.
+
+Wie ein Pfeffer. Zweimal beruft sich das Rezept auf den „Pfeffer“, die mit Brot gebundene, durchgedrückte Würzsauce. Das Durchdrücken durch das Tuch macht die Sauce glatt; ein Zeichen, wie dick sie werden soll, gibt der Text nicht. „Und so weiter“ hinter dem Zimt lässt die übrigen Gewürze offen. Zum Schluss stellt er Salz oder Zucker frei.
+
+Praxis. Pfefferkuchen dünn schneiden und in der trockenen Pfanne oder am Feuer dunkel rösten, ohne dass er verbrennt; Honiggebäck wird schnell bitter. Dann mit einer Flüssigkeit eigener Wahl in der Pfanne kochen und durch ein Tuch drücken. Zucker, Zimt und wenig Honig dazugeben, in der Pfanne aufwallen lassen und mit Salz oder Zucker abschmecken. Wozu die Salse gegessen wird, sagt der Text nicht.</note>
+        <note type="gloss" target="#sb2-064-orig" n="panem piperatum" resp="#fyndling">Lateinisch für Pfefferbrot. Das Frühneuhochdeutsche Wörterbuch erklärt Pfefferbrot als Pfefferkuchen, also ein stark gewürztes Honiggebäck, nicht als Brot, das mit Pfeffer bestreut ist.</note>
+        <note type="gloss" target="#sb2-064-orig" n="wels" resp="#fyndling">Zusammengezogen aus „wel es“: lass es aufwallen. Mittelhochdeutsch wellen heißt nach Lexer „wallen machen, zum Sieden bringen“. Mit dem Fisch Wels hat das Wort nichts zu tun.</note>
+        <note type="interpretive_choice" target="#sb2-064-orig" n="crema" resp="#fyndling" subtype="philological" cert="unknown">„crema“, röste, brenne: Am Bild in voller Auflösung (fol. 337r, Zeile N014) folgt auf das et-Zeichen ein rundes c, darüber ein kleiner Haken, wie er für re oder er steht, dann m und a. Die Buchstabenfolge c … m … a ergibt c(re)ma; das mittellateinische cremare heißt ‚verbrennen‘ (MLW). Der Zweck ‚damit das Brot ein Pfeffer werde‘ passt dazu: Die klassische schwarze Pfeffersauce wird mit dunkel geröstetem Brot gebunden. Unsicher bleibt, ob der erste Buchstabe c oder o ist und ob der Haken wirklich re meint.<list type="alternatives"><item>„macera“, weiche ein<note type="rationale">So lösen die CoReMA-Transkription und Koll 2016 auf; CoReMA vermerkt dazu eine ‚unbekannte Kürzung‘. macera müsste mit ma beginnen, das Wort in der Handschrift endet aber auf ma und beginnt mit einem runden Buchstaben.</note></item><item>Ein anderes Verb, etwa für Kochen oder Zerkleinern, hinter derselben Kürzung.<note type="rationale">Ein zweiter Text derselben Familie fehlt. Die fast gleiche Salse im Königsberger Kochbuch siedet an dieser Stelle den Lebkuchen mit Wein („Seidt Inne abe mitt wein“).</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-064-orig" n="cite tenue" resp="#fyndling" subtype="philological">„cite“ = cito, rasch (so Diefenbachs lateinisch-deutsches Glossar), „tenue“ = dünn. Ein Verb steht nicht da; gemeint ist sehr wahrscheinlich, das Pfefferbrot dünn zu schneiden. Die Übersetzung bleibt beim Wortlaut „rasch und dünn“.<list type="alternatives"><item>„cite“ als Kurzform eines Verbs des Schneidens oder Zerreibens.<note type="rationale">Die Handschrift zeigt eine Kurzform mit Abschlussstrich. Für ein Schneiden sprechen die Königsberger Parallele („schneidt In din alls ein peffer prott“) und die Apfelfülle auf derselben Seite („scinde quanto tenuius potes“); auflösen lässt sich die Form aber nicht sicher.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

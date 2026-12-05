@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Speisefarben auf Vorrat: Blau, Grün, Braun und Rot</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-060/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-060</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-060">
+        <head>Speisefarben auf Vorrat: Blau, Grün, Braun und Rot</head>
+        <div type="original" xml:id="sb2-060-orig" xml:lang="de-x-fnhd" corresp="#sb2-060-trans">
+          <p>Dÿe Siben farib etc.
+
+IN dem Summer heb ich an Ich wil in dem winter gemach han Wir schuellen vmb vröm= de gemuessÿ czudratten Wann der wirt mon in den winter achten So tracht das du Siben farib hast daz du mit eren dann mugest be= stan Swarcz gar plabÿ farib müstu auch han Geel weys praun vnd rot der ist auch wol not vnd auch Grün Chündt wier die zẅ sambe bringen Nu wo wil du die farib all nuer vinden Plab choren pluem du hab vnd nÿm die in dem Summer vnd die derre in einem ofenn Aber der ofenn sol nicht ze haiss sein So wirt die farib fein vnd stoss seÿ schonn vnd wehalt seÿ fuer einen Rockch ze lon Gruenn mag vnser nymmer uergessen well wir haben da von guette eessen vnd ob der petersil wer uergangen So vindet mon dannoch waÿczen sangen oder saffrian wann mon aucht macht gruete gruem da von Die rot praun farib get von Weichselen dar Wenn die czeÿtig sein So prich sÿ ab vnd wenn sÿ die cheren nu lassent So slach sÿ durich vnd ein drital hoenigs nÿmb du dar an vnd dar ÿnn solt du sÿ sieden lan wenn es nun gesoten ist So lass es kalt wer= den Wil du es dann wol pewaren So tue es in einen hafen der ÿnne uerglaset seÿ So pist du sorgen vmb die forib freÿ vnd ein guetten rat ich dir gib ander stat Wann du seÿ also wehalten magest ein ganczes iar Das sÿ der farib nicht uer= leuset czwar Also verdeck seÿ schonn daz sÿ nür nicht verdön die praunnen faerib hastu dar Einer roten farib nÿmb dir war herÿsen per scholt du in dem heribst nemmen ab Wenn sÿ czeÿtig sein vnd die scholtu pressen schon So gibt man dir ge= ren einen Rock ze lon daz virtaill schol hoenig sein So halt man seÿ wie lanck man wil dez nym dir guetten muet lecz= elten sind albeg guet Magstu der leczelten nicht enhan So nÿmb eine semel an die stat schonn So hastu ein pecher wein cze= lon</p>
+        </div>
+        <div type="translation" xml:id="sb2-060-trans" xml:lang="de" corresp="#sb2-060-orig">
+          <p>Vorrede: Im Sommer fange ich an, im Winter will ich es bequem haben. Wir sollen nach besonderen Speisen trachten, denn auf die wird man im Winter achten. So sieh zu, dass du sieben Farben hast, damit du mit Ehren bestehen kannst. Schwarz und ganz blaue Farbe musst du auch haben, Gelb, Weiß, Braun und Rot, die sind auch wohl nötig, und auch Grün. Könnten wir die zusammenbringen! Nun, wo willst du die Farben alle finden?</p>
+          <p>Blau: Blaue Kornblumen sollst du haben. Nimm sie im Sommer und dörre sie in einem Ofen. Aber der Ofen soll nicht zu heiß sein, so wird die Farbe schön. Und stoße sie fein und bewahre sie auf, für einen Rock als Lohn.</p>
+          <p>Grün: Grün dürfen wir nie vergessen, denn wir haben davon gute Speisen. Und wenn die Petersilie vergangen ist, so findet man doch noch Weizenähren oder Safran, denn man macht auch gutes Grün davon.</p>
+          <p>Rotbraun: Die rotbraune Farbe kommt von Weichseln. Wenn die reif sind, so brich sie ab, und wenn sie nun die Kerne lassen, so schlage sie durch. Und nimm ein Drittel Honig dazu und lass sie darin sieden. Wenn es nun gesotten ist, so lass es kalt werden. Willst du es dann gut aufbewahren, so tu es in einen Topf, der innen glasiert ist. So bist du um die Farbe ohne Sorge, und einen guten Rat gebe ich dir sogleich: Du kannst sie so ein ganzes Jahr aufbewahren, ohne dass sie die Farbe verliert, fürwahr. Decke sie also sauber zu, damit sie nur nicht verderben. Die braune Farbe hast du da.</p>
+          <p>Rot: Für eine rote Farbe gib acht: Hirschbeeren sollst du im Herbst abnehmen, wenn sie reif sind, und die sollst du sauber pressen. So gibt man dir gern einen Rock als Lohn. Ein Viertel soll Honig sein. So hält man sie, so lange man will. Dessen sei guten Mutes.</p>
+          <p>Lebzelten sind allezeit gut. Kannst du die Lebzelten nicht haben, so nimm an ihrer Stelle eine schöne Semmel. So hast du einen Becher Wein als Lohn.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="Plab choren pluem">Kornblumen, blau</ingredient>
+            </item>
+            <item>
+              <ingredient en="parsley" orig="petersil" commodity="wikidata:Q25284" source="#corema-ingredient-index">Petersilie</ingredient>
+            </item>
+            <item>
+              <ingredient orig="waÿczen sangen">Weizenähren</ingredient>
+            </item>
+            <item>
+              <ingredient en="saffron" orig="saffrian" commodity="wikidata:Q25434" source="#corema-ingredient-index">Safran</ingredient>
+            </item>
+            <item>
+              <ingredient en="sour cherry" orig="Weichselen" commodity="wikidata:Q68438267" source="#corema-ingredient-index">Weichseln (Sauerkirschen)</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="hoenig" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient orig="herÿsen per">Hirschbeeren (Art unbestimmt)</ingredient>
+            </item>
+            <item>
+              <ingredient en="gingerbread for sauce" orig="leczelten" commodity="wikidata:Q1468150" source="#corema-ingredient-index">Lebzelten</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-060-trans" resp="#fyndling">Was ist das? Ein Merkvers in Reimpaaren, der Speisefarben für den Winter auf Vorrat legt. Er zählt sieben Farben auf und führt vier aus: Blau aus Kornblumen, Grün aus Petersilie, Weizenähren oder Safran, Rotbraun aus Weichseln und Rot aus Hirschbeeren. Schwarz, Gelb und Weiß fehlen, und wie die Farben später in die Speisen kommen, sagt der Vers nicht.
+
+Blau. Die Kornblumen werden im Sommer gepflückt und im Ofen gedörrt. Die einzige Bedingung ist, dass der Ofen nicht zu heiß ist, sonst wird die Farbe nicht schön. Danach werden sie fein gestoßen und aufbewahrt.
+
+Grün aus Safran? Der Vers lässt auch den Safran Grün geben. Safran färbt gelb, und die Fassungen desselben Verses in mha-256 und mon-105 schreiben an dieser Stelle Gelb. Wer nachmacht, nimmt für Grün Petersilie oder junge Weizenähren und den Safran für Gelb.
+
+Rotbraun. Die reifen Weichseln werden abgebrochen, die Kerne gelöst und das Fruchtfleisch durchgeschlagen. Womit, sagt der Text nicht; mha-256 nennt ein Sieb, die Weichselrezepte dieses Buches streichen durch ein Tuch. Dann kommt Honig dazu, und die Masse siedet darin. Wie lange und wie dick, steht nicht da. Kalt werden lassen, in einen innen glasierten Topf füllen und sauber zudecken; so soll die Farbe ein Jahr halten.
+
+Rot. Die Hirschbeeren werden im Herbst reif gepflückt und gepresst, ein Viertel Honig hält den Saft, so lange man will. Ein Kochschritt steht hier nicht. Welche Beere gemeint ist, ist nicht geklärt: In den Wörterbüchern heißen Himbeere, Vogelkirsche und eine Brombeerart Hirschbeere, doch die reifen im Sommer. Nur sicher bestimmte, essbare Beeren verwenden.
+
+Drittel und Viertel. Worauf sich das Drittel und das Viertel Honig beziehen, auf die Frucht oder auf das Ganze, lässt der Text offen.
+
+Lebzelten und Semmel. Der Schluss nennt Lebzelten und als Ersatz eine Semmel, ohne zu sagen wofür. Da geröstete Lebzelten in diesem Buch ein Mus schwarz färben (sb2-044), ist der Satz wohl der Rest der fehlenden schwarzen Farbe.
+
+Praxis. Die Arbeit verteilt sich auf den Sommer (Kornblumen, Weichseln) und den Herbst (Beeren). Das Weichselmus mit Honig behandelt man wie eine Latwerge aus Weichseln: einkochen, abkühlen, sauber abfüllen, gut zudecken. Wie viel Farbe eine Speise braucht, sagt der Vers nicht.</note>
+        <note type="gloss" target="#sb2-060-orig" n="Siben farib" resp="#fyndling">Die sieben Farben des Verses: Schwarz, Blau, Gelb, Weiß, Braun, Rot und Grün. Gemeint sind Färbemittel für Speisen. Ausgeführt werden nur Blau, Grün, Rotbraun und Rot.</note>
+        <note type="gloss" target="#sb2-060-orig" n="gemuessÿ" resp="#fyndling">Gemüse heißt hier Mus oder zubereitete Speise, nicht Gemüse im heutigen Sinn. Fremde Speisen sind besondere, nicht alltägliche Gerichte.</note>
+        <note type="gloss" target="#sb2-060-orig" n="waÿczen sangen" resp="#fyndling">Eine Sange ist ein Ährenbüschel. Gemeint sind Weizenähren, die noch grün auf dem Halm stehen.</note>
+        <note type="gloss" target="#sb2-060-orig" n="Rockch ze lon" resp="#fyndling">Lohnformel des Verses: Wer die Farbe kann, verdient sich einen Rock. Sie kehrt beim Rot wieder, und am Schluss ist der Lohn ein Becher Wein.</note>
+        <note type="interpretive_choice" target="#sb2-060-orig" n="herÿsen per" resp="#fyndling" subtype="lexical" cert="unknown">Hirschbeeren, Art unbestimmt. Die MHDBDB führt die Schreibung „herysen“ als Form des Adjektivs hirʒîn („vom Hirsch“), daher „Hirschbeeren“. Welche Beere so hieß, ist nicht belegt; der Vers verlangt eine rote, im Herbst reife Beere, die man presst.<list type="alternatives"><item>Himbeere<note type="rationale">Fischer (Mittelalterliche Pflanzenkunde, 1929) führt die frühmittelalterliche „hintbeere“ als Hirschbeere und Vorform der Himbeere. Himbeeren reifen aber im Sommer, nicht im Herbst.</note></item><item>Vogelkirsche<note type="rationale">Unger und Khull (Steirischer Wortschatz, 1903) verzeichnen Hirschbeere als Vogelkirsche. Auch sie reift im Sommer.</note></item><item>Kornelkirsche, Berberitze oder Hagebutte<note type="rationale">Rote Herbstfrüchte, die zum Ablauf passen, aber für keine ist der Name Hirschbeere in den geprüften Wörterbüchern (Schmeller, Lexer, BMZ, FWB, DWB, Unger-Khull, Müller, BWB) belegt.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-060-orig" n="saffrian … gruete gruem" resp="#fyndling" subtype="contextual">Übersetzt wie in der Handschrift: Aus Weizenähren oder Safran macht man Grün.<list type="alternatives"><item>Safran färbt gelb<note type="rationale">Die Fassungen desselben Verses in mha-256 („Da wirt es gell von“) und mon-105 („da wirt es gelb“) haben hier Gelb, und Safran färbt gelb. Das Grün dieser Handschrift ist wohl ein Versehen, wird aber nicht stillschweigend geändert.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-060-orig" n="leczelten / semel" resp="#fyndling" subtype="contextual">Rest der fehlenden schwarzen Farbe: In diesem Buch färben geröstete Lebzelten ein Mus schwarz (sb2-044), und b4-207 macht Schwarz „von honig vnd von leczellten“. Der Vers nennt aber nur Lebzelten und als Ersatz eine Semmel, ohne Anweisung.<list type="alternatives"><item>Zugabe zur roten Beerenfarbe<note type="rationale">Der Satz folgt unmittelbar auf das Rot; ein Bezug darauf steht aber nicht da.</note></item><item>Spruch ohne Bezug zu den Farben<note type="rationale">„Lebzelten sind allezeit gut“ und der Becher Wein als Lohn klingen wie ein Reimschluss.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#semel"/></note>
+        <note type="interpretive_choice" target="#sb2-060-orig" n="ein drital hoenigs / daz virtaill schol hoenig sein" resp="#fyndling" subtype="contextual">Ein Drittel beziehungsweise ein Viertel Honig, gemessen an der Frucht.<list type="alternatives"><item>Anteil an der fertigen Mischung<note type="rationale">„Ein Viertel soll Honig sein“ kann auch heißen, dass ein Viertel des Ganzen Honig ist. Der Text entscheidet das nicht.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#schol"/></note>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -5,8 +5,8 @@ Mittelalterliche Kochrezepte in TEI-P5, aus dem Bestand von
 Übersetzung, Anmerkungen zu Lesarten und erschlossene Zutaten mit
 Wikidata-Bezug.
 
-**10634 Rezepte** aus **70 Rezeptsammlungen**, dazu
-70 Dateien auf Sammlungsebene mit den Quellenangaben.
+**10728 Rezepte** aus **72 Rezeptsammlungen**, dazu
+72 Dateien auf Sammlungsebene mit den Quellenangaben.
 
 Die Sammlungen sind überwiegend handschriftlich überliefert; einige der
 späteren sind Drucke. „Buch" wäre für die Handschriften falsch: gedruckt
@@ -51,7 +51,7 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 
 | Sammlung | Datierung | Rezepte | CoReMA |
 |---|---|---:|---|
-| Kunstbuch von mancherley Essen | 1598 | 2451 |  |
+| Kunstbuch von mancherley Essen | 1598 | 2476 |  |
 | Ein new Kochbuch | 1581 | 2028 |  |
 | Churer Kochbuch (Staatsarchiv Graubünden, NH.2) | 1559 (Grundstock; Nachträge bis ins späte 17. Jh.) | 523 |  |
 | Ein köstlich new Kochbuch | 1598 | 483 |  |
@@ -79,6 +79,7 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Das Buch von guter Speise | ~1350 | 101 | [M11](https://gams.uni-graz.at/o:corema.m11) |
 | Münchner Kochbuchhandschriften (Cgm 384) | 2. Hälfte 15. Jh. | 83 | [M2](https://gams.uni-graz.at/o:corema.m2) |
 | Registrum Coquine | ~1431-1435 | 70 |  |
+| Salzburger Kochbuch (M I 128) | 1. Drittel 15. Jh. | 67 | [Sb2](https://gams.uni-graz.at/o:corema.sb2) |
 | Rheinfränkisches Kochbuch | ~1445 | 61 | [B1](https://gams.uni-graz.at/o:corema.b1) |
 | Von guten und edlen Speisen (Wel ende edelike spijse) | ~1475 | 60 |  |
 | Haus- und Arzneibuch (Ka2) | 15. Jh. | 56 | [Ka2](https://gams.uni-graz.at/o:corema.ka2) |
@@ -101,9 +102,9 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Nürnberg, Germanisches Nationalmuseum, Hs 3227a | um 1389 | 15 | [N2](https://gams.uni-graz.at/o:corema.n2) |
 | Wellcome MS.550: medizinische Sammelhandschrift, Abschnitt „de potibus“ (Getränke) | frühes 15. Jh. | 14 |  |
 | Mleczko-Konvolut: Met, Branntwein und Bier (Litauen) | um 1630 | 14 |  |
+| Münchner Kochbuchhandschriften (Cgm 725) | spätes 15. Jh. | 13 | [M5](https://gams.uni-graz.at/o:corema.m5) |
 | Serres: Schauplatz des Ackerbaus (Getränke) | 1605 | 13 |  |
 | Salzburg, Cod. M III 3 („Speyerer Kompendium“): Lautertränke und Bierbrauen | um 1460 | 13 |  |
-| Münchner Kochbuchhandschriften (Cgm 725) | spätes 15. Jh. | 13 | [M5](https://gams.uni-graz.at/o:corema.m5) |
 | Olaus Magnus: Geschichte der Völker des Nordens (Buch XIII: Nahrung) | 1555 | 13 |  |
 | Michaelbeurer Kochbuch (Man. cart. 81) | 15. Jh. (Sammelhandschrift, datierte Teile 1444 und 1451) | 12 | [Mi1](https://gams.uni-graz.at/o:corema.mi1) |
 | Domostroi: Hausordnung (Met, Kwas, Bier) | 17. Jh. (Ed. 1867) | 10 |  |
@@ -119,8 +120,9 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Münchner Kochbuchhandschriften (Cgm 811) | 2. Viertel 15. Jh. | 4 | [M7](https://gams.uni-graz.at/o:corema.m7) |
 | Bourgeois: Sammlung von Geheimnissen (Hydromel) | 1653 | 3 |  |
 | Hausbuch aus Dietramszell (Cgm 467) | um 1477 | 3 | [M4](https://gams.uni-graz.at/o:corema.m4) |
-| Haus- und Arzneibuch im Codex Donaueschingen 792 | um 1450/1452 (Hoffmann/Sturm 2025) | 2 |  |
 | Hermann: Der livländische Landmann (Met) | 1695 | 2 |  |
+| Haus- und Arzneibuch im Codex Donaueschingen 792 | um 1450/1452 (Hoffmann/Sturm 2025) | 2 |  |
+| Sterzinger Miszellaneen-Handschrift | 1. Viertel 15. Jh. | 2 | [Ste1](https://gams.uni-graz.at/o:corema.ste1) |
 
 ## Wie das Material entsteht - und was das bedeutet
 
@@ -129,9 +131,9 @@ sich laufend. Es gibt keine Gewähr.**
 
 Der Weg eines Rezepts:
 
-1. **Transkription** - bei 45 Sammlungen (6763 Rezepte) aus einer
+1. **Transkription** - bei 47 Sammlungen (6832 Rezepte) aus einer
    Edition oder einem Editionsprojekt übernommen (siehe LICENSE), bei
-   25 Sammlungen (3871 Rezepte) von uns selbst am Digitalisat
+   25 Sammlungen (3896 Rezepte) von uns selbst am Digitalisat
    erstellt, durch Texterkennung oder Lesung am Bild. Welches von beiden,
    steht pro Datei im `teiHeader` (`sourceDesc/bibl/note`).
 2. **Übersetzung** - durch ein Sprachmodell, gegen historische Wörterbücher
@@ -202,8 +204,8 @@ auch an die Editionsprojekte zurückgemeldet, aus denen sie stammen.
 
 Womit die Prüfinstanzen nachschlagen, in vier Gruppen: Wörterbücher und
 Glossare im Volltext, Sachquellen im Volltext, Online-Wörterbücher und
-Korpora mit Normdaten. **Lokal liegen rund 170
-Wörterbücher und Glossare (604 Dateien) und Sachquellen in
+Korpora mit Normdaten. **Lokal liegen rund 180
+Wörterbücher und Glossare (611 Dateien) und Sachquellen in
 374 Dateien** (Stand 2026-12-05).
 
 Zeichen in den Tabellen: ⬇ = von uns neu gelesen oder in der OCR repariert
@@ -221,10 +223,10 @@ Entstehungszeit der Vorlage in Klammern.
 
 | Sprache | Wörterbücher und Glossare |
 |---|---|
-| Deutsch des Mittelalters | Vocabularius Ex quo (Köln um 1475) ⬇; Teuthonista (Köln 1477) ⬇; Haltaus, Glossarium Germanicum (1758) ⬇; Scherz/Oberlin, Glossarium Germanicum (1781-84) ⬇; Ziemann, Mhd. Wörterbuch zum Handgebrauch (1838) ⬇; Brinckmeier, Glossarium diplomaticum (1850-63) ⬇; Benecke/Müller/Zarncke, Mhd. Wörterbuch (1854-66); Groote, Wierstraats Reimchronik Neuss (1855) ⬇; Pfeiffer, Wörterbuch zu Megenbergs Buch der Natur (1861) ⬇; Wackernagel, Wörterbuch zum altdeutschen Lesebuch (1861) ⬇; Lexer, Augsburger (1865/66) ⬇ und Nürnberger Chroniken (1874) ⬇; Tomaschek, Salzburger Taidinge (1870) ⬇; Lexer, Mhd. Handwörterbuch (1872-78) mit Nachträgen; Birlinger, Kölner Chroniken (1875/77) ⬇; Wülcker/Diefenbach, Hoch- und niederdeutsches Wörterbuch (1885); Brucker/Wethly, Straßburger Zunftverordnungen (1889); Basler Chroniken (1890/1902); Egger, Tiroler Weistümer (1891) ⬇; Schmidt, Historisches Wörterbuch der elsässischen Mundart (1901) ⬇; Hampe, Nürnberger Ratsverlässe (1904) ⬇; Hashagen, Kölner Zunfturkunden (1907, *intern*); Götze, Fnhd. Glossar (1920) |
-| Deutsch: Wörterbücher der Neuzeit | Dasypodius, Nomenclatura (1536) ⬇; Frisius, Nomenclator (1556, Speisen und Getränke) ⬇; Maaler, Die Teütsch spraach (1561) ⬇; Golius, Onomasticon (1579) ⬇; Frischlin, Nomenclator trilinguis (1586) ⬇; Emmel, Nomenclator quadrilinguis (1592) ⬇; Henisch, Teutsche Sprach und Weißheit (1616) ⬇; Hulsius, Dictionarium teutsch-französisch-italienisch-lateinisch (1640); Schottelius, Haubtsprache (1663) ⬇; Kramer, Dictionarium teutsch-italiänisch (1678) ⬇; Stieler, Stammbaum und Fortwachs (1691) ⬇; Frisch, Teutsch-Lateinisches Wörter-Buch (1741) ⬇; Grimm, Deutsches Wörterbuch (1854-1961, A-Z); Kaltschmidt, Gesammt-Wörterbuch (1854); Kluge, Etymologisches Wörterbuch (6. Aufl. 1899) ⬇ |
+| Deutsch des Mittelalters | Vocabularius Ex quo (Köln um 1475) ⬇; Teuthonista (Köln 1477) ⬇; Brack, Vocabularius rerum (1495) ⬇; Haltaus, Glossarium Germanicum (1758) ⬇; Scherz/Oberlin, Glossarium Germanicum (1781-84) ⬇; Ziemann, Mhd. Wörterbuch zum Handgebrauch (1838) ⬇; Brinckmeier, Glossarium diplomaticum (1850-63) ⬇; Benecke/Müller/Zarncke, Mhd. Wörterbuch (1854-66); Groote, Wierstraats Reimchronik Neuss (1855) ⬇; Pfeiffer, Wörterbuch zu Megenbergs Buch der Natur (1861) ⬇; Wackernagel, Wörterbuch zum altdeutschen Lesebuch (1861) ⬇; Lexer, Augsburger (1865/66) ⬇ und Nürnberger Chroniken (1874) ⬇; Tomaschek, Salzburger Taidinge (1870) ⬇; Lexer, Mhd. Handwörterbuch (1872-78) mit Nachträgen; Birlinger, Kölner Chroniken (1875/77) ⬇; Wülcker/Diefenbach, Hoch- und niederdeutsches Wörterbuch (1885); Brucker/Wethly, Straßburger Zunftverordnungen (1889); Basler Chroniken (1890/1902); Egger, Tiroler Weistümer (1891) ⬇; Schmidt, Historisches Wörterbuch der elsässischen Mundart (1901) ⬇; Hampe, Nürnberger Ratsverlässe (1904) ⬇; Hashagen, Kölner Zunfturkunden (1907, *intern*); Götze, Fnhd. Glossar (1920) |
+| Deutsch: Wörterbücher der Neuzeit | Dasypodius, Nomenclatura (1536) ⬇; Pesti, Nomenclatura sex linguarum (1538) ⬇; Frisius, Nomenclator (1556, Speisen und Getränke) ⬇; Maaler, Die Teütsch spraach (1561) ⬇; Golius, Onomasticon (1579) ⬇; Frischlin, Nomenclator trilinguis (1586) ⬇; Emmel, Nomenclator quadrilinguis (1592) ⬇; Henisch, Teutsche Sprach und Weißheit (1616) ⬇; Decimator, Sylvae vocabulorum III (1620, Auszug Küche/Keller/Fische) ⬇; Hulsius, Dictionarium teutsch-französisch-italienisch-lateinisch (1640); Schottelius, Haubtsprache (1663) ⬇; Kramer, Dictionarium teutsch-italiänisch (1678) ⬇; Stieler, Stammbaum und Fortwachs (1691) ⬇; Frisch, Teutsch-Lateinisches Wörter-Buch (1741) ⬇; Grimm, Deutsches Wörterbuch (1854-1961, A-Z); Kaltschmidt, Gesammt-Wörterbuch (1854); Kluge, Etymologisches Wörterbuch (6. Aufl. 1899) ⬇ |
 | Deutsch: Sach- und Fachbücher | Bock, Teütsche Speißkammer (1550) ⬇; Gessner, Vogelbuch (1557) ⬇, Thierbuch und Fischbuch (1563) ⬇; Estienne/Sebiz, Feldbau (1579) ⬇; Rasch, Weinbuch (1580) ⬇; Coler, Oeconomia (1596) ⬇; Möller, Bericht vom Brotbacken (1602) ⬇; Harsdörffer, Trincir-Buch (1657) ⬇; Marx, Teutsche Material-Kammer (1687); Amaranthes, Frauenzimmer-Lexicon (1715) ⬇; Marperger, Küch- und Keller-Dictionarium (1716) ⬇; Flemming, Teutscher Jäger (1719); Krünitz, Oekonomische Encyklopädie (1773-1858); Thon/Reimann, Fleischerhandwerk (1842) ⬇; Durheim, Schweizerisches Pflanzen-Idiotikon (1856) ⬇; Pritzel/Jessen, Volksnamen der Pflanzen (1882) ⬇; Birlinger, Küchen- und Kellerdeutsch (1890); Heyne, Das deutsche Nahrungswesen (1901) |
-| Mundarten: Bairisch und Österreichisch | Zaupser, Baierisches und oberpfälzisches Idiotikon (1789) ⬇; Hübner, Salzburger Idiotikon (1796); Höfer, Oberdeutsche Mundart (1815) ⬇; Castelli, Österreich unter der Enns (1847) ⬇; Loritza, Idioticon Viennense (1847) ⬇; Lexer, Kärntisches Wörterbuch (1862) ⬇; Schöpf, Tirolisches Idiotikon (1866) ⬇; Schmeller, Bayerisches Wörterbuch (1872-77) ⬇; Hügel, Wiener Dialekt (1873) ⬇; Hintner, Deferegger Dialekt (1878) ⬇; Unger/Khull, Steirischer Wortschatz (1903) ⬇ |
+| Mundarten: Bairisch und Österreichisch | Zaupser, Baierisches und oberpfälzisches Idiotikon (1789) ⬇; Hübner, Salzburger Idiotikon (1796); Jirasek, Botanische Provincial-Nomenclatur (1806) ⬇; Höfer, Oberdeutsche Mundart (1815) ⬇; Delling, Baierisches Idiotikon (1820) ⬇; Castelli, Österreich unter der Enns (1847) ⬇; Loritza, Idioticon Viennense (1847) ⬇; Lexer, Kärntisches Wörterbuch (1862) ⬇; Schöpf, Tirolisches Idiotikon (1866) ⬇; Schmeller, Bayerisches Wörterbuch (1872-77) ⬇; Hügel, Wiener Dialekt (1873) ⬇; Hintner, Deferegger Dialekt (1878) ⬇; Unger/Khull, Steirischer Wortschatz (1903) ⬇ |
 | Mundarten: Alemannisch und Schwäbisch | Stalder, Schweizerisches Idiotikon (1806/12) ⬇; Schmid, Schwäbisches Wörterbuch (1831, 1844); Tobler, Appenzellischer Sprachschatz (1837) ⬇; Schmidt/Tobler, Idioticon Bernense (1855-57) ⬇; Birlinger, Schwäbisch-Augsburgisches Wörterbuch (1864); Hunziker, Aargauer Wörterbuch (1877) ⬇; Seiler, Basler Mundart (1879); Schweizerisches Idiotikon (1881 ff., Bd. 1-13, Bd. 12-13 *intern*); Spreng, Idioticon Rauracum (1887) ⬇; Martin/Lienhart, Elsässisches Wörterbuch (1899-1907) ⬇; Fischer, Schwäbisches Wörterbuch (1904-36, Bd. 3-6 ⬇) |
 | Mundarten: Mitteldeutsch und Fränkisch | Reinwald, Hennebergisch (1793/1801) ⬇; Müller/Weitz, Aachener Mundart (1836) ⬇; Weinhold, Schlesisch (1855) ⬇; Vilmar, Kurhessen (1868) ⬇; Pfister, Nachträge zu Vilmars Idiotikon von Hessen (1886) ⬇; Knothe, Schlesisch in Nordböhmen (1888) ⬇; Kehrein, Nassau (1891) ⬇; Crecelius, Oberhessisch (1897/99) ⬇; Autenrieth, Pfälzisches Idiotikon (1899) ⬇; Ruckert, Unterfränkische Mundart (1901/02) ⬇; Meisinger, Rappenauer Mundart (1906) ⬇; Müller-Fraureuth, Obersächsisch (1911/14) ⬇; Schön, Saarbrücker Land (1922) ⬇; Maas, Das Willsche Idiotikon (Nürnberg, 1959, *intern*) |
 | Mundarten: Sprachinseln, Baltikum, Preußen | Hupel, Lief- und Ehstland (1795) ⬇; Schmeller, Cimbrisches Wörterbuch (1855) ⬇; Schröer, Ungrisches Bergland (1858) ⬇; Frischbier, Preußisch (1882/83) |
@@ -233,7 +235,7 @@ Entstehungszeit der Vorlage in Klammern.
 | Englisch | Baret, Alvearie (1574); Butler, Feminine Monarchie (1623) ⬇; Gerard/Johnson, Herball (1633); Blount, Glossographia (1656); Phillips, New World of English Words (1658); Blankaart, Physical Dictionary (1684); Holme, Academy of Armory (1688, Auszug); Ludwig, English-German-French (1706) ⬇; Promptorium parvulorum (um 1440, ed. Way 1843-65) ⬇; Halliwell, Archaic and Provincial Words (1846/47); Earle, English Plant Names (1880) ⬇; Catholicon Anglicum (1483, ed. Herrtage 1881) ⬇; Mowat, Sinonoma Bartholomei (1882) ⬇ und Alphita (1887) ⬇; Britten/Holland, English Plant-Names (1886); Nares, Glossary (1888) ⬇; Stratmann/Bradley, Middle-English Dictionary (1891); Macdonell, Glossar zu Digby (1910) |
 | Französisch | Nicot, Thresor (1606) ⬇; Cotgrave, French and English (1611) ⬇; Furetière, Dictionnaire universel (1690) ⬇; Corneille, Arts et sciences (1694) ⬇; Lémery, Drogues simples (1698); Chomel, Dictionnaire oeconomique (1709) ⬇; Doursther, Poids et mesures (1840); Leroy, Pomologie (1867-79); Godefroy, Ancienne langue française (1880-1902); Huguet, Langue française du seizième siècle (1925-67) |
 | Italienisch, Spanisch, Rätoromanisch | Florio, Queen Anna's New World of Words (1611); Covarrubias, Tesoro de la lengua castellana (1611) ⬇; Boerio, Veneziano (1829); Carisch, rätoromanisches Taschen-Wörterbuch (1848) ⬇; D'Ambra, Napolitano (1873); Pallioppi, Dizionari dels idioms romauntschs (1895) ⬇ |
-| Nordisch und Slawisch | Schroderus, Lexicon latino-scondicum (1637) ⬇; Lexicon Lincopense, Index Sueco-Latinus (1640); Knapski, Thesaurus (1643) ⬇; Lind, Teutsch-Schwedisches Lexicon (1749) ⬇; Ihre, Glossarium Suiogothicum (1769); Möller, Teutsch-Schwedisches Wörterbuch (1782-85); Linde, Słownik (1807-14) ⬇; Jungmann, Slownjk (1835-39); Kott, Česko-německý slovník (1878-1906); Kalkar, Ordbog til det ældre danske Sprog (1881-1907); Söderwall, Fornsvensk ordbok (1884-1918, Supplement 1925-73; Språkbanken, CC BY 4.0) mit Formenlexikon; Sreznevskij, Materialy dlja slovarja drevne-russkago jazyka (1893-1912); Gebauer, Slovník staročeský (Bd. 1, 1903); Slovar' russkogo jazyka XI-XVII vv. (1975 ff., *intern*) |
+| Nordisch und Slawisch | Schroderus, Lexicon latino-scondicum (1637) ⬇; Lexicon Lincopense, Index Sueco-Latinus (1640); Knapski, Thesaurus (1643) ⬇; Lind, Teutsch-Schwedisches Lexicon (1749) ⬇; Ihre, Glossarium Suiogothicum (1769); Möller, Teutsch-Schwedisches Wörterbuch (1782-85) ⬇; Linde, Słownik (1807-14) ⬇; Jungmann, Slownjk (1835-39); Kott, Česko-německý slovník (1878-1906); Kalkar, Ordbog til det ældre danske Sprog (1881-1907); Söderwall, Fornsvensk ordbok (1884-1918, Supplement 1925-73; Språkbanken, CC BY 4.0) mit Formenlexikon; Sreznevskij, Materialy dlja slovarja drevne-russkago jazyka (1893-1912); Gebauer, Slovník staročeský (Bd. 1, 1903); Slovar' russkogo jazyka XI-XVII vv. (1975 ff., *intern*) |
 
 ### Sachquellen
 

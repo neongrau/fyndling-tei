@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Dreifarbiges Gebackenes aus Eierfladen am Spieß</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-05">2026-12-05</date>
+        <idno type="url">https://fyndling.de/rezepte/sb2-025/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/sb2-025</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Salzburg, Universitätsbibliothek, M I 128, Bl. 318r–331v (deutsche Kochrezepte) und 337r–v (lateinischer Nachtrag)</title>
+          <date notBefore="1400" notAfter="1499">1. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.sb2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">sb2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.sb2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="sb2-025">
+        <head>Dreifarbiges Gebackenes aus Eierfladen am Spieß</head>
+        <div type="original" xml:id="sb2-025-orig" xml:lang="de-x-fnhd" corresp="#sb2-025-trans">
+          <p>∴Ein pachens von dreÿlaÿr pleter
+
+WIldu machen gutes gepachen von dreÿ laÿr pleter ains grün daz ander weis daz trit gel So nÿm aÿr vnd tu es das weiss besunder vnd die tutter besunder vnd hackk pe= tersil klain in einen scherben vnd reib aÿr dar vnder vnd mach dan ein pfann heal mit smalcz vnd mach eins plat her aus vnd mach dan eins gelbs plat her aus vnd den tutteren vnd daz tu auch her aus vnd klopp dan daz weiss vnd mach ein weis plat / vnd leg dan die dreÿ pleter auf ein ander vnd daz grün plat sol mitten sein vnd sneÿd es dan schafftzaglot vnd stoss an ein spissel vnd mach dann ein taig den mach mit wasser gel vnd czeuch si dan durch vnd pach si in einem smalcz vnd zeuch die spissel dar aus vnd nach der lennge sneyd si von ein ander vnd leg si auf die schussel vnd zukkers genug dar auf vnd versalcz nicht so werdent si gut</p>
+        </div>
+        <div type="translation" xml:id="sb2-025-trans" xml:lang="de" corresp="#sb2-025-orig">
+          <p>Willst du ein gutes Gebackenes aus dreierlei Blättern machen, eines grün, das andere weiß, das dritte gelb, so nimm Eier und tu das Weiße für sich und die Dotter für sich. Hacke Petersilie klein in eine Schale und rühre Eier darunter. Mach dann eine Pfanne mit Schmalz glatt und mach ein Blatt heraus. Mach dann ein gelbes Blatt heraus aus den Dottern und nimm auch das heraus. Schlage dann das Weiße und mach ein weißes Blatt.</p>
+          <p>Leg dann die drei Blätter aufeinander, und das grüne Blatt soll in der Mitte sein. Schneide es dann schachbrettartig und steck es an ein Spießlein. Mach dann einen Teig, den mach mit Wasser gelb, zieh sie dann hindurch und backe sie in Schmalz.</p>
+          <p>Zieh die Spießlein heraus, schneide sie der Länge nach voneinander, leg sie auf die Schüssel und Zucker genug darauf. Versalze sie nicht, so werden sie gut.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="chicken egg" orig="aÿr" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Eier</ingredient>
+            </item>
+            <item>
+              <ingredient en="parsley" orig="pe= tersil" commodity="wikidata:Q25284" source="#fyndling-ingredient-registry">Petersilie</ingredient>
+            </item>
+            <item>
+              <ingredient en="animal fat" orig="smalcz" commodity="wikidata:Q1423543" source="#fyndling-ingredient-context">Schmalz</ingredient>
+            </item>
+            <item>
+              <ingredient orig="taig">Teig zum Durchziehen (Grundlage im Text nicht genannt)</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="wasser" commodity="wikidata:Q283" source="#corema-ingredient-index">Wasser</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="zukkers genug" commodity="wikidata:Q57656231" source="#fyndling-ingredient-registry">Zucker</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#sb2-025-trans" resp="#fyndling">Was ist das? Drei dünne Eierblätter, ein grünes mit Petersilie, ein gelbes aus den Dottern und ein weißes aus dem geschlagenen Eiweiß, werden aufeinandergelegt, schachbrettartig geschnitten, auf kleine Spieße gesteckt, durch einen gelben Teig gezogen und in Schmalz ausgebacken. Zum Schluss kommt Zucker darüber.
+
+Die Pfanne. heal heißt hier nicht „heiß“, sondern „glatt, schlüpfrig“: Die Pfanne wird mit Schmalz ausgestrichen, damit die dünnen Blätter nicht ansetzen. Andere Handschriften desselben Rezepts schreiben an dieser Stelle „heiß“ oder eine „halb“ mit Schmalz gefüllte Pfanne.
+
+Die drei Blätter. Für das grüne Blatt werden Eier unter die gehackte Petersilie gerührt. Wie viele Eier dafür und wie viele für Dotter und Weißes getrennt werden, sagt der Text nicht. Jedes Blatt kommt fertig wieder aus der Pfanne; beim Aufeinanderlegen liegt das grüne in der Mitte.
+
+Der gelbe Teig. Der Text sagt nur, der Teig werde „mit Wasser gelb“ gemacht. Woraus er besteht und was ihn gelb macht, steht nicht da, und hier wird kein Färbemittel ergänzt. Die Fassungen desselben Rezepts im Kochbuch des Meisters Hans, im Regensburger Kochbuch (Cgm 5919) und im Mondseer Kochbuch machen den Teig „von Eiern und von Wasser“; dann kommt das Gelb von den Dottern. Heute gibt man einem Ausbackteig meist etwas Mehl zu, damit er am Stück haftet; das ist ein moderner Behelf, nicht Teil des Textes.
+
+Nach dem Ausbacken. Die Spieße werden herausgezogen, die im Teigmantel zusammenhängenden Stücke der Länge nach voneinander geschnitten und auf der Schüssel mit Zucker bestreut. Gesalzen wird nicht.
+
+Praxis. Die Blätter dünn backen, sonst lässt sich der Stapel kaum sauber schneiden. Die Spieße beim Ausbacken langsam ins heiße Schmalz geben. Die Zubereitungszeit von etwa 60 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#sb2-025-orig" n="pleter" resp="#fyndling">Blätter: hier dünne Eierfladen aus der Pfanne, die wie Blätter aufeinandergelegt werden. Ein einzelnes heißt plat.</note>
+        <note type="gloss" target="#sb2-025-orig" n="scherben" resp="#fyndling">Eine irdene Schale oder Schüssel, in der die Petersilie gehackt und mit den Eiern verrührt wird.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#scherben"/></note>
+        <note type="gloss" target="#sb2-025-orig" n="schafftzaglot" resp="#fyndling">Von schachzabel, Schachbrett: schachbrettartig geschnitten, so dass die drei Farben im Schnitt nebeneinander erscheinen.</note>
+        <note type="interpretive_choice" target="#sb2-025-orig" n="pfann heal mit smalcz" resp="#fyndling" subtype="lexical">Die Pfanne mit Schmalz glatt, schlüpfrig machen, also ausfetten: hæl ist bei Schmeller als bairisch hal (schwäbisch hel) 'glatt, schlüpfrig' verzeichnet, im Mittelhochdeutschen Wörterbuch (Benecke/Müller/Zarncke) hæle 'glatt'. Für dünne Blätter passt eine gefettete Pfanne. 'Heiß' schreibt diese Handschrift haiss.<list type="alternatives"><item>Die Pfanne mit Schmalz heiß machen<note type="rationale">So lesen andere Handschriften derselben Rezeptfamilie ('haisz', 'heÿß'); als Bedeutung von heal aber in keinem der geprüften Wörterbücher belegt.</note></item><item>Die Pfanne halb voll Schmalz<note type="rationale">So im Mondseer Kochbuch ('halb') und im Regensburger Kochbuch ('halb vol smaltz'); das ergäbe eher ein Ausbacken als dünne Blätter und steht so nicht in dieser Handschrift.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-025-orig" n="den mach mit wasser gel" resp="#fyndling" subtype="contextual">Der Teig wird mit Wasser angemacht und gelb gemacht (gel = gelb). Grundlage und Färbemittel nennt der Text nicht; es wird nichts ergänzt.<list type="alternatives"><item>Ein Teig aus Eiern und Wasser, gelb durch die Dotter<note type="rationale">So im Kochbuch des Meisters Hans, im Regensburger und im Mondseer Kochbuch ('taig von ayren vnd von wasser'). Hier fehlen die Eier; ob der Schreiber sie ausgelassen hat, lässt sich nicht entscheiden.</note></item></list></note>
+        <note type="interpretive_choice" target="#sb2-025-orig" n="reib aÿr dar vnder" resp="#fyndling" subtype="contextual">Für das grüne Blatt werden weitere ganze Eier unter die Petersilie gerührt, denn Weißes und Dotter der getrennten Eier gehen in das weiße und das gelbe Blatt.<list type="alternatives"><item>Ein Teil der getrennten Eier wird für das grüne Blatt verwendet<note type="rationale">Der Text sagt nicht, wie die Eier aufgeteilt werden; das bleibt offen.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
