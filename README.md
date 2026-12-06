@@ -5,8 +5,8 @@ Mittelalterliche Kochrezepte in TEI-P5, aus dem Bestand von
 Übersetzung, Anmerkungen zu Lesarten und erschlossene Zutaten mit
 Wikidata-Bezug.
 
-**10888 Rezepte** aus **72 Rezeptsammlungen**, dazu
-72 Dateien auf Sammlungsebene mit den Quellenangaben.
+**10952 Rezepte** aus **73 Rezeptsammlungen**, dazu
+73 Dateien auf Sammlungsebene mit den Quellenangaben.
 
 Die Sammlungen sind überwiegend handschriftlich überliefert; einige der
 späteren sind Drucke. „Buch" wäre für die Handschriften falsch: gedruckt
@@ -74,12 +74,13 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Wolfenbüttel, Herzog-August-Bibliothek, Cod. Guelf. 42.3-5. Aug. 4° | 1543 | 116 | [Wo10](https://gams.uni-graz.at/o:corema.wo10) |
 | Koch und Kellermeisterei | 1574 | 110 |  |
 | Das geöffnete Kabinett des Sir Kenelm Digby | 1669 | 105 |  |
-| Reichenauer Kochbuch | 15. Jh. | 104 | [Ka1](https://gams.uni-graz.at/o:corema.ka1) |
 | Regensburger Kochbuch (Cgm 5919) | um 1500 | 104 | [M9](https://gams.uni-graz.at/o:corema.m9) |
+| Reichenauer Kochbuch | 15. Jh. | 104 | [Ka1](https://gams.uni-graz.at/o:corema.ka1) |
 | Das Buch von guter Speise | ~1350 | 101 | [M11](https://gams.uni-graz.at/o:corema.m11) |
 | Münchner Kochbuchhandschriften (Cgm 384) | 2. Hälfte 15. Jh. | 83 | [M2](https://gams.uni-graz.at/o:corema.m2) |
 | Registrum Coquine | ~1431-1435 | 70 |  |
 | Salzburger Kochbuch (M I 128) | 1. Drittel 15. Jh. | 67 | [Sb2](https://gams.uni-graz.at/o:corema.sb2) |
+| Salzburger Speisenlehre nach Anthimus (St. Peter, Cod. a VI 10) | 1. Hälfte 15. Jh. | 64 | [Sb3](https://gams.uni-graz.at/o:corema.sb3) |
 | Rheinfränkisches Kochbuch | ~1445 | 61 | [B1](https://gams.uni-graz.at/o:corema.b1) |
 | Von guten und edlen Speisen (Wel ende edelike spijse) | ~1475 | 60 |  |
 | Haus- und Arzneibuch (Ka2) | 15. Jh. | 56 | [Ka2](https://gams.uni-graz.at/o:corema.ka2) |
@@ -131,7 +132,7 @@ sich laufend. Es gibt keine Gewähr.**
 
 Der Weg eines Rezepts:
 
-1. **Transkription** - bei 47 Sammlungen (6832 Rezepte) aus einer
+1. **Transkription** - bei 48 Sammlungen (6896 Rezepte) aus einer
    Edition oder einem Editionsprojekt übernommen (siehe LICENSE), bei
    25 Sammlungen (4056 Rezepte) von uns selbst am Digitalisat
    erstellt, durch Texterkennung oder Lesung am Bild. Welches von beiden,
@@ -205,8 +206,8 @@ auch an die Editionsprojekte zurückgemeldet, aus denen sie stammen.
 Womit die Prüfinstanzen nachschlagen, in vier Gruppen: Wörterbücher und
 Glossare im Volltext, Sachquellen im Volltext, Online-Wörterbücher und
 Korpora mit Normdaten. **Lokal liegen rund 180
-Wörterbücher und Glossare (617 Dateien) und Sachquellen in
-374 Dateien** (Stand 2026-12-06).
+Wörterbücher und Glossare (618 Dateien) und Sachquellen in
+375 Dateien** (Stand 2026-12-06).
 
 Zeichen in den Tabellen: ⬇ = von uns neu gelesen oder in der OCR repariert
 und auf [fyndling.de/woerterbuecher.html](https://fyndling.de/woerterbuecher.html)
@@ -235,7 +236,7 @@ Entstehungszeit der Vorlage in Klammern.
 | Englisch | Baret, Alvearie (1574); Butler, Feminine Monarchie (1623) ⬇; Gerard/Johnson, Herball (1633); Blount, Glossographia (1656); Phillips, New World of English Words (1658); Blankaart, Physical Dictionary (1684); Holme, Academy of Armory (1688, Auszug); Ludwig, English-German-French (1706) ⬇; Promptorium parvulorum (um 1440, ed. Way 1843-65) ⬇; Halliwell, Archaic and Provincial Words (1846/47); Earle, English Plant Names (1880) ⬇; Catholicon Anglicum (1483, ed. Herrtage 1881) ⬇; Mowat, Sinonoma Bartholomei (1882) ⬇ und Alphita (1887) ⬇; Britten/Holland, English Plant-Names (1886); Nares, Glossary (1888) ⬇; Stratmann/Bradley, Middle-English Dictionary (1891); Macdonell, Glossar zu Digby (1910) |
 | Französisch | Nicot, Thresor (1606) ⬇; Cotgrave, French and English (1611) ⬇; Furetière, Dictionnaire universel (1690) ⬇; Corneille, Arts et sciences (1694) ⬇; Lémery, Drogues simples (1698); Chomel, Dictionnaire oeconomique (1709) ⬇; Doursther, Poids et mesures (1840); Leroy, Pomologie (1867-79); Godefroy, Ancienne langue française (1880-1902); Huguet, Langue française du seizième siècle (1925-67) |
 | Italienisch, Spanisch, Rätoromanisch | Florio, Queen Anna's New World of Words (1611); Covarrubias, Tesoro de la lengua castellana (1611) ⬇; Boerio, Veneziano (1829); Carisch, rätoromanisches Taschen-Wörterbuch (1848) ⬇; D'Ambra, Napolitano (1873); Pallioppi, Dizionari dels idioms romauntschs (1895) ⬇ |
-| Nordisch und Slawisch | Schroderus, Lexicon latino-scondicum (1637) ⬇; Lexicon Lincopense, Index Sueco-Latinus (1640); Knapski, Thesaurus (1643) ⬇; Lind, Teutsch-Schwedisches Lexicon (1749) ⬇; Ihre, Glossarium Suiogothicum (1769); Möller, Teutsch-Schwedisches Wörterbuch (1782-85) ⬇; Linde, Słownik (1807-14) ⬇; Jungmann, Slownjk (1835-39); Kott, Česko-německý slovník (1878-1906); Kalkar, Ordbog til det ældre danske Sprog (1881-1907); Söderwall, Fornsvensk ordbok (1884-1918, Supplement 1925-73; Språkbanken, CC BY 4.0) mit Formenlexikon; Sreznevskij, Materialy dlja slovarja drevne-russkago jazyka (1893-1912); Gebauer, Slovník staročeský (Bd. 1, 1903); Slovar' russkogo jazyka XI-XVII vv. (1975 ff., *intern*) |
+| Nordisch und Slawisch | Schroderus, Lexicon latino-scondicum (1637) ⬇; Lexicon Lincopense, Index Sueco-Latinus (1640); Knapski, Thesaurus (1643) ⬇; Lind, Teutsch-Schwedisches Lexicon (1749) ⬇; Ihre, Glossarium Suiogothicum (1769) ⬇; Möller, Teutsch-Schwedisches Wörterbuch (1782-85) ⬇; Linde, Słownik (1807-14) ⬇; Jungmann, Slownjk (1835-39); Kott, Česko-německý slovník (1878-1906); Kalkar, Ordbog til det ældre danske Sprog (1881-1907); Söderwall, Fornsvensk ordbok (1884-1918, Supplement 1925-73; Språkbanken, CC BY 4.0) mit Formenlexikon; Sreznevskij, Materialy dlja slovarja drevne-russkago jazyka (1893-1912); Gebauer, Slovník staročeský (Bd. 1, 1903); Slovar' russkogo jazyka XI-XVII vv. (1975 ff., *intern*) |
 
 ### Sachquellen
 
@@ -244,14 +245,14 @@ Ordnungen, Haushalts- und Handelsbücher, Studien. Sie zeigen, wie ein Wort
 in seiner Zeit gebraucht wurde. Die Liste ist lang, deshalb zum Aufklappen:
 
 <details>
-<summary>Sachquellen nach Art (374 Dateien)</summary>
+<summary>Sachquellen nach Art (375 Dateien)</summary>
 
 | Art | Werke |
 |---|---|
 | Küchenmeisterei und Koch- und Kellermeisterei | Küchenmeisterei (Petri um 1486; Schöffer und Speyer 1487; Wagner um 1490; Schaur um 1497); Kellermeisterey (1536); Kocherey und Kellermeisterei (Frankfurt 1557, um 1562, 1566, 1571, 1574, 1576; Straßburg 1559); Meister Sebastian (1581) |
 | Gedruckte Kochbücher 15.-18. Jh. | Folz, Konfektbuch (1485); Von allen Speisen (Augsburg 1530); Platina deutsch (1542); Ryff, Kochbuch für die Kranken (1545); Ein sehr künstlichs Kochbuch (Nürnberg 1559, 1560); Deckhardt (Leipzig 1611, DTA, CC BY-NC); Donacher, Hausbüchlein (1627); Stockholmisch Koch Gespreches Vortrab (1647); Neuvermehrtes Koch-Büchlein (um 1650); Haffner, Solothurner Schaw-Platz (1666); Prasmofsky (Nürnberg 1685, 1692); Thiemen, Wunderbuch (1687); Nürnbergisches Kochbuch (1691); Schellhammer (1692, 1697, 1700); Koche-Kunst (Leipzig 1695); Sachsstädter (Annaberg 1697); Schuppe, Traiteur à la mode (Lübeck 1698); Basler Kochbuch (1700); Der allezeit fertige Koch (um 1700); Gaysser, Koch Buoech (Riedlingen 1710, Hs.); Nostradamus/Martius, Zwey Bücher von Schminck und Confect (Augsburg 1573); Bernerisches Koch-Büchlein (1749) |
 | Handschriften, eigene Lesung | Murer-Arzneibuch (Aarau, 15. Jh.); Cgm 5498 (1470), Cgm 407 (1496) und Clm 2736 (München); Frauenlob-Kräuterbuch (Cpg 583); Cpg 234 und Cpg 485 (Heidelberg, um 1580); Salzburg UB M III 3; Solothurn S 392; Rezeptbuch HAB Cod. 123 Blank. (nach 1529) |
-| Ältere Editionen und Aufsätze | Altdeutsche Blätter 1 (1836); Maurer-Constant, Buch von guter Speise (1844); Pfeiffer, Alte deutsche Kochbücher (Serapeum 9/10, 1848/49) und Ein komisches Recept (1863); Anzeiger für Kunde der deutschen Vorzeit (1857, 1865); Birlinger, Tegernseer Kochbüchlein (1864), Büchlein von guter Speise (1865) und Altdeutsche Küchensprache (1878); Siegburger Tischzucht (ZfdA 28, 1884); Geyer, Altdeutsche Tischzuchten (1882); Toischer, Secreta secretorum (1882, 1884); Kriesten, Secretum secretorum (1907); Alemannia 16 (1888); Schultz, Höfisches Leben (1889); De Vreese, Middelnederlandsche recepten (1894); Heyne, Wohnungswesen (1899); Hampe, Gedichte vom Hausrat (1899) ⬇; Handschin, Küche nach Fischart (1903); Pieth, Essen und Trinken im mhd. Epos (1909); Zíbrt, Staročeské umění kuchařské (1927); Liechtenhan, Anthimus (1928); Warner, Antiquitates culinariae (1791); Schmeller, Katalog der deutschen Handschriften (Cgm, 1866); Scheidt, Grobianus (1551, Neudruck 1882); Hehn, Kulturpflanzen und Hausthiere (1887); Höfler, Ostergebäcke (1906) und Volksmedizinische Botanik der Germanen (1908); Fischer, Mittelalterliche Pflanzenkunde (1929) |
+| Ältere Editionen und Aufsätze | Altdeutsche Blätter 1 (1836); Maurer-Constant, Buch von guter Speise (1844); Pfeiffer, Alte deutsche Kochbücher (Serapeum 9/10, 1848/49) und Ein komisches Recept (1863); Anzeiger für Kunde der deutschen Vorzeit (1857, 1865); Birlinger, Tegernseer Kochbüchlein (1864), Büchlein von guter Speise (1865) und Altdeutsche Küchensprache (1878); Siegburger Tischzucht (ZfdA 28, 1884); Geyer, Altdeutsche Tischzuchten (1882); Toischer, Secreta secretorum (1882, 1884); Kriesten, Secretum secretorum (1907); Alemannia 16 (1888); Schultz, Höfisches Leben (1889); De Vreese, Middelnederlandsche recepten (1894); Heyne, Wohnungswesen (1899); Hampe, Gedichte vom Hausrat (1899) ⬇; Handschin, Küche nach Fischart (1903); Pieth, Essen und Trinken im mhd. Epos (1909); Zíbrt, Staročeské umění kuchařské (1927); Liechtenhan, Anthimus (1928); Warner, Antiquitates culinariae (1791); Schmeller, Katalog der deutschen Handschriften (Cgm, 1866); Scheidt, Grobianus (1551, Neudruck 1882); Hehn, Kulturpflanzen und Hausthiere (1887); Höfler, Ostergebäcke (1906), Gebildbrote der Faschings-, Fastnachts- und Fastenzeit (1908) und Volksmedizinische Botanik der Germanen (1908); Fischer, Mittelalterliche Pflanzenkunde (1929) |
 | Neuere Editionen und Studien | Gneiß, Wiener Handwerksordnungsbuch (2017, CC BY 4.0); Weber, Kochrezepte aus S 392 (2026, CC BY-NC-ND); *intern*: Thorndike, Magninus (1934); Eis, Groß-Schützener Gesundheitslehre (1943); Wiswe, Mittelniederdeutsches Kochbuch (1956, Nachlese 1958) und Kulturgeschichte der Kochkunst (1970); Müller, Kochrezepte aus dem 16. Jh. (1967); Annales ESC 30 (1975); Hauser, Koch- und Kellermeisterei (1977); Seifert/Sametschek (1977); Tannahill (1979); Stopp, Sabina Welserin (1980); Lemmer (1991); Gloning, Basel D II 30 (1993); Jansen-Sieben/van Winter (1998); Aichholzer (1999); Armstrong (1999); Foster (2001); Wurm (2007); Ehlert, Küchenmeisterei (2010); Heiles (2011, 2022); Friedl und Guggi, Cgm 415 (2013); Sikorska (2014); Breith (2015); Caparrini (2017); Letsch/Schenk, Bündner Kochbuch (2018); Galka, Erlangen B 37 (2019); Peters (2020/21); Robins (2024); Auszüge aus Handschriftenkatalogen |
 | Ordnungen und Rechtsquellen | Augsburger Stadtbuch 1276 (1872); Zweibrücker Küchenordnung 1443 und Hofdienst Pfalz-Zweibrücken (Eid 1891, 1897); Reichspolizeiordnung (1548); Bayerische Landesordnung (1553); Klosterordnung Blaubeuren 1558 (1834); Tiroler Landesordnung (1574); Bremer Apothekerordnung (1644); Nürnberger Polizeiordnungen (1861); Hofmeister, Zunft zum Weggen Zürich (1866); Grimms Weistümer, Register (1878); Bodemann, Lüneburger Zunfturkunden (1883); Niederösterreichische Weistümer (1886); Brucker, Straßburger Zunftverordnungen (1889); Wuttke, Gesindeordnungen Sachsen (1893); Zürcher Stadtbücher (1901); *intern*: Studer, Rechtsquellen Solothurn (1949, 1987); Rechtsquellen Luzern, Willisau, Zug und Zürich (SSRQ); Guth, Speiseordnungen Domstift Bamberg (1973); Haushofmeisterordnung Heidelberg um 1500 (2018); Kern, Deutsche Hofordnungen (1905/07) |
 | Chroniken und Landesbeschreibungen | Chroniken der deutschen Städte: Augsburg (Bd. 1, 3, 5), Braunschweig (Bd. 1-2), Lübeck (Bd. 1-5), Magdeburg (Bd. 1-2), Mainz (Bd. 1-2), Nürnberg (Bd. 3, 5), Regensburg/Landshut/Mühldorf/München (1864-1914); Ruppert, Konstanzer Chroniken (1891); Sprecher, Pallas Rhaetica (1617); Martens, Spitzbergische Reise (1675); Lehmann, Graubünden, Veltlin, Chiavenna und Bormio (1797-99); Campell, Raetiae alpestris topographica descriptio (1884) |
