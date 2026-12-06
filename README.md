@@ -205,8 +205,8 @@ auch an die Editionsprojekte zurückgemeldet, aus denen sie stammen.
 
 Womit die Prüfinstanzen nachschlagen, in vier Gruppen: Wörterbücher und
 Glossare im Volltext, Sachquellen im Volltext, Online-Wörterbücher und
-Korpora mit Normdaten. **Lokal liegen rund 180
-Wörterbücher und Glossare (618 Dateien) und Sachquellen in
+Korpora mit Normdaten. **Lokal liegen rund 190
+Wörterbücher und Glossare (619 Dateien) und Sachquellen in
 375 Dateien** (Stand 2026-12-06).
 
 Zeichen in den Tabellen: ⬇ = von uns neu gelesen oder in der OCR repariert
@@ -236,7 +236,7 @@ Entstehungszeit der Vorlage in Klammern.
 | Englisch | Baret, Alvearie (1574); Butler, Feminine Monarchie (1623) ⬇; Gerard/Johnson, Herball (1633); Blount, Glossographia (1656); Phillips, New World of English Words (1658); Blankaart, Physical Dictionary (1684); Holme, Academy of Armory (1688, Auszug); Ludwig, English-German-French (1706) ⬇; Promptorium parvulorum (um 1440, ed. Way 1843-65) ⬇; Halliwell, Archaic and Provincial Words (1846/47); Earle, English Plant Names (1880) ⬇; Catholicon Anglicum (1483, ed. Herrtage 1881) ⬇; Mowat, Sinonoma Bartholomei (1882) ⬇ und Alphita (1887) ⬇; Britten/Holland, English Plant-Names (1886); Nares, Glossary (1888) ⬇; Stratmann/Bradley, Middle-English Dictionary (1891); Macdonell, Glossar zu Digby (1910) |
 | Französisch | Nicot, Thresor (1606) ⬇; Cotgrave, French and English (1611) ⬇; Furetière, Dictionnaire universel (1690) ⬇; Corneille, Arts et sciences (1694) ⬇; Lémery, Drogues simples (1698); Chomel, Dictionnaire oeconomique (1709) ⬇; Doursther, Poids et mesures (1840); Leroy, Pomologie (1867-79); Godefroy, Ancienne langue française (1880-1902); Huguet, Langue française du seizième siècle (1925-67) |
 | Italienisch, Spanisch, Rätoromanisch | Florio, Queen Anna's New World of Words (1611); Covarrubias, Tesoro de la lengua castellana (1611) ⬇; Boerio, Veneziano (1829); Carisch, rätoromanisches Taschen-Wörterbuch (1848) ⬇; D'Ambra, Napolitano (1873); Pallioppi, Dizionari dels idioms romauntschs (1895) ⬇ |
-| Nordisch und Slawisch | Schroderus, Lexicon latino-scondicum (1637) ⬇; Lexicon Lincopense, Index Sueco-Latinus (1640); Knapski, Thesaurus (1643) ⬇; Lind, Teutsch-Schwedisches Lexicon (1749) ⬇; Ihre, Glossarium Suiogothicum (1769) ⬇; Möller, Teutsch-Schwedisches Wörterbuch (1782-85) ⬇; Linde, Słownik (1807-14) ⬇; Jungmann, Slownjk (1835-39); Kott, Česko-německý slovník (1878-1906); Kalkar, Ordbog til det ældre danske Sprog (1881-1907); Söderwall, Fornsvensk ordbok (1884-1918, Supplement 1925-73; Språkbanken, CC BY 4.0) mit Formenlexikon; Sreznevskij, Materialy dlja slovarja drevne-russkago jazyka (1893-1912); Gebauer, Slovník staročeský (Bd. 1, 1903); Slovar' russkogo jazyka XI-XVII vv. (1975 ff., *intern*) |
+| Nordisch und Slawisch | Schroderus, Lexicon latino-scondicum (1637) ⬇; Lexicon Lincopense, Index Sueco-Latinus (1640); Knapski, Thesaurus (1643) ⬇; Serenius, Dictionarium Suethico-Anglo-Latinum (1741) ⬇; Lind, Teutsch-Schwedisches Lexicon (1749) ⬇; Ihre, Glossarium Suiogothicum (1769) ⬇; Möller, Teutsch-Schwedisches Wörterbuch (1782-85) ⬇; Linde, Słownik (1807-14) ⬇; Jungmann, Slownjk (1835-39); Kott, Česko-německý slovník (1878-1906); Kalkar, Ordbog til det ældre danske Sprog (1881-1907); Söderwall, Fornsvensk ordbok (1884-1918, Supplement 1925-73; Språkbanken, CC BY 4.0) mit Formenlexikon; Sreznevskij, Materialy dlja slovarja drevne-russkago jazyka (1893-1912); Gebauer, Slovník staročeský (Bd. 1, 1903); Slovar' russkogo jazyka XI-XVII vv. (1975 ff., *intern*) |
 
 ### Sachquellen
 
