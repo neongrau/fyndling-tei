@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Obst und Kräuter im Backteig</title>
+        <author>
+          <persName ref="https://d-nb.info/gnd/11980851X http://www.wikidata.org/entity/Q110432034">Frantz de Rontzier</persName>
+        </author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-06">2026-12-06</date>
+        <idno type="url">https://fyndling.de/rezepte/ron-2552/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/ron-2552</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Kunstbuch Von mancherley Essen, Gesotten, Gebraten, Posteten, von Hirschen, Vogelen, Wildtprat, vnd andern Schawessen, so auff Fürstlichen, vnd andern Pancketen zuzurichten gehörich</title>
+          <date when="1598">1598</date>
+          <idno type="URI">https://iiif.onb.ac.at/presentation/ABO/Z180803003/resource/NNNNNNNN.txt</idno>
+          <note>Eigene Transkription nach den Seitenscans der Österreichischen Nationalbibliothek (Alt Prunk *44.S.114), an den Scans korrigiert</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (braunschweigische Druckersprache, 16. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="ron-2552">
+        <head>Obst und Kräuter im Backteig</head>
+        <div type="original" xml:id="ron-2552-orig" xml:lang="de-x-fnhd" corresp="#ron-2552-trans">
+          <p>Klahr macht man von Weitzenmehl Eyern vnd ein wenig Saltz / etc.
+Item / von Eyern / Flot vnd Mehl / etc.
+Item / von Wein / Eyern vnd Mehl.
+Item / von Milch Eyern vnd Mehl.
+Item / von Mehl / Eyern vnd Parmaſanskeſe oder Suͤſſemilchskeſe / etc.
+Dieſe nachfolgende Kreuter vnd das Obſt ſollen zuuor durch das Klahr gezogn vnd darnach in Buttern oder Schmaltz gebacken werden. Man kan ſie dan ſchlegt oder mit Zucker beſtrewet zu tiſch geben.
+Geſotten Quitten.
+Geſotten Birn oder roh wenn ſie muͤrb ſein.
+Epffel in virtel oder wuͤrffel geſchnitten.
+Pfirſchen ohne die ſteine.
+Pflaumen mit den ſteinen.
+Kirſchen mit den ſteinen.
+S. Johansbirn.
+Feygen.
+Dadtelen.
+Spinnaſen.
+Lattuken.
+Andiuen.
+Junge Winterkertzen.
+Ochſenzungenbletter.
+Barnaſen.
+Poſſeleyen mit den ſtengeln.
+Patientbletter.
+Sawrampfferbletter.
+Erdbirnbletter.
+Fiolenbletter.
+Pfefferkrautbletter.
+Kerueln.
+Stichbirn oder rote S. Johansbirnbletter wenn ſie erſt außbrechen.
+Dragun.
+Roßmarien.
+Lorberbletter.
+Iſopen.
+Salueien.
+Bruſilgen.
+Meyrahn.
+Koͤlle wenn ſie erſtlich herfuͤr kumpt.
+Balſam vnd der Bletter.
+Keylkenblumen.
+Weinbirnbletter.</p>
+        </div>
+        <div type="translation" xml:id="ron-2552-trans" xml:lang="de" corresp="#ron-2552-orig">
+          <p>Den Ausbackteig aus Weizenmehl, Eiern und ein wenig Salz machen.</p>
+          <p>Ebenso aus Eiern, Rahm und Mehl.</p>
+          <p>Ebenso aus Wein, Eiern und Mehl.</p>
+          <p>Ebenso aus Milch, Eiern und Mehl.</p>
+          <p>Ebenso aus Mehl, Eiern und Parmesankäse oder Süßmilchkäse.</p>
+          <p>Die folgenden Kräuter und das Obst zuvor durch den Teig ziehen und danach in Butter oder Schmalz backen. Man kann sie dann schlicht oder mit Zucker bestreut zu Tisch geben.</p>
+          <p>Obst: Gekochte Quitten. Gekochte Birnen, oder roh, wenn sie mürbe sind. Äpfel, in Viertel oder Würfel geschnitten. Pfirsiche ohne die Steine. Pflaumen mit den Steinen. Kirschen mit den Steinen. Johannisbeeren. Feigen. Datteln.</p>
+          <p>Kräuter, Blätter und Blüten: Spinat. Lattich. Endivie. Junge Winterkresse. Ochsenzungenblätter. Borretsch. Portulak mit den Stängeln. Gartenampferblätter. Sauerampferblätter. Erdbeerblätter. Veilchenblätter. Pfefferkrautblätter. Kerbel. Stachelbeerblätter oder Blätter der roten Johannisbeere, wenn sie eben austreiben. Estragon. Rosmarin. Lorbeerblätter. Ysop. Salbei. Basilikum. Majoran. Bohnenkraut, wenn es eben hervorkommt. Balsam und seine Blätter. Holunderblüten. Weinblätter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="Weitzenmehl">Weizenmehl</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="Eyern" commodity="wikidata:Q15260613" source="#corema-ingredient-index">Eier</ingredient>
+            </item>
+            <item>
+              <ingredient en="table salt" orig="ein wenig Saltz" commodity="wikidata:Q11254" source="#corema-ingredient-index">Salz</ingredient>
+            </item>
+            <item>
+              <ingredient en="cream" orig="Flot" commodity="wikidata:Q13228" source="#fyndling-ingredient-name">Rahm</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="Wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="milk" orig="Milch" commodity="wikidata:Q8495" source="#fyndling-ingredient-registry">Milch</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Parmaſanskeſe oder Suͤſſemilchskeſe">Parmesan</ingredient>
+            </item>
+            <item>
+              <ingredient en="butter or lard" orig="Buttern oder Schmaltz" commodity="wikidata:Q34172 wikidata:Q72827" cert="low" source="#fyndling-ingredient-context">Butter</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="Zucker" commodity="wikidata:Q57656231" source="#corema-ingredient-index">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient en="quince" orig="Geſotten Quitten" commodity="wikidata:Q2751465" source="#corema-ingredient-index">Quitten, gekocht</ingredient>
+            </item>
+            <item>
+              <ingredient en="pear" orig="Geſotten Birn oder roh wenn ſie muͤrb ſein" commodity="wikidata:Q13099586" source="#fyndling-ingredient-name">Birnen</ingredient>
+            </item>
+            <item>
+              <ingredient en="apple" orig="Epffel in virtel oder wuͤrffel geſchnitten" commodity="wikidata:Q89" source="#fyndling-ingredient-name">Äpfel</ingredient>
+            </item>
+            <item>
+              <ingredient en="peach" orig="Pfirſchen ohne die ſteine" commodity="wikidata:Q13411121" source="#fyndling-ingredient-name">Pfirsiche</ingredient>
+            </item>
+            <item>
+              <ingredient en="plum" orig="Pflaumen mit den ſteinen" commodity="wikidata:Q12372598" source="#fyndling-ingredient-name">Pflaumen</ingredient>
+            </item>
+            <item>
+              <ingredient en="cherry" orig="Kirſchen mit den ſteinen" commodity="wikidata:Q196" source="#fyndling-ingredient-name">Kirschen</ingredient>
+            </item>
+            <item>
+              <ingredient orig="S. Johansbirn">Johannisbeeren</ingredient>
+            </item>
+            <item>
+              <ingredient en="fig" orig="Feygen" commodity="wikidata:Q2746643" source="#corema-ingredient-index">Feigen</ingredient>
+            </item>
+            <item>
+              <ingredient en="date" orig="Dadtelen" commodity="wikidata:Q1652093" source="#fyndling-ingredient-name">Datteln</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Spinnaſen">Spinat</ingredient>
+            </item>
+            <item>
+              <ingredient en="lettuce" orig="Lattuken" commodity="wikidata:Q578052" source="#fyndling-ingredient-name">Lattich</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Andiuen">Endivie</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Junge Winterkertzen">Winterkresse, jung</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Ochſenzungenbletter">Ochsenzungenblätter</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Barnaſen">Borretsch</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Poſſeleyen mit den ſtengeln">Portulak</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Patientbletter">Gartenampferblätter</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Sawrampfferbletter">Sauerampferblätter</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Erdbirnbletter">Erdbeerblätter</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Fiolenbletter">Veilchenblätter</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Pfefferkrautbletter">Pfefferkrautblätter (wahrscheinlich Pfefferkresse)</ingredient>
+            </item>
+            <item>
+              <ingredient en="garden chervil" orig="Kerueln" commodity="wikidata:Q21281535" source="#fyndling-ingredient-name">Kerbel</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Stichbirn oder rote S. Johansbirnbletter wenn ſie erſt außbrechen">Stachelbeerblätter, junge</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Dragun">Estragon</ingredient>
+            </item>
+            <item>
+              <ingredient en="rosemary" orig="Roßmarien" commodity="wikidata:Q122679" source="#fyndling-ingredient-name">Rosmarin</ingredient>
+            </item>
+            <item>
+              <ingredient en="bay leaf" orig="Lorberbletter" commodity="wikidata:Q2370943" source="#fyndling-ingredient-name">Lorbeerblätter</ingredient>
+            </item>
+            <item>
+              <ingredient en="hyssop" orig="Iſopen" commodity="wikidata:Q137931" source="#fyndling-ingredient-name">Ysop</ingredient>
+            </item>
+            <item>
+              <ingredient en="common sage" orig="Salueien" commodity="wikidata:Q1111359" source="#corema-ingredient-index">Salbei</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Bruſilgen">Basilikum</ingredient>
+            </item>
+            <item>
+              <ingredient en="marjoram" orig="Meyrahn" commodity="wikidata:Q22694" source="#fyndling-ingredient-registry">Majoran</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Koͤlle wenn ſie erſtlich herfuͤr kumpt">Bohnenkraut, junge Triebe</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Balſam vnd der Bletter">Balsam (vermutlich eine Minze)</ingredient>
+            </item>
+            <item>
+              <ingredient en="elder flower" orig="Keylkenblumen" commodity="wikidata:Q67778134" source="#fyndling-ingredient-name">Holunderblüten</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Weinbirnbletter">Weinblätter</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#ron-2552-trans" resp="#fyndling">Welches Gericht ist das? Ausgebackenes: Obst und Blätter werden durch einen Eierteig gezogen und in Butter oder Schmalz gebacken, verwandt mit Apfelküchle, Hollerküchle und ausgebackenen Salbeiblättern. Rontzier gibt zuerst fünf Teige und zählt dann vierunddreißig Dinge auf, die man so backen kann. Rumpolt beschreibt 1581 dasselbe Verfahren für den Salbei: Teig aus Eiern und Mehl, Salbei eintauchen, abrinnen lassen, in heißer Butter backen, mit Zucker bestreuen (Gebackene Salbeiblätter).
+
+Die fünf Teige. Alle bestehen aus Eiern und Mehl; der erste bekommt ein wenig Salz, die anderen Rahm, Wein, Milch oder Parmesan beziehungsweise Süßmilchkäse. Mengen und Dicke nennt der Text nicht. In der Praxis den Teig so dick anrühren, dass er an Obst und Blatt haftet und nicht gleich abläuft.
+
+Was vorher geschieht. Quitten und Birnen kommen gekocht in den Teig, Birnen roh nur, wenn sie mürbe sind. Äpfel werden geviertelt oder gewürfelt, Pfirsiche entsteint, Pflaumen und Kirschen behalten ihren Stein. Bei den Blättern verlangt Rontzier zweimal junges Grün: Stachelbeer- und Johannisbeerlaub, wenn es eben austreibt, und Bohnenkraut, wenn es eben hervorkommt. Portulak geht mit den Stängeln in den Teig.
+
+Wie viel Fett? Der Text sagt nur „in Buttern oder Schmaltz gebacken“, nicht, ob die Stücke im Fett schwimmen. Heute bewährt: Butterschmalz oder Schmalz etwa zwei Finger hoch, die Stücke darin backen, bis der Teig fest und goldbraun ist.
+
+Praxis. Gekochtes Obst gut abtropfen lassen, sonst hält der Teig nicht. Blätter einzeln durchziehen und portionsweise backen. Schlicht oder mit Zucker bestreut auftragen, Rontzier lässt beides zu. Eine Zubereitungszeit gibt der Text nicht an.</note>
+        <note type="gloss" target="#ron-2552-orig" n="Klahr" resp="#fyndling">Rontziers Wort für den Ausbackteig. Er sagt hier selbst, woraus man ihn macht: Weizenmehl, Eier und ein wenig Salz, wahlweise mit Rahm, Wein, Milch oder Käse. Als Hauptwort bedeutet klar sonst das Eiweiß (Frühneuhochdeutsches Wörterbuch s. v. klar, Bed. 2). Dieselbe Formel „ein klar von Eyern“ steht bei den Rotfedern im Eierteig und den Stinten im Eierteig.</note>
+        <note type="gloss" target="#ron-2552-orig" n="Suͤſſemilchskeſe" resp="#fyndling">Süßmilchkäse: Käse aus frischer, nicht gesäuerter Milch, im Gegensatz zum Sauermilchkäse. Lübben/Walther, Mittelniederdeutsches Handwörterbuch, Bd. 3, S. 346 (sȫtemelkeskêse, Käse aus Frischmilch); Deutsches Wörterbuch s. v. süßmilchkäse („käse aus nicht entrahmter und ungeronnener milch“).</note>
+        <note type="gloss" target="#ron-2552-orig" n="Winterkertzen" resp="#fyndling">Winterkresse, heute Echtes Barbarakraut (Barbarea vulgaris), ein Kreuzblütler, dessen junge Blätter man im Winter und Frühjahr isst (Deutsches Wörterbuch s. v. winterkresse, Bed. 2). Niederdeutsch heißt die Kresse kerse, karse (Lübben/Walther s. v. kerse); Rontzier schreibt das Wort an anderer Stelle „Winterkreſſen“ (Grüne Sauce aus Garten- oder Winterkresse).</note>
+        <note type="gloss" target="#ron-2552-orig" n="Patientbletter" resp="#fyndling">Gartenampfer (Rumex patientia), ein großblättriger Ampfer, der als Gemüse angebaut wurde. Rontzier zählt ihn hier eigens neben den Sauerampferblättern auf; ebenso gelesen in ron-0101.</note>
+        <note type="gloss" target="#ron-2552-orig" n="Pfefferkrautbletter" resp="#fyndling">Wahrscheinlich die Pfefferkresse oder Breitblättrige Kresse (Lepidium latifolium), die Adelung und Campe als erste Bedeutung von Pfefferkraut führen. Rontzier zählt hier „Pfefferkrautbletter“ und „Koͤlle“, sein Wort für Bohnenkraut, getrennt auf; das spricht gegen das Bohnenkraut, das anderswo ebenfalls Pfefferkraut heißt (Deutsches Wörterbuch s. v. pfefferkraut; Schweizerisches Idiotikon, Bd. 3, Sp. 905). Ebenso gelesen in der Pfefferkraut-Sauce.</note>
+        <note type="gloss" target="#ron-2552-orig" n="Poſſeleyen" resp="#fyndling">Portulak (Portulaca oleracea), bei Rontzier durchweg so oder als „Poſſelien“ geschrieben; Polei heißt bei ihm „Polleyen“. Vergleiche den Portulaksalat mit Rosenblättern.</note>
+        <note type="interpretive_choice" target="#ron-2552-orig" n="Barnaſen" resp="#fyndling" subtype="lexical">Vermutlich Borretsch. Das Mittelniederdeutsche Wörterbuch führt borâsie, borase, burrasie als Borretsch. Rontzier nennt Barnaſen auch hier unmittelbar nach den Ochsenzungenblättern, einem anderen Borretschgewächs, und ein anderes Wort für Borretsch kommt im Buch nicht vor. Rumpolt bäckt Borretschblätter ebenso aus dem Teig (Gebackene Borretschblätter). Die Form mit -n- selbst ist in keinem Wörterbuch belegt.<list type="alternatives"><item>Ein anderes Blattkraut, dessen Name nur in dieser Schreibung überliefert ist<note type="rationale">Nicht auszuschließen, weil die Form Barnaſen nicht belegt ist. Die Nachbarschaft zur Ochsenzunge spricht aber für Borretsch.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#barna-en"/></note>
+        <note type="interpretive_choice" target="#ron-2552-orig" n="Bruſilgen" resp="#fyndling" subtype="lexical">Vermutlich Basilikum. Die Form steht den Pflanzennamen Basilie und Basilgen nahe, die das Frühneuhochdeutsche Wörterbuch (basilie: Basilikum, Basilienkraut) und das Schweizerische Idiotikon (Basilien, Basilgen) belegen. Die Schreibung Bruſilgen selbst steht in keinem Wörterbuch. Hier steht das Wort zwischen Salbei und Majoran in einer Reihe von Küchenkräutern.<list type="alternatives"><item>Brasilholz (Rotholz)<note type="rationale">Klingt ähnlich, ist aber ein Farbholz und kein Blatt, das man durch Teig zieht.</note></item></list></note>
+        <note type="interpretive_choice" target="#ron-2552-orig" n="Koͤlle" resp="#fyndling" subtype="lexical">Bohnenkraut (Satureja hortensis). Kölle ist das niederdeutsche Wort für das Bohnenkraut (Mittelniederdeutsches Wörterbuch s. v. kölle: „eine Würzpflanze, Satureja hortensis, Pfefferkraut, Bohnenkraut“; Deutsches Wörterbuch s. v. kölle; Adelung s. v. Kolle). Rontzier will es jung, „wenn ſie erſtlich herfuͤr kumpt“. Die Art ist aus den Wörterbüchern erschlossen, nicht aus Rontzier selbst.<list type="alternatives"><item>Quendel oder Thymian<note type="rationale">Ältere Deutung ohne Wortbeleg: Kein Wörterbuch gibt Kölle für Quendel oder Thymian an.</note></item></list></note>
+        <note type="interpretive_choice" target="#ron-2552-orig" n="S. Johansbirn / Erdbirnbletter / Stichbirn / Weinbirnbletter" resp="#fyndling" subtype="lexical">Beeren und ihr Laub: Johannisbeeren, Erdbeerblätter, Stachelbeerblätter und Weinblätter (Laub der Rebe). Rontzier schreibt „-birn“ regelmäßig für Beeren (Wacholderbirn, Maulbirn, Heydelbirn). Mit „S. Johansbirn“ macht er eine Brühe rot (ron-1625), hier nennt er selbst „rote S. Johansbirnbletter“, und seine Kapitelüberschrift heißt „Johansbern-Suppen“. Stichbirn ist die Stachelbeere (Deutsches Wörterbuch s. v. stichbeere, niederdeutsch stickbeere; Campe); „Weinbirnbletter“ ist auch in den Forellen in Nuss-, Wein- oder Erlenlaub das Laub der Rebe. Für die Formen auf „-birn“ selbst gibt es keinen Wörterbuchbeleg; es ist eine Lesart aus Rontziers Gebrauch.<list type="alternatives"><item>Birnen: Johannisbirne, Stichbirne, Weinbirne und deren Laub<note type="rationale">Im selben Rezept meint „Geſotten Birn“ echte Birnen. Henisch 1616 und Stieler 1691 führen „Weinbirn“ in der Birnenliste, das Deutsche Wörterbuch kennt weinbirne als „eine art weinsaurer birnen“; die Johannisbirne, eine Frühbirne, ist nur in südwestdeutschen Mundartwörterbüchern belegt (Pfälzisches Wörterbuch, Schweizerisches Idiotikon), eine Stichbirne als Birnensorte gar nicht. Gegen die Birnen sprechen die „roten“ Blätter, die Rotfärbung und Rontziers Gebrauch von „-birn“ für Beeren; aus seinen Rezepten lässt sich die Birnenlesart nicht nachvollziehen. Die Johannisbeere selbst ist seit dem 16. Jahrhundert belegt (Etymologisches Wörterbuch des Deutschen).</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#johansbirn"/></note>
+        <note type="interpretive_choice" target="#ron-2552-orig" n="Balſam" resp="#fyndling" subtype="lexical" cert="unknown">Eine Minze, die Art bleibt offen. Das Mittelniederdeutsche Wörterbuch (s. v. balsam, Bed. 2) kennt balsam vereinzelt für die balseminte; das Frühneuhochdeutsche Wörterbuch erklärt balsamkraut als balsamhaltiges Gewächs, „möglicherweise verschiedene Arten der Minze“; das Etymologische Wörterbuch des Deutschen deutet schon ahd. balsamo wahrscheinlich als Pfeffer- oder Krauseminze. Das Schwäbische Wörterbuch (Fischer) nennt Balsamblätter „Frauenminze“ und setzt sie zu Mentha.<list type="alternatives"><item>Marienblatt oder Frauenminze (Tanacetum balsamita), heute Balsamkraut genannt<note type="rationale">Der heutige Name passt und die Blätter sind würzig; ein Beleg, dass Rontziers „Balſam“ diese Pflanze meint, fehlt in den ausgewerteten Wörterbüchern. Rumpolt bäckt „Vnser Frauwen Bletter“ aus dem Teig (rum-1679), sagt aber auch nicht, welche Pflanze das ist.</note></item><item>Gartenbalsamine (Impatiens balsamina)<note type="rationale">So erklärt das Deutsche Wörterbuch balsamkraut. Eine Zierpflanze, die erst später verbreitet war und in einer Reihe von Küchenkräutern nicht passt.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
