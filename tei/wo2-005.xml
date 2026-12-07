@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kleine Fladen aus Schlotterkäse</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-06">2026-12-06</date>
+        <idno type="url">https://fyndling.de/rezepte/wo2-005/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/wo2-005</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 16.17 Aug. 4°, Bl. 99r-115v (Kochrezepte; alte Zählung 102r-118v)</title>
+          <date notBefore="1400" notAfter="1499">2. Viertel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.wo2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">wo2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.wo2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (alemannisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="wo2-005">
+        <head>Kleine Fladen aus Schlotterkäse</head>
+        <div type="original" xml:id="wo2-005-orig" xml:lang="de-x-fnhd" corresp="#wo2-005-trans">
+          <p>Wiltu machen fledelin von slotterkese so nim weichen kese der des selben tages gemaht ist vnd stosse den in eime steine vnd nim eiger tuttern vnd menge die dar vnder vnd mache boedeme= lin die do eins vingers hoch bort hant uf getriben vnd tuo do in ein ieglichs boedemelin als vil butters vf ein halbe bovm nus vnd duo die boedemelin in einen ofen vnd los sü herten vnd züch sü denne her wider vs vnd tuo die fla= dotte dar in vnd loß sü dar noch bachen so hestu fladen von slotterkese // ∴ et cetera bnut??</p>
+        </div>
+        <div type="translation" xml:id="wo2-005-trans" xml:lang="de" corresp="#wo2-005-orig">
+          <p>Willst du kleine Fladen aus Schlotterkäse machen, so nimm weichen Käse, der am selben Tag gemacht worden ist, und stoße ihn in einem Steinmörser. Nimm Eidotter und menge sie darunter.</p>
+          <p>Mache Bödelein, die einen fingerhohen Rand aufgetrieben haben, und gib in jedes Bödelein so viel Butter wie eine halbe Walnuss. Setze die Bödelein in einen Ofen und lass sie hart werden. Zieh sie dann wieder heraus, gib die Fladenmasse hinein und lass sie danach backen. So hast du kleine Fladen aus Schlotterkäse.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="weichen kese der des selben tages gemaht ist">Schlotterkäse, weicher Frischkäse vom selben Tag</ingredient>
+            </item>
+            <item>
+              <ingredient en="yolk" orig="eiger tuttern" commodity="wikidata:Q16336079" source="#fyndling-ingredient-registry">Eidotter</ingredient>
+            </item>
+            <item>
+              <ingredient orig="butters vf ein halbe bovm nus">Butter, je Bödelein so viel wie eine halbe Walnuss</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#wo2-005-trans" resp="#fyndling">Was ist das? Kleine Käsetörtchen: Böden mit einem fingerhohen Rand werden mit etwas Butter vorgebacken und danach mit einer Masse aus frischem Weichkäse und Eidotter gefüllt und gebacken.
+
+Die Böden. Woraus die Bödelein sind, sagt der Eintrag nicht. Die Birnenfladen am Anfang der Handschrift folgen demselben Ablauf und nennen dort Pastetenböden; gemeint ist ein Teigboden, dessen Rand aufgetrieben wird. Die Butter im leeren Boden und das Vorbacken, bis die Böden „hart“ sind, machen sie fest genug für die feuchte Füllung. Einen Teig nennt der Text nicht.
+
+Die Füllung. Der Käse muss am selben Tag gemacht sein. Er wird im Steinmörser glatt gestoßen und mit Eidottern gemengt; das ist die „fladotte“, die in die vorgebackenen Böden kommt. Gewürz nennt der Text keines.
+
+Praxis. Heutiger Behelf: frischen, gut abgetropften Quark oder Frischkäse glatt streichen und das Eigelb unterrühren. Für die Böden eignet sich ein einfacher Pastetenteig in kleinen Förmchen; das ist eine heutige Ergänzung. Hitze und Backzeit nennt der Text nicht; die Füllung ist fertig, wenn sie fest geworden ist. Die Zubereitungszeit von etwa 60 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#wo2-005-orig" n="slotterkese" resp="#fyndling">Schlotterkäse, ein weicher Käse aus geronnener Milch. Am Oberrhein und in der Schweiz heißt geronnene, dicke Milch Schlottermilch. Der Eintrag verlangt ihn ganz frisch, am selben Tag gemacht.</note>
+        <note type="gloss" target="#wo2-005-orig" n="fladotte" resp="#fyndling">Die Fladenmasse, hier der gestoßene Käse mit den Eidottern. Dieselbe Handschrift nennt auch andere Füllmassen für Fladen so.</note>
+        <note type="interpretive_choice" target="#wo2-005-orig" n="boedemelin" resp="#fyndling" subtype="contextual">Bödelein aus Teig, also kleine Pastetenböden mit fingerhohem Rand. Die Birnenfladen am Anfang derselben Handschrift gehen genauso vor („mache bastetten boedemelin ... tuo in iegeliches also gros butters also ein halbe bovm nusse ... loß sü herten vnd tuo dar in die spise“); auch sonst bezeichnet Bödemlein die erste Lage Teig (Birlinger). Woraus der Teig besteht, sagt dieser Eintrag nicht.<list type="alternatives"><item>Böden aus der Käse-Eidotter-Masse selbst<note type="rationale">Dann bliebe offen, was die „fladotte“ sein soll, die danach hineinkommt; das Vorbacken mit Butter im leeren Boden passt zu einem Teigboden.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

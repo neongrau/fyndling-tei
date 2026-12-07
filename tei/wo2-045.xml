@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Butterwecken aus Mandelziger</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-06">2026-12-06</date>
+        <idno type="url">https://fyndling.de/rezepte/wo2-045/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/wo2-045</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 16.17 Aug. 4°, Bl. 99r-115v (Kochrezepte; alte Zählung 102r-118v)</title>
+          <date notBefore="1400" notAfter="1499">2. Viertel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.wo2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">wo2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.wo2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (alemannisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="wo2-045">
+        <head>Butterwecken aus Mandelziger</head>
+        <div type="original" xml:id="wo2-045-orig" xml:lang="de-x-fnhd" corresp="#wo2-045-trans">
+          <p>Wiltu denne butterwecken machen so nim des selben zigers vnd stoß in vnd leg in In kalt wasser // ∴ et cetera // ∴</p>
+        </div>
+        <div type="translation" xml:id="wo2-045-trans" xml:lang="de" corresp="#wo2-045-orig">
+          <p>Willst du dann Butterwecken machen, so nimm von demselben Ziger und stoße ihn und lege ihn in kaltes Wasser.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="des selben zigers">Mandelziger</ingredient>
+            </item>
+            <item>
+              <ingredient orig="kalt wasser">Kaltes Wasser</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#wo2-045-trans" resp="#fyndling">Was ist das? Ein Nachsatz zum Mandelziger, der im Buch unmittelbar davor steht: Von demselben Ziger soll man Butterwecken machen. Der Text nennt nur zwei Schritte, den Ziger stoßen und in kaltes Wasser legen. Butter kommt nicht hinein; der Name beschreibt die Gestalt.
+
+Butterwecken. Ein Butterwecken ist ein Stück Butter, das man in die längliche Form eines Weckens gebracht hat. Das Buch von guter Speise formt einen gesottenen Mandelbrei ebenso „als ein buter wecke“. Hier entsteht also aus dem Mandelziger ein Stück, das wie Butter aussieht. Ob es auch wie Butter verwendet wurde, sagt der Text nicht.
+
+Das kalte Wasser. Wozu der Ziger ins kalte Wasser kommt, sagt der Text ebenfalls nicht. Naheliegend ist, dass die gestoßene Masse darin fest wird und ihre Form hält, wie man es von Butter kennt. Einen Formschritt nennt der Text nicht, nur der Name verlangt ihn; ob die Wecken vor dem Wasser oder im Wasser geformt werden, bleibt offen.
+
+Praxis. Den Mandelziger nach dem vorigen Eintrag machen: Mandeln stoßen und dick mahlen, im Pfännlein aufwallen lassen, ausschlagen und erkalten lassen. Dann die Masse glatt stoßen, zu länglichen Stücken formen und in kaltes Wasser legen. Wie lange sie dort bleiben und wie man sie anrichtet, steht nicht da.</note>
+        <note type="gloss" target="#wo2-045-orig" n="Butterwecken" resp="#fyndling">Ein Stück Butter in der länglichen Form eines Weckens; so erklären es Adelung und das Grimmsche Wörterbuch. Hier ist das Stück aus Mandelziger, Butter kommt nicht hinein.</note>
+        <note type="interpretive_choice" target="#wo2-045-orig" n="des selben zigers" resp="#fyndling" subtype="contextual">Der Mandelziger des unmittelbar vorangehenden Eintrags auf derselben Seite („Wiltu zigern machen mit mandeln“). „denne“ (dann) schließt ausdrücklich an diesen Eintrag an.<list type="alternatives"><item>Gewöhnlicher Ziger aus Milch, also Quark<note type="rationale">So erklärt das Elsässische Wörterbuch das Wort („weisser Käse, Quark“). „des selben“ verweist aber auf den eben beschriebenen Ziger, und der ist aus Mandeln.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

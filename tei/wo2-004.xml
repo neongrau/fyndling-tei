@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Pariser Fladen mit Bries und Kalbfleisch</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-06">2026-12-06</date>
+        <idno type="url">https://fyndling.de/rezepte/wo2-004/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/wo2-004</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 16.17 Aug. 4°, Bl. 99r-115v (Kochrezepte; alte Zählung 102r-118v)</title>
+          <date notBefore="1400" notAfter="1499">2. Viertel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.wo2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">wo2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.wo2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (alemannisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="wo2-004">
+        <head>Pariser Fladen mit Bries und Kalbfleisch</head>
+        <div type="original" xml:id="wo2-004-orig" xml:lang="de-x-fnhd" corresp="#wo2-004-trans">
+          <p>Wiltu machen paris fledelin so nim rickelin von rindern oder von kelbern vnd nim veisset kalpfleisch dar vnder vnd süde das wol vnd hacke daz klein vndernander vnd duo dar vnder ein geverwete spise wurtze vnd mache ein koeppfelin also wovltest du milch fladen machen vnd duo daz geheckede dar in vnd mache ein boede melin vnd decke es reine zuo daz es gehebe sÿ als bastete vnd bache es in eime smalcze oder in eime ofen wo inne du wilt // et cetera ∴</p>
+        </div>
+        <div type="translation" xml:id="wo2-004-trans" xml:lang="de" corresp="#wo2-004-orig">
+          <p>Willst du Pariser Fladen machen, so nimm Bries vom Rind oder vom Kalb und nimm fettes Kalbfleisch darunter und siede das gut. Hacke es klein durcheinander und tu ein gefärbtes Gewürz darunter.</p>
+          <p>Mach ein Schälchen, als wolltest du Milchfladen machen, und tu das Gehackte hinein. Mach einen kleinen Boden und decke es sauber zu, dass es dicht geschlossen ist wie eine Pastete.</p>
+          <p>Backe es in Schmalz oder in einem Ofen, worin du willst.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="rickelin von rindern oder von kelbern">Bries vom Rind oder vom Kalb</ingredient>
+            </item>
+            <item>
+              <ingredient en="veal" orig="veisset kalpfleisch" commodity="wikidata:Q957434" source="#fyndling-ingredient-context">Kalbfleisch, fett</ingredient>
+            </item>
+            <item>
+              <ingredient orig="ein geverwete spise wurtze">Gewürz, gefärbt</ingredient>
+            </item>
+            <item>
+              <ingredient orig="(implied)">Teig für Schälchen und Deckel</ingredient>
+            </item>
+            <item>
+              <ingredient orig="eime smalcze">Schmalz zum Backen, wenn nicht im Ofen gebacken wird</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#wo2-004-trans" resp="#fyndling">Was ist das? Ein kleiner, rundum geschlossener Fladen mit einer Füllung aus gesottenem, gehacktem Bries und fettem Kalbfleisch, gefärbt gewürzt und in Schmalz oder im Ofen gebacken. Warum er paris fledelin heißt, sagt der Text nicht.
+
+Die Füllung. Bries und Kalbfleisch werden zuerst gut gesotten und erst dann klein gehackt; das fette Kalbfleisch bringt Fett in die Füllung. Welches Gewürz und welches Farbmittel darunter kommen, bleibt offen.
+
+Schälchen und Deckel. Einen Teig nennt der Eintrag nicht. Er verweist für die Form auf die Milchfladen und verlangt einen kleinen Boden, mit dem das gefüllte Schälchen zugedeckt wird, gehebe, also dicht wie eine Pastete. Der dichte Verschluss hält die Füllung beim Backen in Schmalz drinnen. Heute nimmt man dafür einen festen Teig, etwa aus Mehl, Eiern und Fett; das ist ein heutiger Behelf, nicht die Angabe der Quelle.
+
+Praxis. Bries bis zum Sieden kühl halten. Ob im Schmalz oder im Ofen gebacken wird, stellt der Text frei; beim Backen in Schmalz mit heißem Fett vorsichtig umgehen. Die Zubereitungszeit von etwa zwei Stunden ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#wo2-004-orig" n="fledelin" resp="#fyndling">Verkleinerungsform zu Fladen, also ein kleiner Fladen. Hier ist er gefüllt und rundum geschlossen.</note>
+        <note type="gloss" target="#wo2-004-orig" n="koeppfelin" resp="#fyndling">Köpflein, ein Schälchen. Kopf heißt im Oberdeutschen auch Becher oder Schale; das Elsässische Wörterbuch führt Köpfli, das Pfälzische köpflin als kleines Gefäß. Hier ist die Teigschale gemeint, die die Füllung aufnimmt.</note>
+        <note type="gloss" target="#wo2-004-orig" n="geverwete spise wurtze" resp="#fyndling">Gefärbtes Gewürz. Spîsewurz ist bei Lexer schlicht ‚Gewürz für Speisen‘, geverwet heißt gefärbt. Welches Gewürz und welches Farbmittel gemeint sind, sagt der Text nicht.</note>
+        <note type="gloss" target="#wo2-004-orig" n="milch fladen" resp="#fyndling">Milchfladen beschreibt dieselbe Handschrift weiter hinten: Milch, Eier und Gewürz kommen in einen festen Teig und werden im Ofen gebacken. Hier dienen sie nur als Vorbild für die Form.</note>
+        <note type="interpretive_choice" target="#wo2-004-orig" n="rickelin" resp="#fyndling" subtype="lexical">Bries, die Thymusdrüse von Rind oder Kalb. Das Elsässische Wörterbuch führt Rickel n. ‚Bries, die Thymusdrüse des Kalbes‘ mit einem Straßburger Beleg von 1435, in dem die Metzger lunge, leber, rickel nicht zum Fleisch dazugeben dürfen; das Pfälzische Wörterbuch hat Rückel ‚Thymusdrüse des Kalbes‘, das Rheinische Rickelchen ‚Kalbsdrüse, Kalbsmilch‘. rickelin ist die Verkleinerungsform.<list type="alternatives"><item>Rückenstück, zu Rücklein ‚kleiner Rücken‘ (DWB)<note type="rationale">Formal möglich, aber für Fleisch nicht belegt; der regionale Metzgerbegriff aus Straßburg trifft Ort, Zeit und Sache genau.</note></item></list></note>
+        <note type="interpretive_choice" target="#wo2-004-orig" n="boede melin" resp="#fyndling" subtype="philological">Ein Wort, bödemelin, ‚kleiner Boden‘ (Lexer bodemlîn). Zwischen böde und melin ist in der Handschrift ein Zeichen ausradiert, daher die Lücke. Dieselbe Handschrift schreibt das Wort in den Fladenrezepten davor zusammen (bastetten boedemelin, bovdemelin vf zwene vinger hoch). Hier dient der kleine Boden als Deckel: vnd decke es reine zuo.<list type="alternatives"><item>boede ‚Boden‘ und melin ‚aus Mehl‘: ein Boden aus Mehl<note type="rationale">Trennt das Wort an der Radierung; ein Adjektiv melin ‚aus Mehl‘ ergibt neben einem Teigschälchen keinen eigenen Sinn, und die Nachbarrezepte haben das ganze Wort.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

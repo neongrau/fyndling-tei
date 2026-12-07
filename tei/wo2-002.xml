@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Birnenfladen in der Fastenzeit</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-06">2026-12-06</date>
+        <idno type="url">https://fyndling.de/rezepte/wo2-002/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/wo2-002</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 16.17 Aug. 4°, Bl. 99r-115v (Kochrezepte; alte Zählung 102r-118v)</title>
+          <date notBefore="1400" notAfter="1499">2. Viertel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.wo2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">wo2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.wo2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (alemannisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="wo2-002">
+        <head>Birnenfladen in der Fastenzeit</head>
+        <div type="original" xml:id="wo2-002-orig" xml:lang="de-x-fnhd" corresp="#wo2-002-trans">
+          <p>Wiltu biren fledelin machen in der vasten so schele biren vnd snide die kernen dar us vnd süde sü mit enwenig honiges vf ein vierteil einre stunden vnd stoße es in eime steine vnd tuo ein dicke mandel milch dar vnder vnd kleine resÿlin vnd loß die resÿlin vor hin ein wenig sieden mit eime walle vnd nim suese gever= wete wurtze vnd ein wenig gestossen negelin vnd menge das alles vndernander vnd mache es als ein dicke fladotte vnd mache bastetten bovdemelin vf zwene vinger hoch vnd slach das dar in vnd los es bachen in eime ofen // ∴ et cetera ∴</p>
+        </div>
+        <div type="translation" xml:id="wo2-002-trans" xml:lang="de" corresp="#wo2-002-orig">
+          <p>Willst du in der Fastenzeit kleine Birnenfladen machen, so schäle Birnen und schneide die Kerne heraus. Siede sie mit ein wenig Honig eine Viertelstunde lang und stoße es in einem Steinmörser.</p>
+          <p>Gib eine dicke Mandelmilch darunter und kleine Rosinen, und lass die Rosinen vorher ein wenig sieden, mit einem Aufwallen. Nimm süße, gefärbte Gewürze und ein wenig gestoßene Nelken, menge das alles untereinander und mache es wie eine dicke Fladenmasse.</p>
+          <p>Mache kleine Pastetenböden, zwei Finger hoch, schlage das hinein und lass es in einem Ofen backen.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="pear" orig="biren" commodity="wikidata:Q13099586" source="#corema-ingredient-index">Birnen</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="enwenig honiges" commodity="wikidata:Q10987" source="#fyndling-ingredient-registry">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="almond milk" orig="ein dicke mandel milch" commodity="wikidata:Q975953" source="#corema-ingredient-index">Mandelmilch, dick</ingredient>
+            </item>
+            <item>
+              <ingredient orig="kleine resÿlin">Rosinen, klein</ingredient>
+            </item>
+            <item>
+              <ingredient orig="suese gever= wete wurtze">Süße Gewürze, gefärbt</ingredient>
+            </item>
+            <item>
+              <ingredient en="clove" orig="gestossen negelin" commodity="wikidata:Q15622897" source="#fyndling-ingredient-name">Nelken, gestoßen</ingredient>
+            </item>
+            <item>
+              <ingredient orig="bastetten bovdemelin">Teig für die Pastetenböden</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#wo2-002-trans" resp="#fyndling">Was ist das? Kleine gebackene Birnenfladen für die Fastenzeit: Birnenmus, mit dicker Mandelmilch gebunden, mit Rosinen, süßen gefärbten Gewürzen und Nelken, in Teigböden im Ofen gebacken. Fleisch, Eier, Milch und Butter kommen nicht vor.
+
+Die Füllung. Die Birnen werden mit ein wenig Honig weich gesotten, eine Viertelstunde lang, und im Mörser zu Mus gestoßen. Die dicke Mandelmilch übernimmt die Bindung, die im vorangehenden Birnenfladen das Eidotter leistet. Die Rosinen werden vorher einmal aufgewallt, damit sie weich in die Masse gehen. Sie soll so dick werden wie eine Fladenmasse, also streichfest und nicht flüssig.
+
+Die Gewürze. Der Text verlangt süße, gefärbte Gewürze und ein wenig gestoßene Nelken, nennt aber weder die Mischung noch das Farbmittel. Ergänzen sollte man nichts, was er nicht nennt.
+
+Die Böden. Zwei Finger hoch ist die Höhe des Randes. Woraus der Teig ist, ob die Böden vorgebacken werden und wie lange gebacken wird, bleibt offen; ein Zeichen für das Ende gibt der Text nicht.
+
+Praxis. Birnen schälen, entkernen, mit wenig Honig weich sieden und im Mörser oder mit dem Stampfer zerdrücken. Dicke Mandelmilch und kurz aufgewallte kleine Rosinen, Gewürze und Nelken untermengen, bis die Masse streichfest ist. Kleine Böden mit hohem Rand aus einem festen Teig formen (heutiger Behelf, der Text nennt keinen), füllen und backen, bis Teig und Füllung fest sind. Die Zubereitungszeit von etwa 75 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#wo2-002-orig" n="in eime steine" resp="#fyndling">In einem Steinmörser. Darin werden die gesottenen Birnen zu Mus gestoßen.</note>
+        <note type="gloss" target="#wo2-002-orig" n="mit eime walle" resp="#fyndling">Mit einem Aufwallen: Die Rosinen kochen einmal kurz auf.</note>
+        <note type="gloss" target="#wo2-002-orig" n="resÿlin" resp="#fyndling">Rosinen (Rosinlein). Der Text verlangt kleine.</note>
+        <note type="gloss" target="#wo2-002-orig" n="negelin" resp="#fyndling">Gewürznelken (Nägelein).</note>
+        <note type="gloss" target="#wo2-002-orig" n="bastetten bovdemelin" resp="#fyndling">Kleine Pastetenböden, von bodem, Boden. Das Maß zwei Finger hoch gilt für ihren Rand; woraus der Teig besteht, sagt der Text nicht.</note>
+        <note type="interpretive_choice" target="#wo2-002-orig" n="fladotte" resp="#fyndling" subtype="contextual">Fladenmasse, die Füllung, die in die Böden kommt. Das Wort steht in keinem der befragten Wörterbücher als Stichwort (Lexer, Scherz und Splett nur unter flade, flado); die Handschrift gebraucht es aber mehrfach so: Im Fladen aus Schlotterkäse heißt es tuo die fladotte dar in ... so hestu fladen. als ein dicke fladotte beschreibt also die Dicke der Masse.<list type="alternatives"><item>Fladen als fertiges Gebäck (so dick wie ein Fladen)<note type="rationale">Möglich nach der Wortwurzel, aber die anderen Stellen der Handschrift meinen die noch ungebackene Masse.</note></item></list></note>
+        <note type="interpretive_choice" target="#wo2-002-orig" n="suese gever= wete wurtze" resp="#fyndling" subtype="lexical">Süße, gefärbte Gewürze: geverwet ist das Partizip von verwen, färben (Lexer). Welche Gewürze und welches Farbmittel gemeint sind, sagt der Text nicht; der vorangehende Birnenfladen hat dieselbe Angabe.<list type="alternatives"><item>Süße Gewürze von schönem Aussehen<note type="rationale">Lexer kennt für geverwet auch ‚ein Aussehen habend‘; in der Küchensprache liegt ‚gefärbt‘ näher.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

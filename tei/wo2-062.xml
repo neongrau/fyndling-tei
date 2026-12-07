@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Birnenmus mit Lebkuchen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-06">2026-12-06</date>
+        <idno type="url">https://fyndling.de/rezepte/wo2-062/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/wo2-062</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Wolfenbüttel, Herzog August Bibliothek, Cod. Guelf. 16.17 Aug. 4°, Bl. 99r-115v (Kochrezepte; alte Zählung 102r-118v)</title>
+          <date notBefore="1400" notAfter="1499">2. Viertel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.wo2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">wo2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.wo2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (alemannisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="wo2-062">
+        <head>Birnenmus mit Lebkuchen</head>
+        <div type="original" xml:id="wo2-062-orig" xml:lang="de-x-fnhd" corresp="#wo2-062-trans">
+          <p>Wiltu ein Biren muos machen so nim guote regels biren oder ander herte biren vnd schoele sü vnd nim die kernen do von vnd tuo die biren in ein warm wasser vnd wesche sü dar us in einen hafen vnd tuo hvnig vnd ole dar an In der vasten Oder an vaste tagen vnd so men fleisch isset smalcz vnd ovch hvnig vnd lose es wol sieden vnd slahe es denne vff ein Teller vnd loß es kalten vnd striche es denne also ein pfeffer vnd tuo es in einen hafen vnd süde es also vor vnd tuo denne geribenen lebekuochen dran vnd guote suese wurtz vnd wovlte es zuo düne sin so tuo des lebekuochen deste me dar an es darf nit lange sieden noch dem daz es bereit in den hafen wurt vnd setze es miten vff ein heissen gluot // ∴ et cetera // ∴</p>
+        </div>
+        <div type="translation" xml:id="wo2-062-trans" xml:lang="de" corresp="#wo2-062-orig">
+          <p>Willst du ein Birnenmus machen, so nimm gute Regelbirnen oder andere harte Birnen und schäle sie und nimm die Kerne davon. Und tu die Birnen in ein warmes Wasser und wasche sie aus dem Wasser heraus in einen Topf.</p>
+          <p>Und tu Honig und Öl daran in der Fastenzeit oder an Fasttagen, und wenn man Fleisch isst, Schmalz und auch Honig. Und lass es gut sieden und schlage es dann auf einen Teller und lass es kalt werden.</p>
+          <p>Und streiche es dann durch wie einen Pfeffer und tu es in einen Topf und siede es wie zuvor. Und tu dann geriebenen Lebkuchen daran und gute süße Würze. Und wäre es zu dünn, so tu umso mehr Lebkuchen daran. Es braucht nicht lange zu sieden, nachdem es zubereitet in den Topf gekommen ist. Und setze es mitten auf eine heiße Glut.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="guote regels biren oder ander herte biren">Birnen, hart (Regelbirnen oder andere harte Sorten)</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="hvnig" commodity="wikidata:Q10987" source="#fyndling-ingredient-registry">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="cooking oil" orig="ole" commodity="wikidata:Q427457" source="#corema-ingredient-index">Öl (in der Fastenzeit und an Fasttagen)</ingredient>
+            </item>
+            <item>
+              <ingredient en="animal fat" orig="smalcz" commodity="wikidata:Q1423543" source="#fyndling-ingredient-context">Schmalz (an Fleischtagen, statt Öl)</ingredient>
+            </item>
+            <item>
+              <ingredient en="gingerbread for sauce" orig="geribenen lebekuochen" commodity="wikidata:Q1468150" source="#fyndling-ingredient-name">Lebkuchen, gerieben</ingredient>
+            </item>
+            <item>
+              <ingredient orig="guote suese wurtz">Würze, süß (im Text nicht benannt)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#wo2-062-trans" resp="#fyndling">Was ist das? Ein Birnenmus aus festen Birnen, mit Honig und Fett gesotten, durchgestrichen und mit geriebenem Lebkuchen gebunden. Es gibt zwei Fassungen: mit Öl für die Fastenzeit und die Fasttage, mit Schmalz für Fleischtage, beide mit Honig.
+
+Die Birnen. Regelbirnen sind eine alte, harte Sorte; der Text lässt ausdrücklich auch andere harte Birnen zu. Sie werden geschält, entkernt und in warmem Wasser gewaschen, dann aus dem Wasser in den Topf gegeben.
+
+Zweimal sieden. Zuerst siedet die Masse gut mit Honig und Öl oder Schmalz (‚lose es wol sieden‘). Dann kommt sie auf einen Teller und soll kalt werden. Danach wird sie durchgestrichen, ‚also ein pfeffer‘: Den Pfeffer, eine mit Brot gebundene Sauce, schlägt man durch ein Tuch. Womit genau das Mus durchgestrichen wird, sagt der Text nur über diesen Vergleich. Dann geht es zurück in den Topf und siedet wie zuvor.
+
+Lebkuchen und Würze. Geriebener Lebkuchen und ‚guote suese wurtz‘ kommen erst im zweiten Gang hinein. Der Lebkuchen regelt die Dicke: Ist das Mus zu dünn, nimmt man mehr davon. Welche Gewürze gemeint sind, sagt der Text nicht. Danach braucht es nicht mehr lange zu sieden; zuletzt setzt man den Topf mitten auf heiße Glut.
+
+Praxis. Die Zubereitungszeit von etwa 90 Minuten ist eine Schätzung, der Text gibt keine Zeit an. Heute nimmt man zum Durchstreichen ein Tuch oder ein Passiersieb. Ein Mus aus Honig und Fett spritzt beim Sieden; der Topf auf der Glut braucht Aufsicht. Mengen nennt der Text nicht, auch nicht das Verhältnis von Birnen zu Honig.</note>
+        <note type="gloss" target="#wo2-062-orig" n="regels biren" resp="#fyndling">Regelbirnen, eine alte, benannte Birnensorte. Die Wörterbücher beschreiben sie als große, harte, auch herbe Birne. Der Text stellt sie neben andere harte Birnen: Es kommt auf die feste Frucht an.</note>
+        <note type="gloss" target="#wo2-062-orig" n="also ein pfeffer" resp="#fyndling">Pfeffer ist hier die Sauce, nicht das Gewürz: eine gewürzte, mit Brot gebundene Brühe, die man durch ein Tuch schlägt, wie es dieselbe Handschrift beim Bärendreck vorschreibt. So soll auch das erkaltete Birnenmus durchgestrichen werden.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#pfeffer"/></note>
+        <note type="interpretive_choice" target="#wo2-062-orig" n="es darf nit lange sieden" resp="#fyndling" subtype="lexical">Es braucht nicht lange zu sieden. Durfen heißt im Mittelhochdeutschen und Frühneuhochdeutschen vor allem ‚Grund haben, brauchen‘, besonders in verneinten Sätzen (Lexer; FWB ‚etwas brauchen, benötigen‘).<list type="alternatives"><item>Es darf nicht lange sieden (Verbot)<note type="rationale">Heutige Bedeutung von ‚dürfen‘. Der Satz sagt aber nur, dass nach dem Binden mit Lebkuchen kein langes Kochen mehr nötig ist; ein ausdrückliches Verbot gibt der Wortgebrauch der Zeit nicht her.</note></item></list></note>
+        <note type="interpretive_choice" target="#wo2-062-orig" n="wesche sü dar us in einen hafen" resp="#fyndling" subtype="contextual">Die Birnen werden im warmen Wasser gewaschen und aus dem Wasser heraus in den Topf gegeben; das Wasser kommt nicht mit in den Topf.<list type="alternatives"><item>Die Birnen werden im warmen Wasser eingeweicht oder vorgegart<note type="rationale">Der Text nennt keine Dauer und kein Feuer für dieses Wasser; gekocht wird erst danach mit Honig und Fett (‚lose es wol sieden‘).</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#hafen"/></note>
+      </div>
+    </back>
+  </text>
+</TEI>
