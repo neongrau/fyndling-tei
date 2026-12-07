@@ -5,8 +5,8 @@ Mittelalterliche Kochrezepte in TEI-P5, aus dem Bestand von
 Übersetzung, Anmerkungen zu Lesarten und erschlossene Zutaten mit
 Wikidata-Bezug.
 
-**11047 Rezepte** aus **74 Rezeptsammlungen**, dazu
-74 Dateien auf Sammlungsebene mit den Quellenangaben.
+**11090 Rezepte** aus **75 Rezeptsammlungen**, dazu
+75 Dateien auf Sammlungsebene mit den Quellenangaben.
 
 Die Sammlungen sind überwiegend handschriftlich überliefert; einige der
 späteren sind Drucke. „Buch" wäre für die Handschriften falsch: gedruckt
@@ -58,8 +58,8 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Das Kochbuch des Balthasar Staindl | 1545 | 294 |  |
 | Ménagier de Paris | ~1393 | 289 |  |
 | Kochbuch des Meisters Hans | 1460 | 289 | [BS1](https://gams.uni-graz.at/o:corema.bs1) |
-| Wien, Österr. Nationalbibl., Cod. 2897 | Mitte 15. Jh. (Teil I) | 269 | [W1](https://gams.uni-graz.at/o:corema.w1) |
 | Berlin, Staatsbibliothek zu Berlin – Preußischer Kulturbesitz –, Handschriftenabteilung; Ms. germ. qu. 1187 | Mitte 15. Jh. | 269 | [B4](https://gams.uni-graz.at/o:corema.b4) |
+| Wien, Österr. Nationalbibl., Cod. 2897 | Mitte 15. Jh. (Teil I) | 269 | [W1](https://gams.uni-graz.at/o:corema.w1) |
 | Mondseer Kochbuch | 2. Hälfte 15. Jh. | 268 | [Gr1](https://gams.uni-graz.at/o:corema.gr1) |
 | Das Kochbuch der Philippine Welser | 1543-44 | 242 |  |
 | Libro de Arte Coquinaria | ~1465 | 225 |  |
@@ -90,6 +90,7 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Ryff: Confect oder Latwergen büchlin | 1562 | 50 |  |
 | Le Viandier de Taillevent | ~1300 | 49 |  |
 | Clutius: Von den Bienen (Buch 3: Vom Honig) | 1597 | 44 |  |
+| Brixner Kochrezepte (Cod. I 5) | um 1430/40 (Adamson 1996, 291); Mitte 15. Jh. (Honold 2005, 26) | 43 | [Br1](https://gams.uni-graz.at/o:corema.br1) |
 | Anonimo Toscano - Libro della cocina | Ende 14. Jh. | 40 |  |
 | Königsberger Kochbuch | 15. Jh. | 34 | [B6](https://gams.uni-graz.at/o:corema.b6) |
 | Worlidge: Britischer Weingarten (Getränke) | 1676 | 33 |  |
@@ -133,7 +134,7 @@ sich laufend. Es gibt keine Gewähr.**
 
 Der Weg eines Rezepts:
 
-1. **Transkription** - bei 49 Sammlungen (6976 Rezepte) aus einer
+1. **Transkription** - bei 50 Sammlungen (7019 Rezepte) aus einer
    Edition oder einem Editionsprojekt übernommen (siehe LICENSE), bei
    25 Sammlungen (4071 Rezepte) von uns selbst am Digitalisat
    erstellt, durch Texterkennung oder Lesung am Bild. Welches von beiden,

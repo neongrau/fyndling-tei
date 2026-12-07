@@ -5,7 +5,7 @@ jeder Datei im `teiHeader` ausgewiesen.
 
 ## 1. Transkriptionen - zwei Herkünfte
 
-**Übernommen (49 Sammlungen, 6976 Rezepte) - Namensnennung erforderlich.**
+**Übernommen (50 Sammlungen, 7019 Rezepte) - Namensnennung erforderlich.**
 Diese historischen Texte stammen nicht von uns. Je nach Buch:
 
 - **CoReMA - Cooking Recipes of the Middle Ages**, Helmut W. Klug (Hg.),
@@ -28,7 +28,7 @@ gemeinfrei; die Transkription steht unter derselben Lizenz wie unsere
 
 ## 0. Kurzfassung
 
-Der Bestand ist **gemischt lizenziert**. Für 11025 Rezepte gilt CC BY-SA 4.0,
+Der Bestand ist **gemischt lizenziert**. Für 11068 Rezepte gilt CC BY-SA 4.0,
 für 22 Rezepte aus Haus- und Arzneibuch (792) und Rheinfränkisches Kochbuch gilt CC BY-**NC**-SA 4.0 -
 diese sind nicht kommerziell nutzbar.
 
