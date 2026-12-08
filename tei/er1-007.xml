@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kalte Feigen in Lebkuchen-Würzsauce</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-06">2026-12-06</date>
+        <idno type="url">https://fyndling.de/rezepte/er1-007/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er1-007</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS 457, fol. 290v-293v und 295r (Kochrezepte 1-54)</title>
+          <date notBefore="1439" notAfter="1443">1439–1443</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er1/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er1</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er1</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch mit lateinischen Passagen (1439–1443); Schreibsprache von CoReMA nicht bestimmt</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er1-007">
+        <head>Kalte Feigen in Lebkuchen-Würzsauce</head>
+        <div type="original" xml:id="er1-007-orig" xml:lang="de-x-fnhd" corresp="#er1-007-trans">
+          <p>Ain richt von figen 7
+
+Stosz ye 6 feygnn an ain spiszlin vnd mach der wye uil du wild vnd sewd sy in einem kossel oder hafen vnd gwsz gleych wein vnd wasser daran darnavch nim brott vnd lepzeltten geriben vnd two das an die suppen von den feygen an honig vnd eszich vnd tryb es durch ain tuoch oder syb gewurcz vnd ferbs vnd erwelle das alles inn einer pfannen vndereinander Vnd leg die feygen inn ain rains vasz vnd gewsz das dar an vnd wenn du das anrichttest so erstrae es mit erweltten sinwellen wein beren vnd gib es kalt zeeszen</p>
+        </div>
+        <div type="translation" xml:id="er1-007-trans" xml:lang="de" corresp="#er1-007-orig">
+          <p>Stecke je sechs Feigen an ein Spießlein und mach davon so viele, wie du willst. Siede sie in einem Kessel oder Topf und gieß gleich viel Wein und Wasser daran.</p>
+          <p>Danach nimm geriebenes Brot und geriebenen Lebkuchen und tu das an die Brühe von den Feigen, dazu Honig und Essig, und treib es durch ein Tuch oder Sieb. Würze und färbe es und lass das alles in einer Pfanne miteinander aufwallen.</p>
+          <p>Und leg die Feigen in ein reines Gefäß und gieß das daran. Und wenn du das anrichtest, so bestreue es mit aufgewallten runden Rosinen und gib es kalt zu essen.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="feygnn">Feigen, wohl getrocknet</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="wasser" commodity="wikidata:Q283" source="#corema-ingredient-index">Wasser</ingredient>
+            </item>
+            <item>
+              <ingredient en="bread" orig="brott" commodity="wikidata:Q7802" source="#corema-ingredient-index">Brot, gerieben</ingredient>
+            </item>
+            <item>
+              <ingredient en="gingerbread for sauce" orig="lepzeltten" commodity="wikidata:Q1468150" source="#fyndling-ingredient-name">Lebkuchen, gerieben</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honig" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="vinegar" orig="eszich" commodity="wikidata:Q41354" source="#corema-ingredient-index">Essig</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="gewurcz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz</ingredient>
+            </item>
+            <item>
+              <ingredient orig="sinwellen wein beren">Rosinen, aufgewallt</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er1-007-trans" resp="#fyndling">Was ist das? Feigen, je sechs an einem Spießlein in Wein und Wasser gesotten und kalt in einer Sauce aus ihrer eigenen Brühe gereicht. Die Brühe wird mit geriebenem Brot und Lebkuchen, Honig und Essig durch ein Tuch oder Sieb getrieben, gewürzt, gefärbt und in der Pfanne aufgewallt; beim Anrichten kommen aufgewallte Rosinen darüber.
+
+Die Feigen. Der Text sagt nur „feygen“. Nördlich der Alpen waren Feigen Handelsware und damit wahrscheinlich getrocknet; getrocknete Feigen halten auch das Sieden am Spießlein aus. Frische Feigen schließt der Wortlaut nicht aus.
+
+Das Spießlein. Warum die Feigen aufgesteckt werden, sagt der Text nicht. Denkbar ist, dass sich so je sechs Feigen zusammen aus dem Sud heben und später ins Gefäß legen lassen. Heute tun es Holzspieße, ein moderner Behelf.
+
+Die Sauce. Brot und Lebkuchen kommen gerieben an die Brühe; durch das Durchtreiben wird die Sauce glatt, durch das Aufwallen dick, und der Lebkuchen bringt eigene Würze mit. Welche Gewürze und welches Farbmittel gemeint sind, nennt der Text nicht.
+
+Die Rosinen. „erweltten sinwellen wein beren“ sind Rosinen, die vorher aufgewallt werden und dadurch rund und prall sind. In der Parallelüberlieferung bei Meister Hans fehlt dieser Schluss, dort heißt es nur „So gib es hin kalt“.
+
+Praxis. Außer den sechs Feigen je Spießlein nennt der Text keine Mengen; Wein und Wasser kommen zu gleichen Teilen daran, alles andere nach Geschmack. Die Zubereitungszeit von etwa einer Stunde ist eine Schätzung, der Text gibt keine Zeit an; das Abkühlen kommt dazu.</note>
+        <note type="gloss" target="#er1-007-orig" n="suppen von den feygen" resp="#fyndling">„Suppe“ ist hier die Brühe, der Sud aus Wein und Wasser, in dem die Feigen gesotten wurden.</note>
+        <note type="gloss" target="#er1-007-orig" n="lepzeltten" resp="#fyndling">Lebzelten, Lebkuchen, ein Honig-Gewürzgebäck. Er kommt gerieben mit dem Brot an die Brühe.</note>
+        <note type="gloss" target="#er1-007-orig" n="erweltten sinwellen wein beren" resp="#fyndling">Aufgewallte runde Weinbeeren: „erwellen“ heißt aufwallen lassen wie zuvor bei der Sauce, „sinwel“ heißt rund. Weinbeeren sind hier Rosinen.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#beren"/></note>
+        <note type="interpretive_choice" target="#er1-007-orig" n="an honig vnd eszich" resp="#fyndling" subtype="philological">„dazu Honig und Essig“: Honig und Essig kommen mit Brot und Lebkuchen an die Brühe. Alle Parallelfassungen schreiben an dieser Stelle „vnd honig“ (Meister Hans „vnd nym essich vnd honig“), die Hand zeigt „an“ in derselben Form wie kurz davor „an die suppen“.<list type="alternatives"><item>„an“ als „ohne“ (mhd. âne): Brot und Lebkuchen ohne Honig und Essig<note type="rationale">Möglich nach der Form, aber gegen alle Parallelfassungen und gegen den Ablauf, in dem Honig und Essig sonst nirgends hinzukommen.</note></item></list></note>
+        <note type="interpretive_choice" target="#er1-007-orig" n="feygnn" resp="#fyndling" subtype="contextual">Wahrscheinlich getrocknete Feigen: Handelsware nördlich der Alpen, und sie halten das Sieden am Spießlein aus.<list type="alternatives"><item>Frische Feigen<note type="rationale">Das Wort sagt dazu nichts und der Text nennt kein „dürr“; frische Feigen würden beim Sieden aber leicht zerfallen.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

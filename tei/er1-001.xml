@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fastenrebhuhn aus gehacktem Fisch</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-06">2026-12-06</date>
+        <idno type="url">https://fyndling.de/rezepte/er1-001/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er1-001</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS 457, fol. 290v-293v und 295r (Kochrezepte 1-54)</title>
+          <date notBefore="1439" notAfter="1443">1439–1443</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er1/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er1</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er1</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch mit lateinischen Passagen (1439–1443); Schreibsprache von CoReMA nicht bestimmt</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er1-001">
+        <head>Fastenrebhuhn aus gehacktem Fisch</head>
+        <div type="original" xml:id="er1-001-orig" xml:lang="de-x-fnhd" corresp="#er1-001-trans">
+          <p>1 Rophoner inn der fasten
+
+hayss dir graben zway holczer inn der form wan mae sy zesamen truk das sy ain form machin als ain ropphon Nim visch vnd tu ? den graut vnd schuppen dar von vnd hak den bravt ten vndereinander gar klein vnd gewurcz das gar wol vnd sewd das wol mit den holczernn das haut ain form als ain repphon vnd pravtt vnd spik es mit hohtpravtten</p>
+        </div>
+        <div type="translation" xml:id="er1-001-trans" xml:lang="de" corresp="#er1-001-orig">
+          <p>Lass dir zwei Hölzer in der Form schnitzen, dass sie, wenn man sie zusammendrückt, eine Form wie ein Rebhuhn ergeben.</p>
+          <p>Nimm Fisch und tu die Gräten und die Schuppen davon. Hacke das Brät sehr klein durcheinander und würze es sehr gut. Siede es gut mit den Hölzern, dann hat es eine Form wie ein Rebhuhn. Brate es und spicke es mit Hechtbrät.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="fish" orig="visch" commodity="wikidata:Q600396" source="#corema-ingredient-index">Fisch (Art nicht genannt)</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="gewurcz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz</ingredient>
+            </item>
+            <item>
+              <ingredient en="northern pike filet" orig="hohtpravtten" commodity="wikidata:Q67773148" source="#fyndling-ingredient-name">Hechtbrät (rohes Hechtfleisch, zum Spicken)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er1-001-trans" resp="#fyndling">Was ist das? Ein Täuschgericht für die Fastenzeit: Aus gehacktem Fisch wird in einer zweiteiligen Holzform ein Rebhuhn nachgebildet, das gesotten, gebraten und mit Hechtbrät gespickt wird. Gegessen wird es als Fischgericht.
+
+Die Holzform. Der Text verlangt zwei geschnitzte Hölzer, die zusammengedrückt die Gestalt eines Rebhuhns ergeben, und lässt die Masse „mit den holczernn“ sieden; erst danach hat sie die Form. Wie die beiden Hälften dabei zusammenhalten, sagt er nicht. Eine verwandte Fassung im Korpus bindet die Hölzer mit einer Schnur zusammen.
+
+Das Brät. bravtten ist das rohe, ausgelöste Fischfleisch, das sehr klein gehackt und gut gewürzt wird. Welcher Fisch, welche Gewürze und ob die Masse gebunden wird, sagt der Text nicht. Gespickt wird mit hohtpravtten, Hechtbrät, also rohem Hechtfleisch; verwandte Fassungen schreiben „grun hechten praten“, frisches Hechtfleisch.
+
+Braten und Spicken. Der Text nennt erst das Braten, dann das Spicken, und sagt nicht, wie gebraten wird. In der Parallelüberlieferung bei Meister Hans steht hier zusätzlich, dass man das Rebhuhn vor dem Braten an einen Spieß steckt. Ob das Hechtbrät nach dem Spicken noch gart, bleibt offen.
+
+Praxis. Die Zubereitungszeit von etwa 75 Minuten ist eine Schätzung, der Text gibt keine Zeit an. Frischer Fisch und Hechtbrät gehören kühl gelagert und am selben Tag verarbeitet. Als heutiger Behelf bindet man die Formhälften für das Sieden mit Küchengarn zusammen und lässt das gespickte Rebhuhn noch kurz weiterbraten, damit auch das rohe Hechtbrät gar wird.</note>
+        <note type="gloss" target="#er1-001-orig" n="bravtten" resp="#fyndling">Brät: das rohe, ausgelöste Fleisch, hier vom Fisch, nicht der Braten.</note>
+        <note type="interpretive_choice" target="#er1-001-orig" n="tu ? den graut" resp="#fyndling" subtype="philological">„tu den graut vnd schuppen dar von“ = tu die Gräten und Schuppen davon. Nach „tu“ steht in der Handschrift ein verkleckstes, hochgestelltes Zeichen, am ehesten das übergeschriebene o von „tuo“, wie es der nächste Eintrag schreibt („tuo den graut“). Ein Wort fehlt nicht; Meister Hans hat an derselben Stelle „thue die graet dauon“.<list type="alternatives"><item>Ein ausgefallenes Wort, etwa „ab“ oder „weg“<note type="rationale">Der Satz ist mit „tu … dar von“ vollständig, und keine der Parallelfassungen hat hier ein weiteres Wort.</note></item></list></note>
+        <note type="interpretive_choice" target="#er1-001-orig" n="hohtpravtten" resp="#fyndling" subtype="lexical">Hechtbrät, rohes Hechtfleisch zum Spicken: brât ist das Fleisch selbst (Lexer: „fleisch, weichtheile“; Schmeller: „Brât, Fleisch“). Verwandte Fassungen schreiben „grunn hechten protten“ und „grun hochten praten“, frisches Hechtfleisch.<list type="alternatives"><item>Gebratener Hecht<note type="rationale">So ist „hechten praten“ in der Fassung bei Meister Hans übersetzt; das „grun“ der Parallelfassungen spricht für rohes, frisches Fleisch.</note></item><item>Hechtfilet in Streifen<note type="rationale">Streifen nennt der Text nicht, er sagt nur, womit gespickt wird.</note></item></list></note>
+        <note type="interpretive_choice" target="#er1-001-orig" n="sewd das wol mit den holczernn" resp="#fyndling" subtype="contextual">Die Masse wird in der geschlossenen Holzform gesotten und hat danach die Gestalt eines Rebhuhns; so auch eine Parallelfassung: „leg daz in die furem holtzer vnd sewt das“.<list type="alternatives"><item>Die Formhälften werden vor dem Sieden mit einer Schnur zusammengebunden<note type="rationale">So in einer verwandten Fassung im Korpus: „pind dy holczer wol mit einer guetten Snuer“. Der Erlanger Text schweigt dazu.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

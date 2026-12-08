@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Fastenkrapfen mit Nüssen und Feigen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-06">2026-12-06</date>
+        <idno type="url">https://fyndling.de/rezepte/er1-005/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er1-005</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS 457, fol. 290v-293v und 295r (Kochrezepte 1-54)</title>
+          <date notBefore="1439" notAfter="1443">1439–1443</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er1/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er1</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er1</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch mit lateinischen Passagen (1439–1443); Schreibsprache von CoReMA nicht bestimmt</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er1-005">
+        <head>Fastenkrapfen mit Nüssen und Feigen</head>
+        <div type="original" xml:id="er1-005-orig" xml:lang="de-x-fnhd" corresp="#er1-005-trans">
+          <p>krapffen inn der vasten
+
+stosz nuszkernn vnd figen vndereinander in einem morser vnd gewurcz das wol vnd ferb es vnd leg es in ein pfannen vnd gewsz öle dar an vnd erwel es vnd machs in krapffen usz un??? vrhab tayg vnd pachs wol in öle vnd gib es kalt ze essen</p>
+        </div>
+        <div type="translation" xml:id="er1-005-trans" xml:lang="de" corresp="#er1-005-orig">
+          <p>Stoß Nusskerne und Feigen miteinander in einem Mörser, würze das gut und färbe es. Leg es in eine Pfanne, gieß Öl daran und lass es aufwallen.</p>
+          <p>Dann mach es in Krapfen aus … Sauerteigteig, back sie gut in Öl und gib es kalt zu essen.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="nut" orig="nuszkernn" commodity="wikidata:Q11009" source="#fyndling-ingredient-registry">Nusskerne</ingredient>
+            </item>
+            <item>
+              <ingredient en="fig" orig="figen" commodity="wikidata:Q2746643" source="#corema-ingredient-index">Feigen</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="gewurcz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz</ingredient>
+            </item>
+            <item>
+              <ingredient en="food coloring" orig="ferb es" commodity="wikidata:Q753009" source="#corema-ingredient-index">Färbemittel</ingredient>
+            </item>
+            <item>
+              <ingredient en="cooking oil" orig="öle" commodity="wikidata:Q427457" source="#corema-ingredient-index">Öl</ingredient>
+            </item>
+            <item>
+              <ingredient orig="vrhab tayg">Sauerteigteig</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er1-005-trans" resp="#fyndling">Was ist das? Krapfen für die Fastenzeit: eine Masse aus gestoßenen Nüssen und Feigen, in der Pfanne mit Öl aufgewallt, kommt in Krapfen aus Sauerteigteig, die in Öl gebacken und kalt gegessen werden. Fett ist nur Öl, Ei kommt nicht vor.
+
+Die Masse. Nusskerne und Feigen werden im Mörser zusammengestoßen, bis sie eine Masse bilden. Welche Nüsse gemeint sind und ob die Feigen frisch oder getrocknet sind, sagt der Text nicht. Gewürzt und gefärbt wird ohne Angabe, womit; der Text nennt weder ein Gewürz noch ein Färbemittel. Das Aufwallen mit Öl in der Pfanne macht die Masse warm und geschmeidig.
+
+Das unklare Wort. Vor „vrhab tayg“ steht ein Wort, das sich in der Handschrift nicht sicher entziffern lässt; erkennbar ist nur die Endung „-szem“. In der Parallelüberlieferung bei Meister Hans steht an dieser Stelle „Aus weissem vrhab mach ain taig“, also ein Teig aus weißem Sauerteig; eine Wolfenbütteler Fassung hat wortgleich „ausz weissem vrhab taig“. „Urhab“ ist der Sauerteig, mit dem der Teig zum Gehen gebracht wird. Ein ungesäuerter Teig ist damit nicht gemeint.
+
+Krapfen. „machs in krapffen“ heißt: die Masse kommt in Krapfen aus diesem Teig. Meister Hans sagt deutlicher „thue es In die krapffen“. Wie der Teig geformt und verschlossen wird, beschreibt der Text nicht.
+
+Praxis. Den Sauerteigteig rechtzeitig ansetzen und gehen lassen; die Gehzeit nennt der Text nicht. Als heutiger Behelf lässt sich der Teig ausrollen, mit der Masse belegen, zuklappen und an den Rändern andrücken. Beim Ausbacken in heißem Öl auf Spritzer achten. Die Zubereitungszeit von etwa einer Stunde ist eine Schätzung, der Text gibt keine Zeit an; die Gehzeit des Teigs ist darin nicht enthalten.</note>
+        <note type="gloss" target="#er1-005-orig" n="krapffen" resp="#fyndling">Krapfen: ein in Fett oder Öl gebackenes Teigstück, hier mit einer Masse aus Nüssen und Feigen.</note>
+        <note type="gloss" target="#er1-005-orig" n="vrhab tayg" resp="#fyndling">„Urhab“ ist der Sauerteig, „tayg“ der Teig: ein Teig, der mit Sauerteig zum Gehen gebracht wird.</note>
+        <note type="gloss" target="#er1-005-orig" n="ferb es" resp="#fyndling">„Färbe es“: der Text nennt kein Färbemittel, deshalb wird keines gesetzt.</note>
+        <note type="interpretive_choice" target="#er1-005-orig" n="usz … vrhab tayg" resp="#fyndling" subtype="philological" cert="unknown">Lücke („…“): das Wort vor „vrhab“ ist in der Handschrift nicht sicher zu entziffern. Erkennbar sind eine Gruppe von Grundstrichen, dann Schaft-s mit z und die Endung -em („…szem“). Am besten gestützt ist „wiszem“ = weißem: Meister Hans „Aus weissem vrhab mach ain taig“, Wolfenbüttel „ausz weissem vrhab taig“. Der Schreiber schreibt „weiß“ sonst aber „weysz“, deshalb bleibt die Stelle offen.<list type="alternatives"><item>ungesäuerter Teig (un- + urhab)<note type="rationale">Trägt nicht: das folgende „vrhab“ ist selbst der Sauerteig, und keine Parallelfassung kennt einen ungesäuerten Teig an dieser Stelle.</note></item><item>„in Krapfen-Weise“ wie in den Fassungen mit „krapfen weiß in erhaben taig“<note type="rationale">Dieser Zweig hat kein „aus“ und kein „vrhab“; die Endung -em nach „usz“ verlangt ein Adjektiv zu „vrhab tayg“.</note></item></list></note>
+        <note type="interpretive_choice" target="#er1-005-orig" n="machs in krapffen" resp="#fyndling" subtype="contextual">Die Masse kommt in Krapfen aus Sauerteigteig, die Krapfen sind also gefüllt; Meister Hans: „thue es In die krapffen“.<list type="alternatives"><item>Masse und Teig werden zusammen zu Krapfen geformt<note type="rationale">Der Wortlaut „mach es in Krapfen“ beschreibt die Formung nicht; die Parallelfassungen sprechen aber vom Hineingeben der Masse in den Teig.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

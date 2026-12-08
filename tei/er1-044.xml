@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Senf aus überbrühter Senfsaat mit Birnen, für Kraut</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-06">2026-12-06</date>
+        <idno type="url">https://fyndling.de/rezepte/er1-044/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er1-044</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS 457, fol. 290v-293v und 295r (Kochrezepte 1-54)</title>
+          <date notBefore="1439" notAfter="1443">1439–1443</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er1/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er1</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er1</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch mit lateinischen Passagen (1439–1443); Schreibsprache von CoReMA nicht bestimmt</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er1-044">
+        <head>Senf aus überbrühter Senfsaat mit Birnen, für Kraut</head>
+        <div type="original" xml:id="er1-044-orig" xml:lang="de-x-fnhd" corresp="#er1-044-trans">
+          <p>Wie man senff machen sol 43 44
+
+nim vnd stampff den senff so das geschiht so gewsz sydens was ser daran vnd zwir in als ain tayg das two 3 tag navcheinander vnd gewsz des morgens das wasser dar ab vnd zwir in mit einen anderen syedenden wasser an den dritten morgen so reyb in mit byereszich so nim kernn die klain geschnytten seyen vnd gestossen peterling mit sampt der wurcz vnd gesotten regelpirn vnd coriander gestossen vnd gefegt durch ain sib vnd walsch weinber vnd ge= scheltten mandel vnd honigsam das two uff das krawtt Vnd two das zuo einer jettlicher bech das sol man mit silber wider wegen von recht als gesunt ist es</p>
+        </div>
+        <div type="translation" xml:id="er1-044-trans" xml:lang="de" corresp="#er1-044-orig">
+          <p>Wie man Senf machen soll: Nimm den Senf und stampfe ihn. Wenn das geschehen ist, so gieß siedendes Wasser daran und rühre ihn an wie einen Teig. Das tu drei Tage nacheinander: Gieß morgens das Wasser ab und rühre ihn mit anderem siedendem Wasser an. Am dritten Morgen reibe ihn mit Bieressig.</p>
+          <p>Dann nimm Kerne, die klein geschnitten sein sollen, und gestoßene Petersilie samt der Wurzel und gesottene Regelbirnen und Koriander, gestoßen und durch ein Sieb gestrichen, und welsche Weinbeeren und geschälte Mandeln und Honigseim. Das tu auf das Kraut, und tu das zu jeder Lage.</p>
+          <p>Das soll man von Rechts wegen mit Silber aufwiegen, so gesund ist es.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="mustard seed" orig="senff" commodity="wikidata:Q1937700" source="#corema-ingredient-index">Senfsaat</ingredient>
+            </item>
+            <item>
+              <ingredient orig="sydens was ser">Wasser, siedend</ingredient>
+            </item>
+            <item>
+              <ingredient en="beer vinegar" orig="byereszich" commodity="wikidata:Q107262097" source="#fyndling-ingredient-name">Bieressig</ingredient>
+            </item>
+            <item>
+              <ingredient orig="kernn die klain geschnytten seyen">Kerne, klein geschnitten (Art nicht genannt)</ingredient>
+            </item>
+            <item>
+              <ingredient orig="gestossen peterling">Petersilie, gestoßen</ingredient>
+            </item>
+            <item>
+              <ingredient en="parsley root" orig="der wurcz" commodity="wikidata:Q68220931" source="#fyndling-ingredient-registry">Petersilienwurzel</ingredient>
+            </item>
+            <item>
+              <ingredient en="pear" orig="gesotten regelpirn" commodity="wikidata:Q13099586" source="#corema-ingredient-index">Regelbirnen, gesotten</ingredient>
+            </item>
+            <item>
+              <ingredient orig="coriander gestossen">Koriander, gestoßen</ingredient>
+            </item>
+            <item>
+              <ingredient en="raisin" orig="walsch weinber" commodity="wikidata:Q13186" source="#fyndling-ingredient-name">Welsche Weinbeeren (Rosinen)</ingredient>
+            </item>
+            <item>
+              <ingredient en="almond" orig="scheltten mandel" commodity="wikidata:Q184357" source="#fyndling-ingredient-name">Mandeln, geschält</ingredient>
+            </item>
+            <item>
+              <ingredient en="nectar" orig="honigsam" commodity="wikidata:Q171934" source="#corema-ingredient-index">Honigseim</ingredient>
+            </item>
+            <item>
+              <ingredient orig="krawtt">Kraut (Kohl)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er1-044-trans" resp="#fyndling">Was ist das? Ein Senf, der über drei Tage angesetzt wird und am Ende auf Kraut kommt. Die gestampfte Senfsaat wird mit siedendem Wasser wie ein Teig angerührt; drei Tage lang gießt man jeden Morgen das Wasser ab und rührt sie mit anderem siedendem Wasser an. Am dritten Morgen wird sie mit Bieressig gerieben. Danach kommen klein geschnittene Kerne, gestoßene Petersilie samt Wurzel, gesottene Regelbirnen, gestoßener und gesiebter Koriander, welsche Weinbeeren, geschälte Mandeln und Honigseim dazu. Das Ganze wird auf das Kraut gegeben, zu jeder Lage.
+
+Das Überbrühen. Warum das Wasser täglich gewechselt wird, sagt der Text nicht. Ob es die Schärfe oder Bitterkeit mildern soll, bleibt offen.
+
+Welche Kerne? Die Handschrift schreibt „kern“, ohne zu sagen, welche Kerne; die Mandeln stehen eigens. Meister Hans hat dasselbe Wort. Das Berliner Ms. germ. qu. 1187, Wien Cod. 2897 und das Mondseer Kochbuch haben an derselben Stelle „kren“, also Meerrettich, der ebenfalls klein geschnitten wird. Welche Fassung die ältere ist, lässt sich nicht entscheiden.
+
+Kraut und Lage. „Kraut“ heißt Kohl. Das Wort für die Lage schreibt die Handschrift als „bech“, das sonst nur Pech bedeutet; alle Parallelfassungen haben „legk“ oder „leck“, Lage, Schicht. In mehreren von ihnen heißt das Rezept „Von einem guten pottigen Kraut“ und ist eine Würze für eingelegtes Kraut. Ob das Kraut hier roh, gesotten oder eingelegt ist, sagt diese Handschrift nicht.
+
+Was die Parallelüberlieferung mehr hat. Bei Meister Hans steht am Ende noch, man solle zum Senf immer Zimt geben. Die Berliner und die Wiener Handschrift setzen hinzu, das sei gesund im August zu essen. Beides fehlt hier.
+
+Praxis. Der Text nennt drei Tage für den Ansatz und keine Arbeitszeit, keine Mengen und kein Mischungsverhältnis. Wer nachkocht, muss die Anteile von Senf, Birnen, Mandeln, Weinbeeren und Honigseim selbst finden und nach Geschmack abstimmen.</note>
+        <note type="gloss" target="#er1-044-orig" n="zwir" resp="#fyndling">Rühre, mische. Zu mittelhochdeutsch twërn, zwërn „quirlen, durcheinanderrühren“. Eine Parallelfassung schreibt an derselben Stelle „rueer“, rühre.</note>
+        <note type="gloss" target="#er1-044-orig" n="regelpirn" resp="#fyndling">Regelbirnen sind eine benannte Birnensorte der Zeit, keine Birnen allgemein. Welche heutige Sorte ihr entspricht, ist nicht bekannt.</note>
+        <note type="gloss" target="#er1-044-orig" n="krawtt" resp="#fyndling">Kraut heißt hier Kohl. Andere Fassungen desselben Rezepts überschreiben es „Von einem guten pottigen Kraut“: Dort ist es eine Würze für eingelegtes Kraut, die man auf jede Lage gibt.</note>
+        <note type="gloss" target="#er1-044-orig" n="mit silber wider wegen" resp="#fyndling">Mit Silber aufwiegen: Der Senf sei so viel wert wie sein Gewicht in Silber.</note>
+        <note type="interpretive_choice" target="#er1-044-orig" n="kernn" resp="#fyndling" subtype="lexical" cert="unknown">„Kerne“, wie die Handschrift schreibt (deutlich „kern“). Welche Kerne gemeint sind, sagt der Text nicht; die Mandeln stehen eigens. Meister Hans hat an derselben Stelle „keren“, ebenso zwei weitere Fassungen.<list type="alternatives"><item>Kren, Meerrettich<note type="rationale">Das Berliner Ms. germ. qu. 1187 („krenn“), Wien Cod. 2897 und das Mondseer Kochbuch („ckrenn“) haben „kren“, Meerrettich (FWB, Lexer, Schmeller). „Klein geschnitten“ passt gut zu einer Wurzel. Die Handschrift selbst trägt aber „kern“, und „kern“ ist in keinem Wörterbuch als Form von „kren“ belegt.</note></item><item>Nusskerne<note type="rationale">So deutet die Fassung bei Meister Hans „keren“. Der Text nennt keine Nüsse.</note></item></list></note>
+        <note type="interpretive_choice" target="#er1-044-orig" n="zuo einer jettlicher bech" resp="#fyndling" subtype="philological" cert="unknown">„zu jeder Lage“: Alle sieben Parallelfassungen haben hier „legk“, „leck“, „lechk“ oder „gleck“, mittelhochdeutsch lecke, legge „Lage, Schicht“ (Lexer: „ein leggi krût“, eine Lage Kraut). Das weibliche „einer“ passt zu diesem Wort.<list type="alternatives"><item>„bech“ wörtlich, Pech<note type="rationale">Die Handschrift schreibt deutlich „bech“. Das Wort bedeutet in allen Wörterbüchern Pech und ergibt im Rezept keinen Sinn; wohl eine Verschreibung des Schreibers.</note></item><item>Becher<note type="rationale">Becher heißt „becher“; für „bech“ in dieser Bedeutung gibt es keinen Beleg.</note></item></list></note>
+        <note type="interpretive_choice" target="#er1-044-orig" n="gefegt durch ain sib" resp="#fyndling" subtype="contextual">Bezogen auf Regelbirnen und Koriander, die unmittelbar davor stehen; die Übersetzung lässt den Bezug wie die Handschrift offen.<list type="alternatives"><item>Alles bis dahin Genannte, also auch Kerne und Petersilie, wird durchs Sieb gestrichen<note type="rationale">Der Satz reiht ohne Gliederung mit „vnd“; ein weiterer Bezug ist nicht ausgeschlossen.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

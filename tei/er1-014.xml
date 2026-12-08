@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hasenwürste aus Innereien und Blut</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-06">2026-12-06</date>
+        <idno type="url">https://fyndling.de/rezepte/er1-014/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er1-014</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS 457, fol. 290v-293v und 295r (Kochrezepte 1-54)</title>
+          <date notBefore="1439" notAfter="1443">1439–1443</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er1/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er1</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er1</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch mit lateinischen Passagen (1439–1443); Schreibsprache von CoReMA nicht bestimmt</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er1-014">
+        <head>Hasenwürste aus Innereien und Blut</head>
+        <div type="original" xml:id="er1-014-orig" xml:lang="de-x-fnhd" corresp="#er1-014-trans">
+          <p>Ain richt von hasen wurstten
+
+nim lungen vnd leber von einem hasen mit sampt der wustin vnd zer schneyd das wurfflatt vnd fauch den schwaysz vnd tu pfeffer darein vnd sewde es dar mit vnd fasse das inn den darnn vnd seych die wurst vnd bravts darnauch gibs truken</p>
+        </div>
+        <div type="translation" xml:id="er1-014-trans" xml:lang="de" corresp="#er1-014-orig">
+          <p>Nimm Lunge und Leber von einem Hasen samt der Wüstin und schneide das würfelig. Fange das Blut auf, gib Pfeffer hinein und siede es damit.</p>
+          <p>Fülle das in den Darm, lass die Würste abtropfen und brate sie danach. Gib sie trocken.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="lights (offal)" orig="lungen" commodity="wikidata:Q1723359" source="#fyndling-ingredient-name">Hasenlunge</ingredient>
+            </item>
+            <item>
+              <ingredient en="rabbit liver" orig="leber von einem hasen" commodity="wikidata:Q67883965" source="#corema-ingredient-index">Hasenleber</ingredient>
+            </item>
+            <item>
+              <ingredient orig="wustin">Wüstin (weiteres Innereienteil des Hasen, nicht sicher bestimmt)</ingredient>
+            </item>
+            <item>
+              <ingredient en="rabbit blood" orig="schwaysz" commodity="wikidata:Q107246723" source="#fyndling-ingredient-context">Hasenblut</ingredient>
+            </item>
+            <item>
+              <ingredient en="pepper" orig="pfeffer" commodity="wikidata:Q3143131" source="#corema-ingredient-index">Pfeffer</ingredient>
+            </item>
+            <item>
+              <ingredient orig="darnn">Darm (Naturdarm als Wursthülle)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er1-014-trans" resp="#fyndling">Was ist das? Eine Blut- und Innereienwurst vom Hasen. Die gewürfelten Innereien werden mit dem Blut und Pfeffer gesotten, dann in den Darm gefüllt, abgetropft und gebraten und ohne Brühe angerichtet.
+
+Die Wüstin. Neben Lunge und Leber nennt der Text ein drittes Teil des Hasen, die „Wüstin“. Welches Organ gemeint ist, ist ungeklärt; verwandte Vorschriften deuten auf Wanst oder Gekröse. Wer nachkocht, nimmt Lunge und Leber und lässt die Wüstin weg oder nimmt sie nach eigener Deutung dazu.
+
+Abtropfen. „seych die wurst“ heißt die Würste abseihen, also abtropfen lassen. Woraus sie abtropfen, sagt der Text nicht: gesotten wird nur die Füllung, bevor sie in den Darm kommt. Bei Meister Hans werden die Würste an dieser Stelle geschnitten.
+
+Praxis. Das Blut beim Ausnehmen auffangen, Lunge, Leber und gegebenenfalls die Wüstin klein würfeln und mit Blut und Pfeffer sieden; das Blut gerinnt dabei und hält die Würfel zusammen, eine andere Bindung nennt der Text nicht. Die Masse in einen Darm füllen und braten; ob am Spieß, auf dem Rost oder in der Pfanne, sagt der Text nicht. Blut und Innereien frisch verarbeiten und durchgaren. Die Zubereitungszeit von etwa einer Stunde ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#er1-014-orig" n="schwaysz" resp="#fyndling">Schweiß ist in der Sprache der Jäger das Blut des Wildes, hier das beim Ausnehmen aufgefangene Hasenblut.</note>
+        <note type="gloss" target="#er1-014-orig" n="truken" resp="#fyndling">Trocken, also ohne Brühe oder Sauce angerichtet.</note>
+        <note type="interpretive_choice" target="#er1-014-orig" n="wustin" resp="#fyndling" subtype="lexical" cert="unknown">Ein drittes Innereienteil des Hasen neben Lunge und Leber, im Text als „Wüstin“ belassen. Als Hasenteil ist das Wort in keinem Wörterbuch belegt (DWB, Adelung, BDO und das Etymologische Wörterbuch führen wüst und Wust nur als öde bzw. Unrat, Fischer die Wüstin als Pferdekrankheit). Verwandte Vorschriften haben an derselben Stelle „westin“ (m384-030, dort als Wanst oder Gekröse gedeutet) oder „wuest“.<list type="alternatives"><item>Wanst oder Gekröse des Hasen<note type="rationale">Stützt sich auf die Parallele „westin“ in m384-030; für die Form „wüstin“ selbst fehlt ein Wörterbuchbeleg.</note></item><item>„die wurst“: Wiederholung des Titels als Zweckangabe<note type="rationale">So liest die Parallele bei Meister Hans (mha-124). Die Handschrift zeigt hier aber deutlich „wüstin“, und die übrigen verwandten Fassungen haben an dieser Stelle ein Organwort.</note></item></list></note>
+        <note type="interpretive_choice" target="#er1-014-orig" n="seych die wurst" resp="#fyndling" subtype="philological">Seihen, also die gefüllten Würste abtropfen lassen; seihen heißt durch ein Tuch oder Sieb laufen lassen, landschaftlich auch von festen Speisen „abtropfen lassen“. Die Handschrift hat deutlich „seych“.<list type="alternatives"><item>„snid die wurst“: die Wurst schneiden<note type="rationale">So steht es bei Meister Hans (mha-124); die Wurst würde dann in Stücken gebraten. In er1 steht deutlich „seych“.</note></item><item>Die gefüllten Würste wurden vorher gesotten und dann abgeseiht<note type="rationale">Würde erklären, woraus die Würste abtropfen; ein solches Sieden steht aber nicht im Text.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
