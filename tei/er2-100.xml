@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Der andere Teil vom Fisch, kalt mit Lebkuchen, Pfeffer und Apfel</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-08">2026-12-08</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-100/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-100</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-100">
+        <head>Der andere Teil vom Fisch, kalt mit Lebkuchen, Pfeffer und Apfel</head>
+        <div type="original" xml:id="er2-100-orig" xml:lang="de-x-fnhd" corresp="#er2-100-trans">
+          <p>Das ander tail mach also ∴
+
+Item das ander taill nym des visch vnd ainen leczelten der czwaier vinger dikch sey vnd leg in in die selben prue da der visch praten in gesotenn hat vnd las in sieden vncz an die stat vnd las in nicht versiedenn vnd legs dan an die anricht vnd las chalt werdenn dar czue nym p hepffer vnd ein gehachtem ophell etc.</p>
+        </div>
+        <div type="translation" xml:id="er2-100-trans" xml:lang="de" corresp="#er2-100-orig">
+          <p>Den anderen Teil mach so.</p>
+          <p>Den anderen Teil des Fisches nimm und einen Lebkuchen, der zwei Finger dick sei, und leg ihn in dieselbe Brühe, in der der Fischbraten gesotten hat, und lass ihn sieden, bis es so weit ist, und lass ihn nicht verkochen. Und leg es dann auf die Anrichte und lass es kalt werden. Dazu nimm Pfeffer und einen gehackten Apfel und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="des visch">Fischmasse, der andere Teil (vom Fastenbraten des vorigen Eintrags)</ingredient>
+            </item>
+            <item><ingredient orig="ainen leczelten der czwaier vinger dikch sey">Lebkuchen, zwei Finger dick</ingredient> - 1</item>
+            <item>
+              <ingredient en="fish stock" orig="die selben prue da der visch praten in gesotenn hat" commodity="wikidata:Q5454675" source="#fyndling-ingredient-context">Brühe, in der der Fischbraten gesotten hat</ingredient>
+            </item>
+            <item>
+              <ingredient en="pepper" orig="p hepffer" commodity="wikidata:Q3143131" source="#fyndling-ingredient-registry">Pfeffer</ingredient>
+            </item>
+            <item><ingredient orig="ein gehachtem ophell">Apfel, gehackt</ingredient> - 1</item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-100-trans" resp="#fyndling">Was ist das? Der zweite Teil des Fastenbratens aus Fisch im vorigen Eintrag. Dort wird ein Hecht aufgeschlagen, sein Blut aufgefangen und mit Roggenbrot, Gewürz und, wenn das Blut nicht reicht, mit geschwärztem Lebkuchen zu einer gehackten Fischmasse verarbeitet; der größere Teil davon kommt als Braten an den Spieß und siedet in Erbsenbrühe. Hier folgt der andere Teil: Er wird mit einem zwei Finger dicken Lebkuchen in derselben Brühe gesotten, auf der Anrichte kalt gestellt und mit Pfeffer und gehacktem Apfel gegeben.
+
+Fisch und Lebkuchen. Die Handschrift schreibt „nym des visch vnd ainen leczelten der czwaier vinger dikch sey vnd leg in in die selben prue“. Ob Fischmasse und Lebkuchen zusammen in die Brühe kommen, sagt der Text nicht genau: „in“, ihn, steht in der Einzahl. Im Kochbuch des Meisters Hans heißt es an derselben Stelle „mach ain zellten der czwaier vinger dick“: Dort wird aus dem anderen Teil offenbar ein zwei Finger dicker Fladen gemacht. So verstanden, wäre auch hier ein flaches Stück aus der dunklen Fischmasse gemeint und kein zweites Gebäck. Die Erlanger Fassung hat aber „leczelten“ und kein „mach“; die Übersetzung bleibt bei ihrem Wortlaut.
+
+Die Brühe. „die selben prue da der visch praten in gesotenn hat“ ist die Erbsenbrühe aus dem vorigen Eintrag („arbais prue“), in der der Braten am Spieß gesotten hat, keine eigene Fischbrühe.
+
+Was offen bleibt. Wie lange gesotten wird, sagt der Text nur mit „vncz an die stat“, bis es so weit ist, und „las in nicht versiedenn“: Das Stück soll gar werden, aber nicht zerkochen. Ob Pfeffer und Apfel darüber oder daneben kommen, steht nicht da; der Eintrag endet mit „etc.“. Meister Hans nennt an dieser Stelle nur den Apfel.
+
+Praxis. Fischmasse und Brühe müssen vom Fastenbraten bereitstehen. Das Stück in der Brühe sieden, bis es durchgegart ist, dann auf die Anrichte legen und abkühlen lassen. Die Masse enthält das Blut des Hechts und muss deshalb ganz durchgaren. Weil das Gericht kalt gegessen wird, die gegarte Fischspeise nicht lange warm stehen lassen. Die Zubereitungszeit von etwa 45 Minuten ist eine Schätzung, der Text gibt keine Zeit an; die Zubereitung des Fastenbratens ist darin nicht enthalten.</note>
+        <note type="gloss" target="#er2-100-orig" n="anricht" resp="#fyndling">Die Anrichte: Tisch oder Brett, auf dem die Speisen zum Auftragen bereitgestellt werden.</note>
+        <note type="interpretive_choice" target="#er2-100-orig" n="nym des visch vnd ainen leczelten" resp="#fyndling" subtype="philological" cert="unknown">Wie geschrieben: den anderen Teil der Fischmasse und einen zwei Finger dicken Lebkuchen nehmen und in die Brühe legen. Die Handschrift hat deutlich „ainen leczelten“, ein „mach“ steht nicht da; „leczelten“ ist in diesem Buch durchgehend Lebkuchen.<list type="alternatives"><item>Aus dem anderen Teil der Fischmasse einen zwei Finger dicken Fladen formen und diesen in die Brühe legen<note type="rationale">So Meister Hans: „das annder tayl vnd mach ain zellten der czwaier vinger dick sej den leg In die prue“. Das „in“ (ihn) in der Einzahl passt zu einem einzigen Stück. Dann bezeichnete „leczelten“ die Form des Stücks und keine zweite Zutat; die Erlanger Fassung trägt das ohne „mach“ aber nicht.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-100-orig" n="das ander taill" resp="#fyndling" subtype="contextual">Der übrige Teil der Fischmasse des vorigen Eintrags. Dort heißt es „nym das merer taill des visch vnd stekh es an einen spis“: Der größere Teil kommt an den Spieß, hier folgt der andere. „das ander taill … des visch“ ist genauso gebaut.<list type="alternatives"><item>Eines der zwei oder drei Bratenstücke, die nach dem vorigen Eintrag aus der Masse gemacht werden („der mach auf ein essenn czwen oder dreÿ“)<note type="rationale">Möglich, weil der vorige Eintrag mehrere Bratenstücke nennt. Hier ist aber vom Teil „des visch“ die Rede, nicht vom Braten, und von einem Spieß ist beim zweiten Teil keine Rede.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#taill"/></note>
+      </div>
+    </back>
+  </text>
+</TEI>

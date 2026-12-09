@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hübsche Eierfäden in Weiß und Gelb aus dem Lochbecher</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-08">2026-12-08</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-048/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-048</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-048">
+        <head>Hübsche Eierfäden in Weiß und Gelb aus dem Lochbecher</head>
+        <div type="original" xml:id="er2-048-orig" xml:lang="de-x-fnhd" corresp="#er2-048-trans">
+          <p>Item ein hubs pachenns etc.
+
+Item Nym von xxxij ayren das weys pesunder vnd die tutteren pe sunder wann sy nu hert gesoten sind so hakch das weys gar chlain vnd s lach durich ein tuech mit Semell mell vnd tue zukker vnd ein wenig salcz darvnder vnd chaynen Saffrann vnd denn Tutter tue gleich also vnd gylbs es gar woll und gews ygleich es pesunder in ain pecher vnd darczue soltu habenn ain geleims dekchell In die pekcher vnd yeder pekcher gelochert sein an dem podem vnd Drukch es also gancz vnden aws vnd schreukchs es in der phann vber ein ander wie du wild das ist ain h ubs pachenes etc.</p>
+        </div>
+        <div type="translation" xml:id="er2-048-trans" xml:lang="de" corresp="#er2-048-orig">
+          <p>Ein hübsches Gebackenes und so weiter.</p>
+          <p>Nimm von zweiunddreißig Eiern das Weiße gesondert und die Dotter gesondert. Wenn sie nun hart gesotten sind, so hacke das Weiße sehr klein und schlag es mit Semmelmehl durch ein Tuch und tu Zucker und ein wenig Salz darunter und keinen Safran.</p>
+          <p>Und mit den Dottern tu gleich so und mach sie recht gut gelb und gieß jedes gesondert in einen Becher.</p>
+          <p>Und dazu sollst du einen dicht schließenden Deckel in die Becher haben, und jeder Becher soll am Boden gelöchert sein. Und drück es so ganz unten heraus und leg es in der Pfanne kreuzweise übereinander, wie du willst. Das ist ein hübsches Gebackenes und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item><ingredient en="chicken egg" orig="xxxij ayren" commodity="wikidata:Q15260613" source="#corema-ingredient-index">Eier</ingredient> - 32</item>
+            <item>
+              <ingredient en="white breadcrumbs" orig="Semell mell" commodity="wikidata:Q107262394" source="#fyndling-ingredient-context">Semmelmehl (feines Weizenmehl)</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="zukker" commodity="wikidata:Q57656231" source="#corema-ingredient-index">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient en="table salt" orig="ein wenig salcz" commodity="wikidata:Q11254" source="#corema-ingredient-index">Salz</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-048-trans" resp="#fyndling">Was ist das? Weiße und gelbe Fäden aus hart gesottenem Ei. Eiweiß und Dotter werden getrennt sehr klein gemacht, mit Semmelmehl durch ein Tuch geschlagen, mit Zucker und ein wenig Salz abgeschmeckt, durch einen Becher mit gelochtem Boden gepresst und in der Pfanne kreuzweise übereinandergelegt. Die Überschrift nennt es „ein hübsches Gebackenes“.
+
+Die Reihenfolge. Der Eintrag nennt das Trennen von Weiß und Dotter zuerst und das Hartsieden erst danach („wann sy nu hert gesoten sind“). Gemeint ist, die ganzen Eier hart zu sieden und dann zu trennen; Meister Hans beginnt ausdrücklich mit „seud die das sy hertt werden“.
+
+Die Presse. Jede Masse kommt gesondert in einen eigenen Becher, dessen Boden gelöchert ist; ein dicht schließender Deckel, der in den Becher passt, dient als Stempel und drückt die Masse unten heraus. Wie viele Löcher, sagt der Text nicht; bei Meister Hans hat der Becher „ettliche locher“, die Berliner und die Wiener Handschrift nennen drei.
+
+Die Dotter. Mit den Dottern soll man „gleich also“ verfahren und sie „gar woll“ gelb machen. Ein Färbemittel nennt der Eintrag nicht, beim Weiß schließt er Safran ausdrücklich aus. In der Parallelüberlieferung bei Meister Hans steht für die Dotter „nym ein wenig mel dar zue vnd ein wenigen Saffran daran vnd zucker“, ähnlich in der Berliner und der Wiener Handschrift; das Mehl für die Dotter fehlt in diesem Eintrag.
+
+Wird gegart? Nach dem Pressen werden die Fäden „in der phann“ übereinandergelegt. Fett, Feuer oder Garzeit nennt der Text nicht, obwohl er das Ganze „pachens“ nennt. Die verwandten Fassungen ziehen die Fäden so lang, wie die Schüssel breit ist, und schichten Weiß und Gelb abwechselnd in die Schüssel, ohne Pfanne. Ob in der Pfanne gebacken wird, bleibt offen.
+
+Praxis. Die Eier hart sieden, schälen und Weiß und Dotter trennen. Das Weiße sehr klein hacken und mit Semmelmehl durch ein Tuch streichen, Zucker und ein wenig Salz untermischen; mit den Dottern ebenso verfahren. Die Masse muss fest genug sein, um als Faden zu halten, und weich genug, um durch die Löcher zu gehen; die Mengen an Semmelmehl, Zucker und Salz nennt der Text nicht. Als heutiger Behelf dient eine Spätzle- oder Kartoffelpresse statt des Lochbechers, und wer nicht backen will, legt die Fäden in eine flache Pfanne oder Schüssel und reicht sie so. Die Zubereitungszeit von etwa anderthalb Stunden ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#er2-048-orig" n="geleims dekchell" resp="#fyndling">Ein dicht schließender, genau passender Deckel. Das Adverb gelîme bedeutet im Mittelhochdeutschen „fest anschließend“; Schmeller verzeichnet bairisch gleim für „eng, knapp, fest“. Der Deckel wird in den Becher gesetzt und drückt die Masse als Stempel durch die Löcher im Boden.</note>
+        <note type="gloss" target="#er2-048-orig" n="schreukchs" resp="#fyndling">Zu schränken, mittelhochdeutsch schrenken: kreuzweise übereinanderlegen, verschränken. Die gepressten Fäden werden in der Pfanne kreuz und quer übereinandergelegt.</note>
+        <note type="interpretive_choice" target="#er2-048-orig" n="Semell mell" resp="#fyndling" subtype="lexical">Semmelmehl, also feines Weizenmehl, wie Lexer (sëmelmël) und Grimms Wörterbuch das Wort erklären. Die Berliner und die Wiener Fassung geben dem Eiweiß „ein vein semel mell“, den Dottern nur „ein wenig mell“; für die weiße Masse ist das feine, helle Mehl folgerichtig. So ist das Wort auch in er2-038 und er2-133 aufgelöst.<list type="alternatives"><item>Fein geriebene Semmel als Bindung der gehackten Eiermasse<note type="rationale">Denkbar, weil die Masse durch ein Tuch geschlagen wird und geriebene Semmel ebenso bindet. Die Wörterbücher führen das Kompositum aber als Mehl, und die Parallelfassungen unterscheiden es nicht von Mehl, sondern nur nach der Feinheit.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-048-orig" n="gylbs es gar woll" resp="#fyndling" subtype="contextual">„Mach sie recht gut gelb“: gilben heißt gelb färben. Ein Färbemittel nennt der Eintrag für die Dotter nicht; beim Weiß schließt er Safran ausdrücklich aus, und die Fassungen bei Meister Hans und in der Berliner und Wiener Handschrift geben an dieser Stelle Safran zu den Dottern.<list type="alternatives"><item>Kein Färbemittel: die Dottermasse nur so bearbeiten, dass sie kräftig gelb bleibt<note type="rationale">Die Dotter sind von sich aus gelb, und der Text nennt keinen Zusatz. Die Wortbedeutung „gelb färben“ und die Parallelfassungen sprechen eher für einen Farbzusatz.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-048-orig" n="schreukchs es in der phann … ain hubs pachenes" resp="#fyndling" subtype="contextual">Die Fäden werden in der Pfanne nur angerichtet, kreuzweise übereinander. Der Text nennt weder Fett noch Feuer noch eine Garzeit.<list type="alternatives"><item>Die übereinandergelegten Fäden werden in der Pfanne in Fett gebacken<note type="rationale">Die Überschrift nennt das Gericht „pachens“, ein Gebackenes, und die Pfanne ist das Backgerät dieser Handschrift. Einen Backschritt beschreibt der Eintrag aber nicht; die verwandten Fassungen schichten die Fäden in eine Schüssel.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

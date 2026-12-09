@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sülze aus vier Stücken in vier Farben</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-08">2026-12-08</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-005/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-005</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-005">
+        <head>Sülze aus vier Stücken in vier Farben</head>
+        <div type="original" xml:id="er2-005-orig" xml:lang="de-x-fnhd" corresp="#er2-005-trans">
+          <p>Item Ein gute Sulcz von vir stukchen
+
+Item Ein Sulcz von vir stukchen Swarcz grün Rot vnd weyss Darczue nym haw senpleter vnd die Swarcz mach also nym honikg vnd mel vnd prenn das in einer p phanne vnd wann es nẅ erchaltent So stozzes chlain so hastu swarcze varib Gruen mach von petersill als vor Rott von Saffran weyzzs mach ausz der prüe uon den hunern gewurczt mit weysserr Ingwer vnd mit pareis kornnlein vnd nym 1/2 libra mandell geribenn vnder die prüe So wirt sy gancz weÿs vnd wann dw die Sulcz also gancz weÿs hast geseczt So sneyd sÿ an vird taill vnd gaẅss auf yedenn taill sein varib / als vor geschriben stet vnd secz Sy wider zesam vnd den Swarczen taill westekch mit albrein negelein vnd Die anderen mit guldein vnd die Rotten mit mandellen etc.</p>
+        </div>
+        <div type="translation" xml:id="er2-005-trans" xml:lang="de" corresp="#er2-005-orig">
+          <p>Eine gute Sülze von vier Stücken</p>
+          <p>Eine Sülze von vier Stücken: schwarz, grün, rot und weiß. Dazu nimm Hausenblase. Und das Schwarz mach so: Nimm Honig und Mehl und brenne das in einer Pfanne, und wenn es nun erkaltet, so stoß es klein, so hast du schwarze Farbe. Grün mach von Petersilie wie zuvor, Rot von Safran.</p>
+          <p>Weiß mach aus der Brühe von den Hühnern, gewürzt mit weißem Ingwer und mit Paradieskörnern, und nimm ein halbes Pfund geriebene Mandeln unter die Brühe, so wird sie ganz weiß. Und wenn du die Sülze so ganz weiß gesetzt hast, so schneide sie in vier Teile und gieß auf jeden Teil seine Farbe, wie zuvor geschrieben steht, und setze sie wieder zusammen. Und den schwarzen Teil bestecke mit silbernen Nelken und die anderen mit goldenen und die roten mit Mandeln und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="chicken stock" orig="prüe uon den hunern" commodity="wikidata:Q96362076" source="#corema-ingredient-index">Hühnerbrühe</ingredient>
+            </item>
+            <item>
+              <ingredient en="isinglass" orig="haw senpleter" commodity="wikidata:Q1255331" source="#fyndling-ingredient-name">Hausenblase</ingredient>
+            </item>
+            <item><ingredient en="almond" orig="1/2 libra mandell geribenn" commodity="wikidata:Q184357" source="#fyndling-ingredient-name">Mandeln, gerieben</ingredient> - 0.5 Pfund</item>
+            <item>
+              <ingredient en="white ginger" orig="weysserr Ingwer" commodity="wikidata:Q107262395" source="#corema-ingredient-index">Weißer Ingwer</ingredient>
+            </item>
+            <item>
+              <ingredient en="grain of paradise" orig="pareis kornnlein" commodity="wikidata:Q1503476" source="#corema-ingredient-index">Paradieskörner</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honikg" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="flour" orig="mel" commodity="wikidata:Q36465" source="#fyndling-ingredient-registry">Mehl</ingredient>
+            </item>
+            <item>
+              <ingredient en="parsley" orig="petersill" commodity="wikidata:Q25284" source="#corema-ingredient-index">Petersilie</ingredient>
+            </item>
+            <item>
+              <ingredient en="saffron" orig="Saffran" commodity="wikidata:Q25434" source="#corema-ingredient-index">Safran</ingredient>
+            </item>
+            <item>
+              <ingredient orig="albrein negelein">Gewürznelken, silbern, zum Bestecken</ingredient>
+            </item>
+            <item>
+              <ingredient en="gold" orig="guldein" commodity="wikidata:Q897" source="#corema-ingredient-index">Gewürznelken, golden, zum Bestecken</ingredient>
+            </item>
+            <item>
+              <ingredient en="almond" orig="mandellen" commodity="wikidata:Q184357" source="#corema-ingredient-index">Mandeln, ganz, zum Bestecken</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-005-trans" resp="#fyndling">Was ist das? Eine Schausülze: Eine weiße Grundsülze aus Hühnerbrühe, mit geriebenen Mandeln geweißt und mit Hausenblase gestockt, wird in vier Teile geschnitten. Jeder Teil bekommt seine Farbe, dann werden die Teile wieder zusammengesetzt und besteckt.
+
+Die Farben. Für das Schwarz werden Honig und Mehl in der Pfanne gebrannt, nach dem Erkalten klein gestoßen. Das Grün kommt „wie zuvor“ von Petersilie: Im vorangehenden Eintrag wird sie sehr klein gestoßen und unter die Brühe gegeben. Das Rot kommt von Safran. Wie die Farbe auf die festen Teile kommt, sagt der Text nicht genau; „gieß“ spricht für eine flüssige, gefärbte Brühe. Ob diese eigene Hausenblase bekommt, bleibt offen. Ein heutiger Behelf: von der weißen Brühe vor dem Festwerden je einen Teil abnehmen, färben und dünn aufgießen.
+
+Hausenblase und Brühe. Der Text sagt nur „Dazu nimm Hausenblase“ und nennt weder Menge noch Zeitpunkt. In der grünen Hühnersülze davor wird sie mit den Hühnern in der Brühe gesotten. Auch die Menge der Brühe fehlt; genannt ist nur ein halbes Pfund Mandeln.
+
+Der Schmuck. Der schwarze Teil wird mit silbernen Nelken besteckt, „die anderen“ mit goldenen, die roten mit Mandeln. Dass hier zuerst „die anderen“ und dann noch „die roten“ genannt werden, lässt der Text so stehen. Silberne und goldene Nelken sind wohl mit Blattsilber oder Blattgold belegte Gewürznelken.
+
+Bei Meister Hans. Die Parallele bei Meister Hans siedet Hühner in Wein und Essig, färbt die Sülze schwarz, schneidet sie kreuzweise, nimmt zwei gegenüberliegende Felder heraus und füllt sie mit weißer Mandelbrühe auf; dort ist von einem Pfund Mandeln die Rede, und es gibt nur Schwarz und Weiß.
+
+Praxis. Brennendes Honig-Mehl wird in der heißen Pfanne schnell bitter; es soll schwarz werden, aber nicht qualmen. Die Zubereitungszeit von etwa zwei Stunden ist eine Schätzung, der Text gibt keine Zeit an; die Zeit zum Festwerden der Sülze kommt hinzu.</note>
+        <note type="gloss" target="#er2-005-orig" n="haw senpleter" resp="#fyndling">Hausenblase, ein Geliermittel aus der getrockneten Schwimmblase von Fischen, ursprünglich vom Hausen. Sie macht die Brühe zur Sülze.</note>
+        <note type="gloss" target="#er2-005-orig" n="pareis kornnlein" resp="#fyndling">Paradieskörner, die scharfen Samen des Meleguetta-Pfeffers. Hier würzen sie zusammen mit weißem Ingwer die weiße Brühe.</note>
+        <note type="gloss" target="#er2-005-orig" n="als vor" resp="#fyndling">„Wie zuvor“: Der unmittelbar vorangehende Eintrag, eine grüne Hühnersülze, stößt Petersilie sehr klein unter die Brühe. So ist auch das Grün hier gemeint.</note>
+        <note type="interpretive_choice" target="#er2-005-orig" n="albrein negelein" resp="#fyndling" subtype="philological">„silberne Nelken“. Die Handschrift hat deutlich „albrein“; die Parallele bei Meister Hans hat an derselben Stelle „silbrein nagelein“, und in derselben Rezeptfamilie werden Hühner mit silbernen und goldenen Nelken besteckt. „albrein“ ist hier eine Verschreibung für „silbrein“.<list type="alternatives"><item>alberîn „von der Pappel“ (Lexer, Schmeller: „albrein prost“ = Pappelknospen)<note type="rationale">Das Wort ist belegt, ergibt bei Nelken als Schmuck aber keinen Sinn.</note></item><item>„al-rein“, auserlesen<note type="rationale">In keinem Wörterbuch belegt.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-005-orig" n="Die anderen mit guldein" resp="#fyndling" subtype="lexical">„die anderen mit goldenen“ (Nelken): „guldein“ ist Adjektiv und bezieht sich auf die eben genannten Nelken, wie bei den schwarzen Hühnern derselben Rezeptfamilie („mit guldein negelein“).<list type="alternatives"><item>Blattgold direkt auf der Sülze<note type="rationale">Möglich, aber der Satz reiht „mit … negelein“, „mit guldein“, „mit mandellen“ als Dinge zum Bestecken; dazu passen Nelken besser.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-005-orig" n="gaẅss auf yedenn taill sein varib" resp="#fyndling" subtype="contextual">Die weiße Sülze wird geschnitten und jeder Teil bekommt seine Farbe obenauf gegossen; durchgefärbt wird sie nicht.<list type="alternatives"><item>Der weiße Teil bleibt ohne Guss<note type="rationale">Er ist schon weiß, der Text sagt aber „auf jeden Teil“.</note></item><item>Die Teile werden in der Farbe getränkt oder durchgefärbt<note type="rationale">Der Text sagt „gieß auf“, nicht einlegen.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#taill"/></note>
+      </div>
+    </back>
+  </text>
+</TEI>

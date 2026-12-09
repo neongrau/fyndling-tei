@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Goldener Spiegel: Hechtbraten, mit Mandelmilch gefüllt</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-125/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-125</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-125">
+        <head>Goldener Spiegel: Hechtbraten, mit Mandelmilch gefüllt</head>
+        <div type="original" xml:id="er2-125-orig" xml:lang="de-x-fnhd" corresp="#er2-125-trans">
+          <p>Pratten von vischen ∴
+
+Wildw machenn halb prattenn von vischen vnd von mandell So nym ainen hechten vnd hakch in chlain vnd tue dar vnder gerib en prat prot vnd stupp es woll vnd dan einen hulczen spiss der eben sey vnd st reich dy full dar an vnd machs gleich sam ain hirssen hyrssenn pratten vnd leg es zw dem fewr vnd prats sawber vnd begews mit putteren oder mit öll vnd w ann es geprattenn ist so zuech ab dem sp is also gancz vnd nym dÿ dikch mandel milich vnd hausenplater dy gesotenn sein vnd tue zukker zukker genug dar ein vnd tues in ainer sawbre phann vnd m achs gell genüg vnd verchlen den pra ten mit taÿg vnd tue In in ain chlains heffen das er auff wercz ste vnd gews dÿ milich in den praten vnd las stenn vncz das hert werd vnd schneits dan zue dünnen scheibenn vnd gibs dan enweg das hayst dann ein guldein spigell etc.</p>
+        </div>
+        <div type="translation" xml:id="er2-125-trans" xml:lang="de" corresp="#er2-125-orig">
+          <p>Willst du einen Braten halb von Fischen und von Mandeln machen, so nimm einen Hecht und hacke ihn klein und gib geriebenes Brot darunter und bestäube es gut. Dann streiche die Fülle an einen hölzernen Spieß, der glatt ist, und mach es gleich wie einen Hirschbraten. Lege es ans Feuer und brate es sauber und begieße es mit Butter oder mit Öl.</p>
+          <p>Und wenn es gebraten ist, so ziehe es im Ganzen vom Spieß. Nimm die dicke Mandelmilch und Hausenblase, die gesotten ist, und gib genug Zucker hinein. Gib es in eine saubere Pfanne und mach es gelb genug.</p>
+          <p>Verklebe den Braten mit Teig und setze ihn in einen kleinen Topf, sodass er aufrecht steht. Gieße die Milch in den Braten und lass es stehen, bis es fest wird. Schneide es dann zu dünnen Scheiben und gib es dann hin. Das heißt dann ein goldener Spiegel und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item><ingredient en="northern pike" orig="ainen hechten" commodity="wikidata:Q83363026" source="#fyndling-ingredient-registry">Hecht</ingredient> - 1</item>
+            <item>
+              <ingredient en="bread" orig="gerib en prat prot" commodity="wikidata:Q7802" source="#fyndling-ingredient-registry">Brot, gerieben</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="stupp" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürzpulver</ingredient>
+            </item>
+            <item>
+              <ingredient en="butter or cooking oil" orig="putteren oder mit öll" commodity="wikidata:Q34172 wikidata:Q427457" cert="low" source="#fyndling-ingredient-context">Butter</ingredient>
+            </item>
+            <item>
+              <ingredient en="almond milk" orig="dikch mandel milich" commodity="wikidata:Q975953" source="#fyndling-ingredient-name">Mandelmilch, dick</ingredient>
+            </item>
+            <item>
+              <ingredient orig="hausenplater dy gesotenn sein">Hausenblase, gesotten</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="zukker zukker genug" commodity="wikidata:Q57656231" source="#fyndling-ingredient-registry">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient orig="taÿg">Teig zum Verkleben</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-125-trans" resp="#fyndling">Was ist das? Ein Hohlbraten aus Hecht mit süßer Füllung. Gehackter Hecht und geriebenes Brot werden um einen hölzernen Spieß gestrichen, wie ein Hirschbraten geformt und am Feuer gebraten, dabei mit Butter oder Öl begossen. Dann zieht man den Braten im Ganzen vom Spieß; wo der Spieß steckte, bleibt ein Hohlraum. In ihn kommt dicke Mandelmilch mit gesottener Hausenblase und Zucker, gelb gemacht, die im Braten fest wird. In dünne Scheiben geschnitten, zeigt jede Scheibe einen Fischring mit gelber Mitte; die Handschrift nennt das „ein guldein spigell“, einen goldenen Spiegel. Der Hirschbraten ist eine Formangabe, kein Täuschgericht, das als Wildbret ausgegeben wird.
+
+Halb oder hohl? Die Erlanger Handschrift schreibt „halb prattenn von vischen vnd von mandell“, einen Braten halb von Fischen und von Mandel. Meister Hans und die Salzburger Handschrift haben an derselben Stelle „holpraten“, einen Hohlbraten, und genau den beschreibt das Verfahren. Ob „halb“ eine Verschreibung von „hol“ ist oder der Schreiber den Braten als halb Fisch, halb Mandel verstanden hat, lässt sich nicht entscheiden; die Übersetzung folgt dem Erlanger Wortlaut.
+
+Die Fischmasse. Hecht und geriebenes Brot, gut bestäubt. Welches Gewürz, sagt der Text nicht. Ein Ei oder ein anderes Bindemittel nennt er auch nicht: Das Brot muss die Masse am Spieß halten. Von Gräten ist keine Rede.
+
+Gelb genug. Der Text sagt nur „machs gell genüg“ und nennt kein Färbemittel; welches gemeint ist, bleibt offen. Ob die Mischung in der Pfanne erhitzt wird, sagt er ebenfalls nicht.
+
+Verkleben und Füllen. Der hohle Braten wird mit Teig verklebt, aufrecht in einen kleinen Topf gesetzt und mit der Milch gefüllt. Welche Öffnung der Teig verschließt, sagt der Erlanger Text nicht; naheliegend ist die untere, damit die Füllung nicht ausläuft. Meister Hans ergänzt: „lass das loch da der prat auf stee“ und „ker In das er vf wercz stee“, ein Loch bleibt also offen, und der Braten wird im Topf umgekehrt. Als Ende nennt der Text „vncz das hert werd“, bis die Füllung fest ist.
+
+Praxis. Den Hecht vor dem Hacken entgräten und die Masse am Spieß ganz durchbraten (heutige Praxis). Hausenblase wird aus der Schwimmblase des Hausen gewonnen, eines Störs; wer Gelatine nimmt, arbeitet mit einem heutigen Behelf und richtet die Menge nach der Packungsangabe. Beides wird erst beim Abkühlen fest; den gefüllten Braten deshalb kühl stellen, bevor man ihn schneidet. Die Zubereitungszeit von etwa 150 Minuten ist eine Schätzung, der Text gibt keine Zeit an; die Zeit zum Festwerden ist nicht eingerechnet.</note>
+        <note type="gloss" target="#er2-125-orig" n="hausenplater" resp="#fyndling">Hausenblase: die getrocknete Schwimmblase des Hausen, eines Störs, ein Geliermittel. Gesotten und unter eine Flüssigkeit gegeben, lässt sie diese beim Abkühlen fest werden.</note>
+        <note type="gloss" target="#er2-125-orig" n="stupp" resp="#fyndling">Gewürzpulver; „stupp es woll“ heißt: bestäube es gut. Welche Gewürze gemeint sind, sagt der Text nicht.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#stupp"/></note>
+        <note type="gloss" target="#er2-125-orig" n="verchlen" resp="#fyndling">Verkleben, verschmieren: Der Braten wird mit Teig verklebt, bevor die Milch hineinkommt.</note>
+        <note type="gloss" target="#er2-125-orig" n="guldein spigell" resp="#fyndling">Goldener Spiegel, der Name des Gerichts. Gemeint sind wohl die Scheiben, in denen die gelbe Füllung als runde Mitte im Fischring steht.</note>
+        <note type="interpretive_choice" target="#er2-125-orig" n="halb prattenn" resp="#fyndling" subtype="philological" cert="unknown">Wie geschrieben: ein Braten „halb“ von Fischen und von Mandel, außen Hechtmasse, innen Mandelmilch. Im Faksimile steht deutlich „halb“, und der Satz ergibt so einen Sinn.<list type="alternatives"><item>Hohlbraten<note type="rationale">Die Salzburger Handschrift (sb2-023) hat an derselben Stelle „holpraten“, Meister Hans (mha-258) „hollpratten“, und das Verfahren ist genau ein Hohlbraten: Fischmasse um einen Spieß, abgezogen, der Hohlraum gefüllt. „halb“ kann eine Verschreibung von „hol“ sein; dass die Erlanger Hand es so meinte, lässt sich nicht beweisen.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-125-orig" n="tue In in ain chlains heffen das er auff wercz ste" resp="#fyndling" subtype="contextual">Der mit Teig verklebte Braten steht aufrecht im Topf und wird von oben gefüllt; welche Öffnung der Teig verschließt, sagt die Erlanger Fassung nicht, naheliegend ist die untere.<list type="alternatives"><item>Ein Loch bleibt offen, der Braten wird umgekehrt<note type="rationale">Meister Hans (mha-258) sagt genauer „lass das loch da der prat auf stee“ und „ker In das er vf wercz stee“: Ein Loch bleibt offen, und der Braten wird im Topf umgekehrt, damit er aufrecht steht. Die Erlanger und die Salzburger Fassung haben diesen Satz nicht.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#heffen"/></note>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gepresster Schweinskopf mit Eiweißfladen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-08">2026-12-08</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-061/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-061</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-061">
+        <head>Gepresster Schweinskopf mit Eiweißfladen</head>
+        <div type="original" xml:id="er2-061-orig" xml:lang="de-x-fnhd" corresp="#er2-061-trans">
+          <p>Item presten sweinsko pff mach also ∴
+
+Item Wildu machenn presten schweins Chopff So must dw in sengenn vnd schon machenn als er gehört vnd schleub in dann enczwaÿ vnd sawd in das er nicht versotenn werd vnd dann die h / awt von dem praet vnd von dem pay n vnd das die hawt gancz bleib vnd hakch das prät vnd das fleisch chlain vnd hakch opphell auch chlain vnd swaycz die opphell ab in dem hönikg v nd schut das dar Inn vnd gewurcz das gar woll mit guttem gewurcz vnd nym dann chwmb vnd aneÿs vnd ein wenig p prott vnd mach das als ze samen vnd leg dann die hawt auf ein news czwifachs tuch vnd leg dar auf von dem prätt praet ein taill vnd mach dann pleter von denn weissenn auf den ayrenn vnd leg das die pleter obenn auf das prett vnd mach dann grunne pleter von dem weyssenn aus den ayren als vor vnd von petersill vnd leg mer pret dan auff die weyssenn pleter vnd leg die grunen pleter dan auch oben darauff vnd leg dann mer ain full dar auf Vnd mach dan ain Rocz plat aber von dem weÿssen aus denn ayren vnd mit Saffran vnd der der mach als vill das du es vber all damit machst gedekchenn vnd pint es dan alles czue vnd swers d an woll ains zenten swär nyder v nd las ligenn als lang das es hert genueg werd vnd nym in dan her aws vnd sneÿd in in schniten vnd auf ain schussell schussell legs schon vnd nym dann mandell vnd weinper vnd machs schon Vnd nym leczeltenn vnd Reib dem vnd machst du des nit ge gehabenn So nÿm ein prott vnd pren das ab auf ainem röst vnd nym d as prot vnd legs in wein vnd halbs halbs wasserr vnd slachs durich ein tuch vnd nym darczue mandell vnd wein per vnd tue das gancz dar ein vnd m achs ab mit guttem gewurcz vnd ain wenig honikg vnd las das woll syeden vnd darnach chalt werdenn vnd gews dann obenn auf denn presten schweins choppff wen dw in auf wild gewenn</p>
+        </div>
+        <div type="translation" xml:id="er2-061-trans" xml:lang="de" corresp="#er2-061-orig">
+          <p>Einen gepressten Schweinskopf mach so.</p>
+          <p>Willst du einen gepressten Schweinskopf machen, so musst du ihn sengen und sauber machen, wie es sich gehört, und spalte ihn dann entzwei und siede ihn so, dass er nicht verkocht. Und dann … die Haut vom Brät und vom Knochen, so dass die Haut ganz bleibt.</p>
+          <p>Und hacke das Brät und das Fleisch klein, und hacke auch Äpfel klein und röste die Äpfel im Honig an und schütte das hinein. Und würze das sehr gut mit gutem Gewürz, und nimm dann Kümmel und Anis und ein wenig Brot und mach das alles zusammen.</p>
+          <p>Und lege dann die Haut auf ein neues, doppeltes Tuch und lege einen Teil von dem Brät darauf. Und mach dann Fladen von dem Weißen aus den Eiern und lege die Fladen oben auf das Brät. Und mach dann grüne Fladen von dem Weißen aus den Eiern wie zuvor und von Petersilie, und lege dann mehr Brät auf die weißen Fladen, und lege die grünen Fladen dann auch oben darauf, und lege dann noch mehr Fülle darauf. Und mach dann einen roten Fladen, wieder von dem Weißen aus den Eiern und mit Safran, und davon mach so viel, dass du es überall damit bedecken kannst.</p>
+          <p>Und binde es dann alles zu und beschwere es gut nieder, einen Zentner schwer, und lass es liegen, so lange, bis es hart genug wird. Und nimm ihn dann heraus und schneide ihn in Schnitten und lege sie schön auf eine Schüssel, und nimm dann Mandeln und Weinbeeren und mach es schön.</p>
+          <p>Und nimm Lebkuchen und reibe ihn, und kannst du den nicht haben, so nimm ein Brot und brenne es auf einem Rost ab, und nimm das Brot und lege es in Wein und halb Wasser und schlage es durch ein Tuch. Und nimm dazu Mandeln und Weinbeeren und tu sie ganz hinein, und schmecke es ab mit gutem Gewürz und ein wenig Honig, und lass es gut sieden und danach kalt werden, und gieß es dann oben auf den gepressten Schweinskopf, wenn du ihn als Wildbret gibst.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="pig head" orig="schweins Chopff" commodity="wikidata:Q2255787" source="#corema-ingredient-index">Schweinskopf</ingredient>
+            </item>
+            <item>
+              <ingredient en="apple" orig="opphell" commodity="wikidata:Q89" source="#corema-ingredient-index">Äpfel</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="hönikg" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="guttem gewurcz" commodity="wikidata:Q42527" source="#fyndling-ingredient-name">Gewürz</ingredient>
+            </item>
+            <item>
+              <ingredient en="caraway" orig="chwmb" commodity="wikidata:Q22978145" source="#corema-ingredient-index">Kümmel</ingredient>
+            </item>
+            <item>
+              <ingredient en="anise" orig="aneÿs" commodity="wikidata:Q33873455" source="#fyndling-ingredient-name">Anis</ingredient>
+            </item>
+            <item>
+              <ingredient en="bread" orig="wenig p prott" commodity="wikidata:Q7802" source="#fyndling-ingredient-registry">Brot</ingredient>
+            </item>
+            <item>
+              <ingredient en="egg white" orig="weissenn auf den ayrenn" commodity="wikidata:Q796758" source="#fyndling-ingredient-name">Eiweiß</ingredient>
+            </item>
+            <item>
+              <ingredient en="parsley" orig="petersill" commodity="wikidata:Q25284" source="#corema-ingredient-index">Petersilie</ingredient>
+            </item>
+            <item>
+              <ingredient en="saffron" orig="Saffran" commodity="wikidata:Q25434" source="#corema-ingredient-index">Safran</ingredient>
+            </item>
+            <item>
+              <ingredient en="almond" orig="mandell" commodity="wikidata:Q184357" source="#corema-ingredient-index">Mandeln</ingredient>
+            </item>
+            <item>
+              <ingredient en="raisin" orig="weinper" commodity="wikidata:Q13186" source="#fyndling-ingredient-context">Weinbeeren (Rosinen)</ingredient>
+            </item>
+            <item>
+              <ingredient en="gingerbread for sauce" orig="leczeltenn" commodity="wikidata:Q1468150" source="#corema-ingredient-index">Lebkuchen</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="wasserr" commodity="wikidata:Q283" source="#corema-ingredient-index">Wasser</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-061-trans" resp="#fyndling">Was ist das? Ein Presskopf vom Schwein: Der Kopf wird gesengt, gespalten und gesotten, das Fleisch von Haut und Knochen gelöst, gehackt und mit Äpfeln, die in Honig angeröstet sind, mit Gewürz, Kümmel, Anis und etwas Brot vermengt. Auf der ganzen Haut wird diese Fülle in Lagen mit weißen, grünen und roten Eiweißfladen geschichtet, im Tuch zugebunden und unter schwerem Gewicht gepresst. Aufgeschnitten zeigt jede Scheibe die farbigen Lagen. Dazu gehört eine dunkle Sauce aus Lebkuchen oder abgebranntem Brot, die kalt aufgegossen wird.
+
+Die Haut. Beim Ablösen fehlt in der Handschrift das Verb; der Satz nennt nur, wovon die Haut kommt - vom Brät und vom Knochen - und dass sie ganz bleiben soll. Sie ist später die Hülle des Ganzen; deshalb darf der Kopf beim Sieden auch nicht verkochen.
+
+Äpfel im Honig. swaycz ... ab ist das Küchenwort schweißen, anschwitzen oder anrösten, wie die Handschrift es sonst mit Zwiebeln und Äpfeln in der Pfanne tut. Hier geschieht es im Honig. Wie lange, sagt der Text nicht.
+
+Die Fladen. Weiß aus Eiweiß, grün mit Petersilie, rot mit Safran: Safran ist in dieser Handschrift die rote Farbe ("Rot von Safran" bei der Sülze von vier Stücken). Der rote Fladen soll so groß werden, dass er alles bedeckt. Wie die Fladen gebacken werden, sagt der Text nicht; an anderer Stelle bäckt die Handschrift einen solchen Fladen in der Pfanne.
+
+Das Pressen. "Einen Zentner schwer" ist das Gewicht, das der Text verlangt. Die Dauer bestimmt er nur am Ergebnis: bis es hart genug ist. Salz nennt der Text nicht.
+
+Die Sauce. Geriebener Lebkuchen oder, wenn keiner zu haben ist, ein Brot, auf dem Rost abgebrannt, in Wein mit halb Wasser eingelegt und durch ein Tuch geschlagen; Mandeln und Weinbeeren kommen ganz hinein, abgeschmeckt wird mit Gewürz und etwas Honig. Ob auch der Lebkuchen in Wein eingelegt wird, lässt der Text offen; er führt den Satz nur beim Brot weiter. Die kalte Sauce kommt auf den Kopf, wenn er als Wildbret gegeben wird - so wie die Handschrift auch gesottenes Kalbfleisch mit einer Sauce "für ein Wildbret" ausgibt. Man kann den Satz so lesen, dass der Kopf sonst nur mit Mandeln und Weinbeeren auf die Schüssel kommt.
+
+Praxis. Einen Schweinskopf gibt es beim Metzger auf Vorbestellung, oft schon gespalten. Sieden, bis sich das Fleisch löst, die Haut dabei ganz lassen. Die Eiweißfladen heute dünn in einer leicht gefetteten Pfanne stocken lassen; das ist ein heutiger Behelf, der Text nennt weder Pfanne noch Fett. Die gegarte Kopfmasse ist leicht verderblich: kühl pressen und kühl lagern. Die Zubereitungszeit von etwa vier Stunden ist eine Schätzung, der Text gibt keine Zeit an; das Pressen kommt hinzu.</note>
+        <note type="gloss" target="#er2-061-orig" n="praet / prät / prett" resp="#fyndling">Brät ist hier das Fleisch vom Kopf, das nach dem Sieden von Haut und Knochen gelöst und klein gehackt wird; danach heißt auch die fertige Fülle so.</note>
+        <note type="gloss" target="#er2-061-orig" n="pleter" resp="#fyndling">Dünne, gebackene Fladen aus Eiweiß, wie sehr dünne Pfannkuchen. Sie bilden die weißen, grünen und roten Lagen.</note>
+        <note type="interpretive_choice" target="#er2-061-orig" n="schleub in dann enczwaÿ" resp="#fyndling" subtype="lexical">spalte ihn dann entzwei. schleub steht wohl für kleub, von klieben (spalten); dieselbe Handschrift schreibt beim Kalbskopf "Chleub das haubt", und Lexer führt die Form kleuben. Der Sinn passt zu "enczwaÿ" und zum anschließenden Sieden.<list type="alternatives"><item>zu schieben oder schliefen (schlüpfen) gestellt<note type="rationale">gibt zusammen mit "entzwei" keinen Sinn</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-061-orig" n="Rocz plat" resp="#fyndling" subtype="philological">ein roter Fladen: rocz als rots (rotes), cz für tz/ts wie sonst in dieser Hand. Safran ist in der Handschrift die rote Farbe ("Rott von Saffran" bei der Sülze von vier Stücken); mit Weiß und Grün ergibt sich eine Dreifarbigkeit.<list type="alternatives"><item>Rotz im Sinn von Schleim, für die rohe Eiweißmasse<note type="rationale">gibt mit "plat" und Safran keinen Kochsinn</note></item><item>gelber Fladen<note type="rationale">Safran färbt gelb bis orange; die Handschrift nennt seine Farbe aber rot</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#plat"/></note>
+        <note type="interpretive_choice" target="#er2-061-orig" n="wen dw in auf wild gewenn" resp="#fyndling" subtype="contextual">wenn du ihn als Wildbret gibst; gewenn ist geben. Die Handschrift gibt auch gesottenes Kalbfleisch mit einer Sauce "für ein Wildbret" aus; die dunkle Lebkuchen- oder Brotsauce ist die Wildsauce dazu.<list type="alternatives"><item>wenn du ihn als Wildschweinskopf ausgibst<note type="rationale">möglich und enger: Wildschweinsköpfe werden ebenso geschichtet und mit schwarzer Lebkuchensauce gegeben; der Text sagt aber nur "auf wild"</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

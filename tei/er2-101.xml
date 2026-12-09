@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Sieben Farben für Speisen nach Jahreszeit</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-08">2026-12-08</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-101/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-101</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-101">
+        <head>Sieben Farben für Speisen nach Jahreszeit</head>
+        <div type="original" xml:id="er2-101-orig" xml:lang="de-x-fnhd" corresp="#er2-101-trans">
+          <p>Item wer wol chön der sol haben
+
+Item wer woll chan der sol habenn die sübenn varib vnd scholl sy chochen nach d es Iars czeyt Er scholl an hebenn in dem swmer zw plaber so scholl er nemen die plaben pluemen wan sy czeitig sind vnd die slechen da wirt dew pläs varib v on da tue dew pluemen an ways das ist auch gut da machst weis müs von / Rot machstu von den gelliben peren wen sy cze itig sind so pres sy aus als ein wein vnd tue dar czue honig so halcz dw sy ain gancz Iar vnd mclchst machst salssen vnd gemüs der dar von Grunne nym petersill vnd ander grüens chrawt dauon machst tu gemüs vnd pachens / Prawn machstu von weichsselen wildw grab so nym weis da tuest tu ein swarcz an ruers durich ein ander so wircz g rab da mach von gmüs vnd salssen Swarcz machstu von honikg vnd von leczeltenn da m ach von pachens gmüs oder was dw wild vnd gelib machstu von saffrann das des nicht zue vill sey etc.</p>
+        </div>
+        <div type="translation" xml:id="er2-101-trans" xml:lang="de" corresp="#er2-101-orig">
+          <p>Wer es gut kann, der soll haben.</p>
+          <p>Wer es gut kann, der soll die sieben Farben haben und soll sie nach der Zeit des Jahres kochen. Er soll im Sommer mit Blau anfangen. So soll er die blauen Blumen nehmen, wenn sie reif sind, und die Schlehen. Davon wird die blaue Farbe. Da tu die Blumen daran.</p>
+          <p>Weiß, das ist auch gut. Davon machst du weißes Mus.</p>
+          <p>Rot machst du aus den gelliben Beeren. Wenn sie reif sind, so presse sie aus wie einen Wein und tu Honig dazu, so hältst du sie ein ganzes Jahr, und du machst Salsen und Mus davon.</p>
+          <p>Grün: Nimm Petersilie und anderes grünes Kraut, davon machst du Mus und Gebackenes.</p>
+          <p>Braun machst du aus Weichseln.</p>
+          <p>Willst du Grau, so nimm Weiß, da tust du ein Schwarz daran. Rühre es durcheinander, so wird es grau. Davon mach Mus und Salsen.</p>
+          <p>Schwarz machst du aus Honig und aus Lebkuchen. Davon mach Gebackenes, Mus oder was du willst.</p>
+          <p>Und Gelb machst du aus Safran, dass es nicht zu viel davon sei, und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="cornflower" orig="plaben pluemen" commodity="wikidata:Q156921" source="#corema-ingredient-index">Blaue Blumen (wohl Kornblumen)</ingredient>
+            </item>
+            <item>
+              <ingredient en="sloe" orig="slechen" commodity="wikidata:Q12059685" source="#corema-ingredient-index">Schlehen</ingredient>
+            </item>
+            <item>
+              <ingredient orig="gelliben peren">Gelliben-Beeren (Art offen)</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honig" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="parsley" orig="petersill" commodity="wikidata:Q25284" source="#corema-ingredient-index">Petersilie</ingredient>
+            </item>
+            <item>
+              <ingredient orig="ander grüens chrawt">Anderes grünes Kraut</ingredient>
+            </item>
+            <item>
+              <ingredient en="sour cherry" orig="weichsselen" commodity="wikidata:Q68438267" source="#corema-ingredient-index">Weichseln (Sauerkirschen)</ingredient>
+            </item>
+            <item>
+              <ingredient en="gingerbread for sauce" orig="leczeltenn" commodity="wikidata:Q1468150" source="#corema-ingredient-index">Lebkuchen</ingredient>
+            </item>
+            <item>
+              <ingredient en="saffron" orig="saffrann" commodity="wikidata:Q25434" source="#corema-ingredient-index">Safran</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-101-trans" resp="#fyndling">Was ist das? Kein Gericht, sondern eine Farbenlehre: Wer sein Handwerk versteht, soll die sieben Farben vorrätig haben und sie nach der Jahreszeit bereiten, im Sommer beginnend mit Blau. Der Eintrag sagt, woraus jede Farbe kommt und wofür man sie nimmt: für Mus, Salsen und Gebackenes.
+
+Sieben oder acht? Aufgezählt werden acht Farben: Blau, Weiß, Rot, Grün, Braun, Grau, Schwarz und Gelb. In der Parallelüberlieferung bei Meister Hans heißen die sieben Schwarz, Blau, Gelb, Weiß, Rot, Braun und Grün; Grau gehört dort nicht dazu. Hier wird Grau eigens aus Weiß und Schwarz gemischt.
+
+Blau. Der Text sagt nur, man nehme die blauen Blumen und die Schlehen, davon werde die blaue Farbe, und man tue die Blumen daran. Wie die Blumen vorbereitet werden, steht hier nicht. In der Wiener und der Berliner Handschrift werden sie in einem nicht zu heißen Ofen gedörrt und gestoßen, und das Pulver kommt in ein Mus aus Schlehen. Meister Hans und die Salzburger Handschrift nennen sie Kornblumen.
+
+Rot. Die Beeren werden ausgepresst wie Trauben zum Wein, der Saft bekommt Honig und hält sich so ein ganzes Jahr. Welche Beeren gelliben meint, ist offen. Die Wiener und die Berliner Handschrift sieden den gepressten Saft, bevor der Honig hineinkommt; diesen Schritt hat der Eintrag hier nicht.
+
+Weiß, Braun und Gelb. Für Weiß nennt der Text keinen Ausgangsstoff, nur dass man weißes Mus daraus macht; die Wiener Handschrift sagt dazu, Weiß finde man immer. Für Braun nennt er nur die Weichseln, kein Verfahren. Beim Gelb steht nur die Mahnung, nicht zu viel Safran zu nehmen; die Wiener und die Berliner Handschrift begründen sie: sonst werde es rot.
+
+Praxis. Es gibt kein Gericht nachzukochen und deshalb keine Zubereitungszeit. Grün aus Petersilie und anderem grünen Kraut, Schwarz aus Honig und Lebkuchen und Gelb aus Safran sind an keine Jahreszeit gebunden; Blau und Rot hängen an der Reifezeit der Blumen, Schlehen und Beeren, Braun an den Weichseln. Mengen nennt der Text keine.</note>
+        <note type="gloss" target="#er2-101-orig" n="weichsselen" resp="#fyndling">Weichseln sind Sauerkirschen.</note>
+        <note type="gloss" target="#er2-101-orig" n="als ein wein" resp="#fyndling">Die Beeren werden ausgepresst, wie man Trauben zu Wein presst. Wein ist hier keine Zutat, nur der Vergleich.</note>
+        <note type="interpretive_choice" target="#er2-101-orig" n="gelliben peren" resp="#fyndling" subtype="lexical" cert="unknown">Beeren einer nicht bestimmbaren Art, im Text als gelliben Beeren stehen gelassen. Der Text trägt nur, dass es rote Beeren sind, die reif werden und sich wie Trauben auspressen lassen. Die Wiener und die Berliner Handschrift schreiben an derselben Stelle „galilan per“ und „Galilan perbann“ und lassen die Art ebenso offen. In den frühneuhochdeutschen und bairischen Wörterbüchern steht kein Stichwort zu gelliben oder galilan.<list type="alternatives"><item>Beeren des Gemeinen Schneeballs (Viburnum opulus)<note type="rationale">Das DWB führt „kalinkenbeere“ mit der Nebenform „galingenbeere“ für die Beeren des Wasserholders, ebenso Adelung und Campe; die Belege sind aber erst Jahrhunderte jünger und stammen aus Schlesien und anderen ostmitteldeutschen Gegenden.</note></item><item>gelbe Beeren (zu gelb, gelib)<note type="rationale">Der Eintrag schreibt Gelb als „gelib“; eine gelbe Beere passt aber nicht zur roten Farbe, die daraus werden soll.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-101-orig" n="da tue dew pluemen an ways das ist auch gut" resp="#fyndling" subtype="contextual">„Da tu die Blumen daran.“ schließt das Blau ab; mit „Weiß, das ist auch gut“ beginnt die nächste Farbe. So steht es auch in der Wiener und der Berliner Handschrift: Dort kommt die Blumenfarbe in ein Mus aus Schlehen, und Weiß ist eine eigene Farbe („WEiss vindest du wal allbeg“).<list type="alternatives"><item>„Tu die Blumen an Weiß“: die Blumen kommen in ein weißes Mus<note type="rationale">Grammatisch möglich, aber dann fehlte dem folgenden „das ist auch gut, da machst weis müs von“ das Bezugswort, und Weiß verlöre seinen eigenen Abschnitt, den alle Parallelen haben.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

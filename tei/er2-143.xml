@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schwarzes Mus aus Rosinen, Äpfeln und Birnen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-143/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-143</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-143">
+        <head>Schwarzes Mus aus Rosinen, Äpfeln und Birnen</head>
+        <div type="original" xml:id="er2-143-orig" xml:lang="de-x-fnhd" corresp="#er2-143-trans">
+          <p>Von ainem anderen heb wir an
+
+Von einem aderen heb wir an ein ein swarcz sw arcz gemues well wir hann da nym weinper zue opphell vnd piren mustu hann wildw n ün dy varib hann das chumpt von pratten leczelten dar vnd must auch zukker hann v nd honikg han vnd muest guet wein han vnd gut gewurcz auch darann vnd salcz ein mass so machstu es woll machennn das mues prawn oder swarcz oder wie du wildes habenn das las wir nun stan etc.</p>
+        </div>
+        <div type="translation" xml:id="er2-143-trans" xml:lang="de" corresp="#er2-143-orig">
+          <p>Mit einem anderen fangen wir an: Ein schwarzes Mus wollen wir haben.</p>
+          <p>Da nimm Rosinen dazu, Äpfel und Birnen musst du haben. Willst du nun die Farbe haben, die kommt von gebratenem Lebkuchen her. Und du musst auch Zucker haben und Honig haben, und du musst guten Wein haben und gutes Gewürz auch daran, und Salz nach Maß.</p>
+          <p>So kannst du das Mus gut braun oder schwarz machen oder wie du es haben willst. Das lassen wir nun stehen, und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="raisin" orig="weinper" commodity="wikidata:Q13186" source="#fyndling-ingredient-context">Rosinen</ingredient>
+            </item>
+            <item>
+              <ingredient en="apple" orig="opphell" commodity="wikidata:Q89" source="#corema-ingredient-index">Äpfel</ingredient>
+            </item>
+            <item>
+              <ingredient en="pear" orig="piren" commodity="wikidata:Q13099586" source="#corema-ingredient-index">Birnen</ingredient>
+            </item>
+            <item>
+              <ingredient orig="pratten leczelten">Lebkuchen, gebraten</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="zukker" commodity="wikidata:Q57656231" source="#corema-ingredient-index">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honikg" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="guet wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein, guter</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="gut gewurcz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz (Art nicht genannt)</ingredient>
+            </item>
+            <item>
+              <ingredient en="table salt" orig="salcz ein mass" commodity="wikidata:Q11254" source="#corema-ingredient-index">Salz, nach Maß</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-143-trans" resp="#fyndling">Was ist das? Ein dunkles Fruchtmus aus Rosinen, Äpfeln und Birnen, gesüßt mit Zucker und Honig, dazu guter Wein, gutes Gewürz und Salz nach Maß; die Farbe kommt von gebratenem Lebkuchen. Der gereimte Text zählt nur auf, was man haben muss. Gefäß, Reihenfolge, Kochzeit und Mengen nennt er nicht.
+
+Der gebratene Lebkuchen. Wie der Lebkuchen gebraten wird und in welcher Form er ins Mus kommt, sagt der Eintrag nicht. An anderen Stellen dieses Buchs wird Lebkuchen gebrannt und klein gestoßen, bevor er eine Speise schwarz färbt; das ist der nächste Anhalt. Meister Hans nimmt an derselben Stelle geriebenen Lebkuchen.
+
+Braun oder schwarz. Der Text legt die Farbe nicht fest: braun, schwarz „oder wie du es haben willst“. Das Gewürz benennt er nicht; welche Gewürze man nimmt, bleibt offen.
+
+Praxis. Wer das Mus nachkochen will, wählt Mengen und Reihenfolge selbst. Heute naheliegend, aber nicht im Text: das Obst klein schneiden, mit dem Wein weich kochen, süßen, salzen, würzen und den gebratenen Lebkuchen nach und nach einrühren, bis die gewünschte Farbe erreicht ist. Die Zubereitungszeit von etwa einer Stunde ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#er2-143-orig" n="gemues" resp="#fyndling">Mus: eine breiige, gekochte Speise, hier aus Obst, nicht Gemüse im heutigen Sinn.</note>
+        <note type="gloss" target="#er2-143-orig" n="leczelten" resp="#fyndling">Lebzelten: flacher Honigkuchen, Lebkuchen (FWB und DWB, s. v. lebzelte). In diesem Buch färbt Lebkuchen mehrfach Speisen dunkel.</note>
+        <note type="interpretive_choice" target="#er2-143-orig" n="weinper" resp="#fyndling" subtype="lexical">Rosinen: weinper (Weinbeeren) steht in diesem Buch durchgehend für getrocknete Beeren, und so lesen auch die Salzburger Handschrift (sb2-044) und das Mondseer Kochbuch (mon-100) dieselbe Stelle.<list type="alternatives"><item>Frische Weintrauben<note type="rationale">Das Wort sagt nicht, ob die Beeren getrocknet sind, und neben frischen Äpfeln und Birnen wären frische Trauben denkbar; Meister Hans (mha-242) wird so übersetzt. Der Buchgebrauch spricht für Rosinen.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#weinper"/></note>
+        <note type="interpretive_choice" target="#er2-143-orig" n="pratten" resp="#fyndling" subtype="philological">„Gebraten“: der Lebkuchen wird vor dem Färben gebraten oder geröstet. Die Schreibung pratten ist die übliche bairische Form von gebraten; das Mondseer Kochbuch hat an derselben Stelle „pra=ten“ (mon-100).<list type="alternatives"><item>„Gebrannt“<note type="rationale">Eine weitere Fassung desselben Textes hat „pranten“; das meint dieselbe Richtung, nur dunkler. An anderen Stellen dieses Buchs wird Lebkuchen gebrannt und klein gestoßen (er2-008, er2-072).</note></item><item>„Gerieben“<note type="rationale">So steht es bei Meister Hans (mha-242: „geriben leczellten“). Das ist dort ein anderer Wortlaut, nicht die Lesart dieser Handschrift.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gute Salse, weiß aus Mandeln oder braun aus Rosinen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-140/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-140</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-140">
+        <head>Gute Salse, weiß aus Mandeln oder braun aus Rosinen</head>
+        <div type="original" xml:id="er2-140-orig" xml:lang="de-x-fnhd" corresp="#er2-140-trans">
+          <p>Ein gut salsen mus mir dort zue han
+
+Ein gutt salssenn müs wir darzue hann Praun prawn gruen weys wie dw wild de weys dy gett von mandell dar dy garen n ym an die stat ob dw dem mandell nicht hast nüs an der stat vnd zukker must dar zue hann mit wein las sy durich gann czwo weys Ingwer nym auch dar czue Czue pra wnner varib mustu han weinper dy reib ch lain so wirt dy varib prawnn vnd de slach mit guttem wein durich wildw dy salssen guet hann so tue ainen zukker dar ann So magstu guette salssen hann etc.</p>
+        </div>
+        <div type="translation" xml:id="er2-140-trans" xml:lang="de" corresp="#er2-140-orig">
+          <p>Eine gute Salse müssen wir dazu haben, braun, grün, weiß, wie du willst. Die weiße kommt von Mandeln her, die grüne nimm an der Statt. Wenn du die Mandeln nicht hast, Nüsse an ihrer Statt. Und Zucker musst du dazu haben, mit Wein lass sie durchgehen. Zwei weiße Ingwer nimm auch dazu.</p>
+          <p>Für die braune Farbe musst du Rosinen haben, die reib klein, so wird die Farbe braun. Und schlag sie mit gutem Wein durch.</p>
+          <p>Willst du die Salse gut haben, so tu einen Zucker daran. So kannst du gute Salse haben, und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="almond" orig="mandell" commodity="wikidata:Q184357" source="#corema-ingredient-index">Mandeln</ingredient>
+            </item>
+            <item>
+              <ingredient orig="nüs">Nüsse, wenn keine Mandeln da sind</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="zukker" commodity="wikidata:Q57656231" source="#corema-ingredient-index">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item><ingredient en="white ginger" orig="czwo weys Ingwer" commodity="wikidata:Q107262395" source="#fyndling-ingredient-name">Weißer Ingwer</ingredient> - 2</item>
+            <item>
+              <ingredient en="raisin" orig="weinper" commodity="wikidata:Q13186" source="#fyndling-ingredient-context">Rosinen</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-140-trans" resp="#fyndling">Was ist das? Eine süße Tunke, die nach dem einleitenden „dazu“ zu einem Gericht gereicht wird, in zwei beschriebenen Farben: weiß aus Mandeln, ersatzweise aus Nüssen, mit Zucker, Wein und zwei weißen Ingwer; braun aus klein geriebenen Rosinen, mit gutem Wein durchgeschlagen. Am Schluss kommt Zucker daran.
+
+Die grüne Salse. Grün steht in der Farbreihe und noch einmal im Satz „die grüne nimm an der Statt“, eine Anweisung dafür gibt der Text nicht. Ein grünes Färbemittel nennt er nicht.
+
+Durchgehen lassen. Die weiße Salse lässt man mit Wein „durchgehen“, die braune „schlägt“ man mit gutem Wein „durch“: Die zerkleinerte Masse wird mit dem Wein durch ein Tuch getrieben, bis eine glatte Tunke entsteht. Das Gerät nennt der Text nicht; ein feines Sieb ist ein heutiger Behelf.
+
+Was der Text offenlässt. Wie die Mandeln zerkleinert werden, steht nicht da; nur die Rosinen soll man klein reiben, damit die Farbe braun wird. Die Salzburger Handschrift sagt an dieser Stelle, die Farbe werde „rein“. Mengen, Dicke und ob die Salse warm oder kalt gereicht wird, nennt der Text nicht. Bei Meister Hans steht dazu der Satz, so werde der Braten gut.
+
+Praxis. Mandeln oder Nüsse fein zerstoßen, mit Wein durch ein Tuch streichen und mit Zucker und dem weißen Ingwer würzen. Für die braune Salse die Rosinen klein reiben, mit gutem Wein durchschlagen und zuckern. Die Zubereitungszeit von etwa 40 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#er2-140-orig" n="salssenn" resp="#fyndling">Salse ist hier eine Tunke zu Gebratenem, kein Salz und kein eingekochter Fruchtsaft.</note>
+        <note type="gloss" target="#er2-140-orig" n="weinper" resp="#fyndling">Weinbeeren, gemeint sind Rosinen: Sie werden klein gerieben und färben die Salse braun.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#weinper"/></note>
+        <note type="gloss" target="#er2-140-orig" n="durich gann" resp="#fyndling">Mit Wein durchgehen lassen, weiter unten durchschlagen: die zerkleinerte Masse mit dem Wein durch ein Tuch oder Sieb treiben, bis eine glatte Tunke entsteht.</note>
+        <note type="interpretive_choice" target="#er2-140-orig" n="dy garen nym an die stat" resp="#fyndling" subtype="philological">„Die grüne nimm an der Statt“: Das Wort steht für „grün“. Die Farbreihe im Satz davor lautet „gruen“, und die verwandten Fassungen haben an dieser Stelle „die grün nym an der stat“ oder „Die gruenn nÿmm anderswo“ (Salzburger Handschrift). Was „an der Statt“ für die grüne Salse meint, sagt der Text nicht: anstelle der weißen oder an anderer Stelle.<list type="alternatives"><item>„Kerne nimm“, also Mandelkerne<note type="rationale">Kein Partner stützt das, und ein Wort für Kern steht nicht da; die Stelle gehört zur Farbreihe braun, grün, weiß.</note></item><item>„an der Statt“ als „sogleich, auf der Stelle“<note type="rationale">Die Wendung kann das heißen, im nächsten Satz („Nüsse an der Statt“) steht sie aber für „anstatt“.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-140-orig" n="czwo weys Ingwer" resp="#fyndling" subtype="philological">„Zwei weiße Ingwer“: „czwo“ ist in dieser Handschrift das Zahlwort zwei, „weys“ gehört als „weiß“ zum Ingwer. Die Zahl bleibt wie geschrieben.<list type="alternatives"><item>„ein weißer Ingwer“ wie in der Salzburger Handschrift („ein weÿsse ymgwer“)<note type="rationale">Möglich, dass hier eine Vorlage „ein“ hatte; die Handschrift schreibt aber deutlich „czwo“.</note></item><item>„auf zweierlei Art“ zum Durchgehenlassen bezogen<note type="rationale">Eine Bedeutung „Art“ für „weys“ trägt der Satz nicht; die Partner haben an derselben Stelle den weißen Ingwer.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

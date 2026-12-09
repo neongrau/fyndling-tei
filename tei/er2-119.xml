@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gebackenes mit Rebhuhn, Äpfeln und Honig</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-08">2026-12-08</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-119/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-119</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-119">
+        <head>Gebackenes mit Rebhuhn, Äpfeln und Honig</head>
+        <div type="original" xml:id="er2-119-orig" xml:lang="de-x-fnhd" corresp="#er2-119-trans">
+          <p>Ein gutz pachens ∴
+
+Item wildw machen ein gucz pachens So zu slach ayer gar chlain vnd sch neid semell wurfflat dar vnder vnd machs gell vnd sneid muscat auch ch lain dar vnder vnd mach ein smalz In einer phann vnd mach von halben taill ein platt vnd tue das selb platt her aus vnd mach von disem taill a uch ein platt und las dar In ligenn vnd nym das gerost apphell vnd gepr atne Rephwner ob du der nicht hast so Iunge huener oder taubenn vnd leg gerost opphell auf das plat vnd gehal viretäle huner leg auch dar auff vnd habs dan vber ain glued vnd zu slach dan czway ayr ayr vnd g ews dan vmb vnd vnb der orter so werdenn dy pleter gancz vnd mach dan ain sawbers honikg vnd tue g guet gewurcz dar ann vnd prich ein loch durich das plat vnd ge ws das honikg dar in vnd las vber all dar in hin vnd her lauffen vnd versalcz nicht das ist ein edle speis vnd gibs hin dan zue essenn etc.</p>
+        </div>
+        <div type="translation" xml:id="er2-119-trans" xml:lang="de" corresp="#er2-119-orig">
+          <p>Ein gutes Gebackenes.</p>
+          <p>Willst du ein gutes Gebackenes machen, so zerschlage Eier sehr klein und schneide Semmel würfelig darunter und mach es gelb und schneide Muskat auch klein darunter.</p>
+          <p>Und gib Schmalz in eine Pfanne und mach aus der Hälfte einen Fladen und nimm denselben Fladen heraus. Und mach aus diesem Teil auch einen Fladen und lass ihn darin liegen.</p>
+          <p>Und nimm die gerösteten Äpfel und gebratene Rebhühner; hast du die nicht, so junge Hühner oder Tauben. Und leg geröstete Äpfel auf den Fladen und leg halbierte Hühner auch darauf und halte es dann über eine Glut.</p>
+          <p>Und zerschlage dann zwei Eier und gieß es dann rundum an die Ränder, so werden die Fladen ganz.</p>
+          <p>Und mach dann einen sauberen Honig und gib gutes Gewürz daran und brich ein Loch durch den Fladen und gieß den Honig hinein und lass ihn überall darin hin und her laufen. Und versalze es nicht. Das ist eine edle Speise, und gib es dann hin zu essen, und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="chicken egg" orig="ayer" commodity="wikidata:Q15260613" source="#corema-ingredient-index">Eier (für die Fladen)</ingredient>
+            </item>
+            <item>
+              <ingredient en="white bread" orig="semell" commodity="wikidata:Q1501889" source="#corema-ingredient-index">Semmel, würfelig geschnitten</ingredient>
+            </item>
+            <item>
+              <ingredient en="mace" orig="muscat" commodity="wikidata:Q1882876" source="#fyndling-ingredient-context">Muskat</ingredient>
+            </item>
+            <item>
+              <ingredient en="animal fat" orig="smalz" commodity="wikidata:Q1423543" source="#fyndling-ingredient-context">Schmalz</ingredient>
+            </item>
+            <item>
+              <ingredient orig="gerost apphell">Äpfel, geröstet</ingredient>
+            </item>
+            <item>
+              <ingredient orig="gepr atne Rephwner">Rebhühner, gebraten</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Iunge huener oder taubenn">Junge Hühner oder Tauben (statt der Rebhühner)</ingredient>
+            </item>
+            <item><ingredient en="chicken egg" orig="czway ayr" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Eier (zum Umgießen)</ingredient> - 2</item>
+            <item>
+              <ingredient orig="sawbers honikg">Honig, sauber gemacht</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="guet gewurcz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-119-trans" resp="#fyndling">Was ist das? Zwei in Schmalz gebackene Fladen aus Eiern und Semmelwürfeln mit gerösteten Äpfeln und halbierten gebratenen Rebhühnern dazwischen, ersatzweise jungen Hühnern oder Tauben. Zum Schluss läuft gewürzter Honig durch ein Loch im Fladen ins Innere.
+
+Die beiden Fladen. Der erste Fladen kommt wieder aus der Pfanne, der zweite bleibt als Boden darin und trägt Äpfel und Hühner. Dass der erste als Deckel aufgelegt wird, sagt die Handschrift nicht. Sie setzt es voraus, wenn das Ei „dy pleter“ ganz machen soll und das Loch „durich das plat“ gebrochen wird. Das Mondseer Kochbuch hat im selben Rezept den Satz „leg das ain plat dar vber“, nach dem Halten über das Feuer und vor dem Umgießen mit Ei; die Salzburger Handschrift und das Regensburger Kochbuch haben ihn so wenig wie diese. Wer nachkocht, legt den ersten Fladen an dieser Stelle auf.
+
+Das Umgießen mit Ei. Zwei zerschlagene Eier werden rundum an die Ränder gegossen, während die Pfanne über der Glut steht. „So werdenn dy pleter gancz“: Das stockende Ei schließt Boden und Deckel zusammen. Wie lange das dauert, sagt der Text nicht.
+
+Farbe, Muskat und Honig. „Machs gell“ nennt kein Farbmittel, deshalb steht keins in der Zutatenliste. „Muscat“ ist in dieser Handschrift die Muskatnuss; die Muskatblüte heißt hier „Muscatplued“. Einen „sauberen“ Honig zu machen heißt, ihn zu reinigen. Die verwandten Rezepte sagen genauer, dass er abgeschäumt wird, was Erhitzen voraussetzt. Welches Gewürz hineinkommt, sagt der Text nicht.
+
+Praxis. Äpfel und Vögel kommen fertig geröstet und gebraten ins Rezept; wie sie zubereitet werden, beschreibt es nicht. Gearbeitet wird nur in der Pfanne über der Glut, ein Ofen kommt nicht vor. Vorsicht beim heißen Schmalz und beim Eingießen des heißen Honigs. Die Zubereitungszeit von etwa 90 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#er2-119-orig" n="pachens" resp="#fyndling">„Gebackenes“: eine in Schmalz in der Pfanne gebackene Speise, keine Brotware.</note>
+        <note type="gloss" target="#er2-119-orig" n="platt / pleter" resp="#fyndling">Ein in der Pfanne gebackener Fladen aus der Eier-Semmel-Masse, kein Mehlteig und keine Platte; „pleter“ ist die Mehrzahl.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#platt"/></note>
+        <note type="gloss" target="#er2-119-orig" n="sawbers honikg" resp="#fyndling">„Ein sauberer Honig“: gereinigter Honig. Die verwandten Rezepte sagen genauer, dass er abgeschäumt wird („faym“).</note>
+        <note type="interpretive_choice" target="#er2-119-orig" n="gehal viretäle huner" resp="#fyndling" subtype="philological">Halbierte Hühner. „gehal“ am Zeilenende und „viretäle“ am Anfang der nächsten Zeile sind ein Wort, „gehalbierte“ mit v für b. Die Salzburger Handschrift hat an derselben Stelle „gehalbirtew hunnÿ“, das Regensburger Kochbuch „gehal birt huener“, das Mondseer Kochbuch „halbe huener“; Lexer führt „halbieren“ mit dem Partizip „gehalbieret“.<list type="alternatives"><item>In Viertel geteilte Hühner<note type="rationale">Das „vir-“ erinnert an „viertel“, aber ein Wort „gehal“ gibt es nicht, und keine der verwandten Handschriften spricht von Vierteln.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-119-orig" n="muscat" resp="#fyndling" subtype="lexical">Muskat, also die Muskatnuss. Die Wörterbücher führen „muskat“ als Muskatnuss (BMZ, FWB), und diese Handschrift unterscheidet selbst: Im Rezept für Hühner mit Kalbfleischfüllung stehen „muscat“ und „Muscatplued“ nebeneinander. Klein schneiden lässt sich auch die Nuss.<list type="alternatives"><item>Muskatblüte (Macis)<note type="rationale">So übersetzen die verwandten Rezepte aus Salzburg, Mondsee und Regensburg, weil der Muskat dort mit der Semmel „darunter geschnitten“ wird.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-119-orig" n="das plat (Deckel)" resp="#fyndling" subtype="contextual">Die Übersetzung lässt den Deckel weg, weil die Handschrift ihn nicht nennt. Sie setzt ihn voraus: Das Ei soll „dy pleter“, also beide Fladen, ganz machen, und das Loch wird „durich das plat“ gebrochen, durch den oben liegenden Fladen.<list type="alternatives"><item>Der erste Fladen wird als Deckel aufgelegt<note type="rationale">Das Mondseer Kochbuch sagt es ausdrücklich („leg das ain plat dar vber“); als Arbeitsschritt steht es deshalb in der Zubereitungsnotiz, nicht im Text.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#plat"/></note>
+      </div>
+    </back>
+  </text>
+</TEI>

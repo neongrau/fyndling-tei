@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Magen und Wämplein mit Speck-Semmel-Füllung</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-08">2026-12-08</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-022/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-022</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-022">
+        <head>Magen und Wämplein mit Speck-Semmel-Füllung</head>
+        <div type="original" xml:id="er2-022-orig" xml:lang="de-x-fnhd" corresp="#er2-022-trans">
+          <p>Aber ain guet essenn etc.
+
+Item Nym Spekch Spekch vnd hakch ∴ den chlain vnd semlein prot das sne yd chlain als die wurffell nym aÿr vnd ayr vnd zeslach die garwoll vnd ruer es als durich einander mit guttem gewurcz gewurcz vnd full denn magen vnd das wämpell damit vnd wann es nü geso ten ist So sneyd es zu scheibenn vnd le gs zu dem kröss so wirt es ein gut essen</p>
+        </div>
+        <div type="translation" xml:id="er2-022-trans" xml:lang="de" corresp="#er2-022-orig">
+          <p>Noch ein gutes Gericht und so weiter.</p>
+          <p>Nimm Speck und hacke ihn klein, und Semmelbrot, das schneide so klein wie Würfel. Nimm Eier und verschlage sie sehr gut und rühre alles durcheinander mit gutem Gewürz.</p>
+          <p>Und fülle den Magen und das Wämplein damit. Und wenn es nun gesotten ist, so schneide es in Scheiben und lege es zu dem Gekröse. So wird es ein gutes Gericht.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="bacon" orig="Spekch" commodity="wikidata:Q11106" source="#corema-ingredient-index">Speck</ingredient>
+            </item>
+            <item>
+              <ingredient en="white bread" orig="semlein prot" commodity="wikidata:Q1501889" source="#corema-ingredient-index">Semmelbrot (Weißbrot)</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="aÿr" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Eier</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="gewurcz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz</ingredient>
+            </item>
+            <item>
+              <ingredient en="stomach" orig="magen" commodity="wikidata:Q1029907" source="#fyndling-ingredient-context">Magen</ingredient>
+            </item>
+            <item>
+              <ingredient orig="wämpell">Wämplein (Bauchteil)</ingredient>
+            </item>
+            <item>
+              <ingredient en="offal" orig="kröss" commodity="wikidata:Q157484" source="#corema-ingredient-index">Gekröse (aus dem vorigen Eintrag)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-022-trans" resp="#fyndling">Was ist das? Eine Masse aus gehacktem Speck, gewürfeltem Semmelbrot und gut verschlagenen Eiern, mit Gewürz vermengt, wird in einen Magen und das Wämplein gefüllt, gesotten und in Scheiben geschnitten. Der Eintrag gehört zu einer Folge über das Kalb; die Nachbareinträge nennen das Kalb, dieser selbst nennt kein Tier. Die Scheiben kommen zu dem Gekröse, das der vorige Eintrag gesondert siedet, damit es weiß bleibt.
+
+Magen und Wämplein. wämpell ist eine Verkleinerung von Wampe, Bauch. Welcher Bauchteil gemeint ist, lässt sich nicht sicher sagen. Im Kochbuch des Meisters Hans und im Mondseer Kochbuch werden an derselben Stelle der Kragen, also der Hals, und das Wämplein gefüllt; Wampe und Magen werden dort nach dem Sieden zu Scheiben geschnitten. Diese Handschrift füllt den Magen.
+
+Was der Text offen lässt. Mengen, Gewürz, Verschluss der Hülle, Sud und Siededauer nennt der Text nicht. Bei Meister Hans heißt es bei den Eiern „so viele du willst“. Die rohe Eimasse stockt beim Sieden und hält Speck und Brot zusammen; erst dann lassen sich Scheiben schneiden. Meister Hans legt die Scheiben in eine Schüssel und beim Anrichten das Gekröse obenauf, hier heißt es nur „zu dem Gekröse“.
+
+Praxis. Als heutiger Behelf, nicht aus dem Text: Die gefüllte Hülle zubinden oder zunähen, damit beim Sieden nichts austritt, und so lange sieden, bis die Füllung mit rohem Ei und Speck durchgegart ist. Magen und Wämplein müssen frisch und sauber sein. Die Zubereitungszeit von etwa zweieinhalb Stunden ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#er2-022-orig" n="kröss" resp="#fyndling">Gekröse: Gedärme und Fetteingeweide. Gemeint ist das Gekröse des vorigen Eintrags, das für sich gesotten wird, damit es weiß bleibt.</note>
+        <note type="interpretive_choice" target="#er2-022-orig" n="wämpell" resp="#fyndling" subtype="lexical" cert="unknown">Wämplein, Verkleinerung von Wampe: ein Bauchteil des Tieres, der neben dem Magen als Hülle gefüllt wird. Das Deutsche Wörterbuch führt wampel als Verkleinerung von Wampe, auch als Metzgerwort für Bauchfleisch; Lexer erklärt wambe mit Bauch, Wanst und omasum.<list type="alternatives"><item>Pansen oder Blättermagen<note type="rationale">Lexer glossiert wambe auch mit omasum. Die Parallelen bei Meister Hans und im Mondseer Kochbuch nennen Wampe und Magen aber als zwei verschiedene Teile.</note></item><item>Bauchfell<note type="rationale">So übersetzen die Parallelen bei Meister Hans und im Mondseer Kochbuch das Wort an derselben Stelle; das ist nur aus dem Satz erschlossen, ein Wörterbuch belegt diese Bedeutung nicht.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-022-orig" n="magen" resp="#fyndling" subtype="philological">Magen, wie die Handschrift deutlich schreibt. Auch bei Meister Hans und im Mondseer Kochbuch wird der Magen später zu Scheiben geschnitten.<list type="alternatives"><item>Kragen (Hals), wie Meister Hans und das Mondseer Kochbuch an derselben Stelle füllen<note type="rationale">Möglich, dass eine Vorlage hier 'kragen' hatte. Der Satz dieser Handschrift ist mit 'magen' aber stimmig, und gefüllte Mägen sind ein bekanntes Verfahren.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#magen"/></note>
+      </div>
+    </back>
+  </text>
+</TEI>

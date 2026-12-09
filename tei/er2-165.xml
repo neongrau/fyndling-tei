@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gesülzte Mandeln in drei Farben (zweite Fassung)</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-165/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-165</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-165">
+        <head>Gesülzte Mandeln in drei Farben (zweite Fassung)</head>
+        <div type="original" xml:id="er2-165-orig" xml:lang="de-x-fnhd" corresp="#er2-165-trans">
+          <p>Ges Gesulczt mandell ∴
+
+Wildu machen gesulczt mandell dy dreÿerlaÿ gestalt habent so nym haussenplater dy versewd in waserr schon vnd nym dan di kch mandell milich vnd nym dan petersill vnd hakch den gar chlain vnd Reib in in einen scherbenn chlain vnd nym das drittaill der mandell milich dar vnder vnd zukkers woll ab Das wirt dan ein gute v gruen varib vnd nym dise czwaÿ taill vnd dy sewd in einer phannen vnd zukkers woll ab vnd las es dan siedenn in der phan vnd geus ain taill aber weys auf ain phandel vnd dan der drit taill mach geleich gell vnd geus das auch auf ain phandell vnd las es sten vnd sewd dan dy gruen varib auch in ain phandlein vnd geus dan auff ein pha nnen aber las auch sten das es hert werd alzo hastu der dreyerlay varib grüen weys gell vnd heb es dan vber das fewr vnd pald her wider ab vnd slach es auf ain pankch vnd sneid es dan schachzalatt vnd les es auf dy schussell ain weill weÿs ain weill gell ain weill gruenn pis das dÿ schussell vol wirt vnd gib es dann weg etc.</p>
+        </div>
+        <div type="translation" xml:id="er2-165-trans" xml:lang="de" corresp="#er2-165-orig">
+          <p>Gesülzte Mandeln.</p>
+          <p>Willst du gesülzte Mandeln machen, die dreierlei Gestalt haben, so nimm Hausenblase, die siede in Wasser sauber aus. Und nimm dann dicke Mandelmilch und nimm dann Petersilie und hacke sie sehr klein und reibe sie in einer Reibschale klein. Und nimm das Drittel der Mandelmilch darunter und zuckere es gut ab. Das wird dann eine gute grüne Farbe.</p>
+          <p>Und nimm diese zwei Teile und siede sie in einer Pfanne und zuckere sie gut ab und lass es dann in der Pfanne sieden. Und gieße einen Teil aber weiß auf ein Pfännlein, und den dritten Teil mache gleichmäßig gelb und gieße ihn auch auf ein Pfännlein und lass es stehen. Und siede dann die grüne Farbe auch in einem Pfännlein und gieße sie dann auf eine Pfanne und lass sie aber auch stehen, dass sie hart wird. So hast du die dreierlei Farbe: grün, weiß, gelb.</p>
+          <p>Und halte es dann über das Feuer und bald wieder herab und stürze es auf eine Bank und schneide es dann schachbrettartig. Und lege es auf die Schüssel, einmal weiß, einmal gelb, einmal grün, bis die Schüssel voll wird, und gib es dann hinweg und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="almond milk" orig="di kch mandell milich" commodity="wikidata:Q975953" source="#fyndling-ingredient-name">Mandelmilch, dick</ingredient>
+            </item>
+            <item>
+              <ingredient en="isinglass" orig="haussenplater" commodity="wikidata:Q1255331" source="#corema-ingredient-index">Hausenblase</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="waserr" commodity="wikidata:Q283" source="#corema-ingredient-index">Wasser</ingredient>
+            </item>
+            <item>
+              <ingredient en="parsley" orig="petersill" commodity="wikidata:Q25284" source="#corema-ingredient-index">Petersilie</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="zukkers" commodity="wikidata:Q57656231" source="#corema-ingredient-index">Zucker</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-165-trans" resp="#fyndling">Was ist das? Eine süße Sülze aus dicker Mandelmilch, die mit ausgesottener Hausenblase hart wird, in drei Farben: grün von Petersilie, weiß und gelb. Die Teile werden einzeln in Pfännlein gegossen, nach dem Hartwerden gestürzt, schachbrettartig geschnitten und abwechselnd in eine Schüssel gelegt.
+
+Wann kommt die Hausenblase dazu? Der Text lässt die Hausenblase in Wasser aussieden und geht dann zur Mandelmilch über, ohne zu sagen, wann der Sud hineinkommt. Da alle drei Teile hart werden sollen, gehört er wohl in die ganze Mandelmilch, bevor sie geteilt wird; ebenso denkbar ist, dass er erst in die einzelnen Teile kommt. Der Text entscheidet das nicht.
+
+Grün, weiß und gelb. Für das Grün wird Petersilie sehr klein gehackt und in der Reibschale klein gerieben, dann kommt ein Drittel der Mandelmilch darunter. Die beiden anderen Teile werden in der Pfanne gesotten und gezuckert; einer bleibt weiß, der andere wird gleichmäßig gelb gemacht. Womit, sagt der Text nicht. Das Grün wird danach für sich in einem Pfännlein gesotten und auf eine Pfanne gegossen. Das Ende des Stehens ist ‚das es hert werd‘: die Sülze muss hart genug zum Schneiden sein.
+
+Stürzen und anrichten. Man hält das Gefäß über das Feuer und nimmt es bald wieder herab; so löst sich die Sülze am Rand und lässt sich auf eine Bank stürzen. In der Schüssel liegen die Stücke abwechselnd weiß, gelb und grün, bis sie voll ist.
+
+Gegenüber der ersten Fassung. Die erste Niederschrift in dieser Handschrift (er2-126) hat ‚gar schon‘ beim Aussieden der Hausenblase, schreibt am Schluss zweimal ‚gell‘ statt weiß und gelb und gibt die Speise ‚zu tisch‘. Diese Fassung hat ‚gute grüne Farbe‘, zweimal ‚aber‘, wo die verwandten Fassungen ‚also‘ schreiben, ‚les es auf dy schussell‘ statt ‚legs‘ und endet mit ‚gib es dann weg‘.
+
+Praxis. Statt Hausenblase dient heute meist Blattgelatine nach Packungsangabe; das ist ein heutiger Ersatz. Den Sud gibt man nach heutiger Gewohnheit in die ganze Mandelmilch, bevor man sie teilt. Wie lange die Sülze stehen muss, sagt der Text nicht. Beim Stürzen das Gefäß nur kurz erwärmen, sonst wird die Sülze wieder weich. Die Zubereitungszeit von etwa 90 Minuten ist eine Schätzung, der Text gibt keine Zeit an; die Zeit bis zum Hartwerden kommt dazu.</note>
+        <note type="gloss" target="#er2-165-orig" n="haussenplater" resp="#fyndling">Hausenblase, die getrocknete Schwimmblase des Hausens, einer Störart. Sie löst sich beim Sieden und lässt die Flüssigkeit beim Erkalten stocken.</note>
+        <note type="gloss" target="#er2-165-orig" n="scherbenn" resp="#fyndling">Die Reibschale, ein Küchengefäß, in dem man etwas fein zerreibt.</note>
+        <note type="gloss" target="#er2-165-orig" n="schachzalatt" resp="#fyndling">Schachbrettartig, nach schachzabel, dem Schachbrett: in Felder geschnitten wie ein Schachbrett.</note>
+        <note type="interpretive_choice" target="#er2-165-orig" n="nym dan di kch mandell milich" resp="#fyndling" subtype="philological">‚di kch‘ als ein Wort ‚dikch‘ = dick gelesen: ‚nimm dann dicke Mandelmilch‘. Das Wort ist über den Zeilenwechsel getrennt, ‚di‘ steht am Ende der Zeile, ‚kch‘ am Anfang der nächsten. Die erste Fassung derselben Handschrift schreibt ‚dikch mandell milich‘ (er2-126), das Salzburger Kochbuch ‚dick mandel milch‘ (sb2-024), ebenso das Regensburger Kochbuch (m5919-057).<list type="alternatives"><item>‚kch‘ als Kürzel für ‚gekocht‘ oder ‚kalt‘<note type="rationale">Kein Beleg; alle verwandten Fassungen haben an dieser Stelle ‚dick‘.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-165-orig" n="aber weys / aber las auch sten" resp="#fyndling" subtype="lexical">‚aber‘ wörtlich belassen, im alten Sinn ‚wiederum, hingegen‘: ‚gieße einen Teil aber weiß‘, also im Gegensatz zum grünen Teil weiß, und ‚lass sie aber auch stehen‘ wie die anderen. Die verwandten Fassungen haben an beiden Stellen ‚also‘ (‚ain tail also weys‘, m5919-057; ‚ainen tail al= so weissen‘, sb2-024), der Sinn bleibt derselbe.<list type="alternatives"><item>‚also‘ = so, wie es ist<note type="rationale">So die verwandten Fassungen; die Handschrift schreibt hier aber zweimal ‚ab‘ mit er-Kürzung.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-165-orig" n="les es auf dy schussell" resp="#fyndling" subtype="lexical">‚lege es auf die Schüssel‘: ‚lesen‘ heißt hier Stück für Stück auflegen, so dass die Schüssel nach und nach voll wird (frühneuhochdeutsch auch ‚einen Behälter auflesend füllen‘). Die verwandten Fassungen schreiben an dieser Stelle ‚leg‘.<list type="alternatives"><item>Verschreibung für ‚leg‘<note type="rationale">Möglich; der Sinn ist derselbe.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

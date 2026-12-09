@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gehackte Leber im Netz mit Weinsauce</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-08">2026-12-08</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-023/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-023</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-023">
+        <head>Gehackte Leber im Netz mit Weinsauce</head>
+        <div type="original" xml:id="er2-023-orig" xml:lang="de-x-fnhd" corresp="#er2-023-trans">
+          <p>Item ain essen von ainer leber etc.
+
+Item Nym die leber vnd hakch sy also rahe vnd hakch einen pekch chlain vnd vnd sneyd ein semlein prot wurflat wurflat vnd slachs x ayr daru nder vnd mach es ab mit guttem gewurcz Nym Smalcz in ein phan phannen vnd tue es als mit sampt sampt darein vnd rurs rurs auf mit dem fewer das es nicht an p rinne vnd wann es nü hert ist wordenn vnd slachs auf das necz necz vnd prat es mit speilenn sp eylenn auf ainen rost wann es nu gepratenn ist so sneyd es zu scheibenn vnd was prosenn da uon komen Die reib vnd slach sy durich ein tuch vnd mach es ab mit guttem wein vnd ge wurcz vnd gewss auf die leber leber etc.</p>
+        </div>
+        <div type="translation" xml:id="er2-023-trans" xml:lang="de" corresp="#er2-023-orig">
+          <p>Ein Gericht von einer Leber und so weiter.</p>
+          <p>Nimm die Leber und hack sie roh, und hack einen Speck klein, und schneide ein Semmelbrot würfelig und schlag zehn Eier darunter und schmeck es mit gutem Gewürz ab. Nimm Schmalz in eine Pfanne und gib es alles miteinander hinein und rühr es auf dem Feuer, damit es nicht anbrennt. Und wenn es nun fest geworden ist, so schlag es auf das Netz und brat es mit Speilen auf einem Rost.</p>
+          <p>Wenn es nun gebraten ist, so schneide es in Scheiben, und was an Brosamen davon abfällt, die reib und schlag sie durch ein Tuch und schmeck es mit gutem Wein und Gewürz ab und gieß es auf die Leber und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="liver" orig="leber" commodity="wikidata:Q1470283" source="#fyndling-ingredient-context">Leber</ingredient>
+            </item>
+            <item>
+              <ingredient en="bacon" orig="einen pekch" commodity="wikidata:Q11106" source="#fyndling-ingredient-registry">Speck</ingredient>
+            </item>
+            <item><ingredient en="white bread" orig="ein semlein prot" commodity="wikidata:Q1501889" source="#corema-ingredient-index">Semmelbrot</ingredient> - 1 Stück</item>
+            <item><ingredient en="chicken egg" orig="x ayr" commodity="wikidata:Q15260613" source="#corema-ingredient-index">Eier</ingredient> - 10</item>
+            <item>
+              <ingredient en="spice" orig="guttem gewurcz" commodity="wikidata:Q42527" source="#fyndling-ingredient-name">Gewürz</ingredient>
+            </item>
+            <item>
+              <ingredient en="animal fat" orig="Smalcz" commodity="wikidata:Q1423543" source="#fyndling-ingredient-context">Schmalz</ingredient>
+            </item>
+            <item>
+              <ingredient en="caul fat" orig="necz" commodity="wikidata:Q662490" source="#corema-ingredient-index">Fettnetz</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="guttem wein" commodity="wikidata:Q282" source="#fyndling-ingredient-registry">Wein</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-023-trans" resp="#fyndling">Was ist das? Ein Leberbraten aus einer Hackmasse: Rohe Leber, klein gehackter Speck, gewürfeltes Semmelbrot, zehn Eier und Gewürz werden in Schmalz in der Pfanne unter Rühren fest gemacht, dann im Fettnetz auf dem Rost gebraten, in Scheiben geschnitten und mit einer Sauce aus den abgefallenen Bröseln, Wein und Gewürz übergossen. Welches Tier die Leber gibt, sagt der Text nicht; bei Meister Hans und im Mondseer Kochbuch steht dasselbe Gericht als Teil einer Kalbsfolge und heißt dort „die leber von dem kalb“.
+
+Erst die Pfanne, dann das Netz. Das Rühren in der Pfanne lässt die Eier stocken; der Text nennt als Zeichen für das Ende nur, dass die Masse „hart“, also fest geworden ist. Erst dann kommt sie auf das Netz. Wie sie dort eingehüllt wird, sagt er nicht. Meister Hans ist hier ausführlicher: Er legt das Netz zuvor auf die Anrichte und schlägt die feste Masse darauf „zue samen“, also in das Netz ein.
+
+Die Speilen. Ein Speil ist ein zugespitztes Holzstäbchen, wie man es zum Zustecken von Würsten und gefüllten Braten verwendet. Wozu es hier dient, bleibt offen. Andere Handschriften stecken das Netz um eine gefüllte Kalbsleber mit kleinen Speilen zu, das Mondseer Kochbuch heftet das Netz zu, „damit es nicht herausfällt“. Meister Hans und die Mondseer Kalbsfolge legen dagegen zwei oder drei Hölzer auf den Braten und wenden ihn damit, damit er nicht bricht.
+
+Die Sauce. Was beim Aufschneiden an Brosamen abfällt, wird gerieben und mit Wein und Gewürz durch ein Tuch geschlagen. Das gibt nur wenig Sauce; mehr Flüssigkeit nennt der Text nicht. Dass sie auf die Leber gegossen wird, steht nur in dieser Fassung.
+
+Praxis. Leber roh und Speck klein hacken, Semmel würfeln, mit den zehn Eiern und Gewürz verrühren. In heißem Schmalz in der Pfanne unter Rühren stocken lassen, bis die Masse fest ist. Auf ein ausgebreitetes Fettnetz geben, einschlagen und mit Holzspeilen zustecken (heute gehen auch Zahnstocher aus Holz), auf dem Rost über Glut von beiden Seiten braten. Leber und Eier müssen durchgegart sein; die rohe Leber bis zur Verarbeitung kühl halten. In Scheiben schneiden, die Brösel mit Wein und Gewürz durch ein Tuch streichen und darübergießen. Die Zubereitungszeit von etwa 75 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#er2-023-orig" n="necz" resp="#fyndling">Das Netz ist das Fettnetz, ein dünnes, von Fettadern durchzogenes Bauchfell. Es hält die Masse beim Braten zusammen. Von welchem Tier es stammt, sagt der Text nicht.</note>
+        <note type="gloss" target="#er2-023-orig" n="prosenn" resp="#fyndling">Brosamen, also Brösel und Krumen. Gemeint ist, was beim Aufschneiden des Bratens abfällt.</note>
+        <note type="interpretive_choice" target="#er2-023-orig" n="pekch" resp="#fyndling" subtype="philological">Speck. Dem Wort fehlt das anlautende s: Die Parallelfassungen haben an derselben Stelle „ainen speck“ (Meister Hans) und „ain spechk“ (Mondseer Kochbuch), und der vorangehende Eintrag dieser Handschrift schreibt „Spekch“.<list type="alternatives"><item>Bache, also Speckseite<note type="rationale">Das Wort für die Speckseite des Schweins kann auch für den Speck selbst stehen (Frühneuhochdeutsches Wörterbuch, Lexer). Die Bedeutung bliebe dieselbe; die Schreibung mit e spricht eher für ein verschriebenes „spekch“.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-023-orig" n="speilenn" resp="#fyndling" subtype="contextual">Speilen sind zugespitzte Holzstäbchen (Schmeller, Grimm: Speil, Splitter, Holzstift; heute noch für den Zipfel der Wurst). Hier stecken sie wohl das Netz um die Masse zu, wie bei der gefüllten Kalbsleber anderer Handschriften („verspeil das wol mit klain speyl“) und im Mondseer Kochbuch („vber spell da mit es nit her auß vall“).<list type="alternatives"><item>Hölzer zum Wenden auf dem Rost<note type="rationale">Meister Hans legt an dieser Stelle „zwaj hollczer oder drew“ auf den Braten und wendet ihn damit, damit er nicht bricht; die Mondseer Kalbsfolge ebenso. Der Text hier sagt nur „mit speilenn“ und lässt die Funktion offen.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-023-orig" n="leber" resp="#fyndling" subtype="contextual">Kalbsleber. Der Text nennt kein Tier; die Parallelfassungen bei Meister Hans und im Mondseer Kochbuch stehen in einer Folge über die Verwertung eines Kalbes und sagen „die leber von dem kalb“.<list type="alternatives"><item>Leber eines anderen Tieres<note type="rationale">Ohne die Parallelen bliebe die Tierart offen; Speck, Schmalz und Netz sagen darüber nichts.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

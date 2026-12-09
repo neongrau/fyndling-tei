@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Abenteuerliches Essen: Huhn im Glas und aus einem Aal zwei</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-08">2026-12-08</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-117/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-117</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-117">
+        <head>Abenteuerliches Essen: Huhn im Glas und aus einem Aal zwei</head>
+        <div type="original" xml:id="er2-117-orig" xml:lang="de-x-fnhd" corresp="#er2-117-trans">
+          <p>Item ain abentürlachs essen ∴
+
+Wildw machen ein gancz hüen in ein ch reglats glas So prue das hüen schonn vnd las Im dye häwt pey dem hals vnd vnder greyfs schon zwischenn h awt vnd fleisch vnd zeuch Im dye hawt ab also gancz vncz an dye fues vnd sneid dy fues in wendig ab das sÿ dannach an der hawt peleibenn vnd mach ein chlains stumphacz ho lczell vnd plas dy haut wo sy dann zw prochenn sey Da machs zue vnd nyns dan vnd stos aneen fues ainen fues in das glas vnd den anderen darnach vnd nym dan das st umphat holczell vnd stos der ha ut dan ye ein winczigs hin In w enn du dan dy hawt hin In gest est vncz an den hals so wehallt den hals hin vor vnd vber sturcz dy hawt vber das glas vnd pints mit a inem vadenn zw vnd nym das huen vnd wirfs auf ain fleisch vnd las sye denn vnd wan es gesotenn ist So hak ch das prät chlain vnd nym dar zue ayr salua vnd petersill vnd gewurcz es woll ab vnd plas in das glas so tuet sich das huen auf das huen auf So tue dy füll dar in vnd wann dy hawt voll ist so vermachs woll vnd das dy hawt nicht hin ein vall vnd das auch chain wasser dar ein schöm vnd tues in einen hauen vnd gews wasser dar an vnd hakch vnd hakch es zw vnd las siedenn so wirt es sich strekchen in dem glas das man sicht sein fues vnd seinen ganczen potig flugell vnd hals ∴ vnd gibs hin zue tisch fur ain gut essen Item wildw machen aus ainer all czwen So zeuch dem all dy hawt ab vnd mach ein guete full von ayren vnd stupp es woll vnd cher dy hawt wider an d as recht und tue dy full dar ein v nd stos das haupt auch in de full vnd tue es an das nicht abvall vnd nym dan den all vnd sewd In in wasser vnd wein und stupp es woll ab vnd nym dan dy äll in der hawt vnd prat den schon auf ainem röst vnd peträff in mit putteren vnd wan er gepraten ist so leg in auff a in schussell vnd leg den gesoten all dar zue vnd gib sew payd hin d ein herren der mag woll sprechen von wan chumpt der ain all etc.</p>
+        </div>
+        <div type="translation" xml:id="er2-117-trans" xml:lang="de" corresp="#er2-117-orig">
+          <p>Ein abenteuerliches Essen. Willst du ein ganzes Huhn in ein Glas mit Hals machen, so brühe das Huhn sauber ab und lass ihm die Haut am Hals. Greife es sauber unter, zwischen Haut und Fleisch, und zieh ihm die Haut ganz ab bis an die Füße. Schneide die Füße innen ab, sodass sie danach an der Haut bleiben.</p>
+          <p>Mach ein kleines, stumpfes Hölzchen und blase die Haut. Wo sie dann zerrissen ist, da mach sie zu. Dann nimm sie und stoße einen Fuß in das Glas und danach den anderen. Nimm dann das stumpfe Hölzchen und stoße von der Haut immer ein winziges Stück hinein. Wenn du die Haut bis an den Hals hineingestoßen hast, so behalte den Hals vorn draußen, stülpe die Haut über das Glas und binde sie mit einem Faden zu.</p>
+          <p>Nimm das Huhn, wirf es zu einem Stück Fleisch und lass es sieden. Wenn es gesotten ist, so hacke das Fleisch klein, nimm Eier, Salbei und Petersilie dazu und würze es gut ab. Blase in das Glas, so tut sich das Huhn auf. Dann gib die Füllung hinein. Wenn die Haut voll ist, so verschließe sie gut, damit die Haut nicht hineinfällt und auch kein Wasser hineinkommt.</p>
+          <p>Tu es in einen Topf, gieß Wasser daran, decke es zu und lass es sieden. So wird es sich in dem Glas strecken, dass man seine Füße und seinen ganzen Rumpf, die Flügel und den Hals sieht. Und gib es zu Tisch als ein gutes Essen.</p>
+          <p>Aus einem Aal zwei. Willst du aus einem Aal zwei machen, so zieh dem Aal die Haut ab und mach eine gute Füllung aus Eiern und bestäube sie gut. Kehre die Haut wieder auf die rechte Seite und gib die Füllung hinein. Stoße den Kopf auch in die Füllung und setze ihn so an, dass er nicht abfällt.</p>
+          <p>Nimm dann den Aal, siede ihn in Wasser und Wein und bestäube es gut. Nimm dann den Aal in der Haut, brate ihn sauber auf einem Rost und beträufle ihn mit Butter. Wenn er gebraten ist, so lege ihn auf eine Schüssel, lege den gesottenen Aal dazu und gib sie beide deinem Herrn. Der mag wohl sagen: „Woher kommt der eine Aal?“ Und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item><ingredient en="chicken" orig="ein gancz hüen" commodity="wikidata:Q864693" source="#corema-ingredient-index">Huhn, ganz</ingredient> - 1</item>
+            <item>
+              <ingredient en="meat" orig="ain fleisch" commodity="wikidata:Q10990" source="#fyndling-ingredient-context">Fleisch zum Mitsieden</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="ayr" commodity="wikidata:Q15260613" source="#corema-ingredient-index">Eier</ingredient>
+            </item>
+            <item>
+              <ingredient en="common sage" orig="salua" commodity="wikidata:Q1111359" source="#corema-ingredient-index">Salbei</ingredient>
+            </item>
+            <item>
+              <ingredient en="parsley" orig="petersill" commodity="wikidata:Q25284" source="#corema-ingredient-index">Petersilie</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="gewurcz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="wasser" commodity="wikidata:Q283" source="#corema-ingredient-index">Wasser</ingredient>
+            </item>
+            <item><ingredient en="eel" orig="ainer all" commodity="wikidata:Q79213588" source="#fyndling-ingredient-registry">Aal</ingredient> - 1</item>
+            <item>
+              <ingredient en="chicken egg" orig="ayren" commodity="wikidata:Q15260613" source="#corema-ingredient-index">Eier für die Aalfüllung</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="stupp" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürzpulver</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="butter" orig="putteren" commodity="wikidata:Q34172" source="#corema-ingredient-index">Butter</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-117-trans" resp="#fyndling">Was ist das? Ein Doppeleintrag: ein Kunststück mit einem Huhn im Glas und ein Scherzgericht mit einem Aal. Die rote Überschrift steht nur über dem ersten Stück, vor dem Aal ist die Zeile für die Überschrift leer geblieben.
+
+Was wird hier gemacht? Vom abgebrühten Huhn wird die Haut im Ganzen abgezogen, die Füße bleiben daran. Die Haut wird aufgeblasen, Löcher werden zugemacht, dann wird sie Füße voran mit einem stumpfen Hölzchen durch den Hals in das Glas gestoßen. Der Hals des Huhns bleibt draußen, die Haut wird über den Glasrand gestülpt und festgebunden. Das Huhn selbst siedet mit einem Stück Fleisch, sein Fleisch wird gehackt und mit Eiern, Salbei, Petersilie und Gewürz zur Füllung. Durch Blasen öffnet sich die Haut im Glas, sie wird gefüllt und verschlossen, und das Glas siedet im zugedeckten Topf mit Wasser.
+
+Funktioniert das? Die Füllung dehnt die Haut, und die Eier stocken beim Sieden, sodass im Glas die Gestalt eines Huhns mit Füßen, Flügeln und Hals erscheint. Wie das Huhn bei Tisch aus dem Glas kommt, sagt der Text nicht. Die Salzburger und die Mondseer Fassung hacken nur Eier und Kräuter; hier kommt ausdrücklich das gesottene Hühnerfleisch dazu, wie bei Meister Hans.
+
+Aus einem Aal zwei. Die Haut des Aals wird abgezogen, auf die rechte Seite gekehrt, mit einer gewürzten Eiermasse gefüllt und mit dem Kopf versehen, dann auf dem Rost gebraten und mit Butter beträufelt. Der gehäutete Aal siedet in Wasser und Wein. Auf der Schüssel liegen so zwei Aale, die Pointe ist die Frage des Herrn. Wo hier ‚tue es an‘ steht, haben die Salzburger Handschrift ‚nae es‘ und das Mondseer Kochbuch ‚na es an‘: Der Kopf wird dort angenäht. Die Salzburger Handschrift füllt die Haut, bevor sie gekehrt wird, hier wird zuerst gekehrt und dann gefüllt.</note>
+        <note type="gloss" target="#er2-117-orig" n="chreglats glas" resp="#fyndling">Glas mit Hals. Kragen heißt bei Gefäßen der Hals, ‚chreglats‘ ist ein Eigenschaftswort dazu, etwa ‚mit einem Kragen versehen‘. Die Salzburger Handschrift schreibt ‚chragllatz glas‘, das Mondseer Kochbuch ‚chraclas clas‘, das Regensburger Cgm 5919 ‚kutraf glas‘.</note>
+        <note type="gloss" target="#er2-117-orig" n="prät" resp="#fyndling">Hier das Fleisch des gesottenen Huhns, nicht rohes Brät.</note>
+        <note type="gloss" target="#er2-117-orig" n="stupp" resp="#fyndling">Von stuppen, mit feinem Pulver bestäuben, in der Küche meist mit Gewürzpulver. Welche Gewürze gemeint sind, sagt der Text nicht, weder für die Füllung noch für den gesottenen Aal.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#stupp"/></note>
+        <note type="gloss" target="#er2-117-orig" n="potig" resp="#fyndling">Rumpf, Leib (mittelhochdeutsch botech). Füße, Flügel und Hals werden einzeln genannt, der ‚ganze potig‘ ist der Körper dazwischen.</note>
+        <note type="interpretive_choice" target="#er2-117-orig" n="hakch vnd hakch es zw" resp="#fyndling" subtype="philological">‚decke es zu‘. Die Handschrift schreibt ‚hakch es zw‘; am Ende der Zeile davor steht dasselbe Wort schon einmal, der Schreiber hat es über den Zeilenwechsel doppelt geschrieben. Die verwandten Fassungen haben hier einheitlich ‚deck es zu‘ (‚deck es czw‘ in der Salzburger Handschrift, ‚teck es dan czw‘ im Mondseer Kochbuch, ‚tecke es zu‘ im Regensburger Cgm 5919), und dieselbe Handschrift schreibt in ihrer zweiten Fassung des Huhns im Glas ‚dekch es zue‘.<list type="alternatives"><item>Wörtlich ‚hacke es zu‘<note type="rationale">Die Wörterbücher kennen zuhacken nur als grob zurechthauen oder mit der Hacke zuhäufeln (Grimm, Campe, Pfälzisches und Rheinisches Wörterbuch), nicht als verschließen. Wahrscheinlich ist ‚hakch‘ aus dem ‚hak ch das prät‘ wenige Zeilen vorher in die Feder geraten.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-117-orig" n="wirfs auf ain fleisch vnd las sye denn" resp="#fyndling" subtype="contextual">‚wirf es zu einem Stück Fleisch und lass es sieden‘: Das abgezogene Huhn siedet zusammen mit einem Stück Fleisch. ‚auf ein fleisch‘ steht so auch in der Salzburger Handschrift und im Mondseer Kochbuch.<list type="alternatives"><item>‚in eine Fleischbrühe‘, wie im Regensburger Cgm 5919 (‚wirf es In ain fleysch prue‘)<note type="rationale">Ergibt im Topf fast dasselbe, die Handschrift hat hier aber kein Wort für Brühe.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

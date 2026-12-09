@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Riesenei aus dreißig oder vierzig Eiern</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-08">2026-12-08</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-116/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-116</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-116">
+        <head>Riesenei aus dreißig oder vierzig Eiern</head>
+        <div type="original" xml:id="er2-116-orig" xml:lang="de-x-fnhd" corresp="#er2-116-trans">
+          <p>Item ain gut aÿ mach also ∴
+
+Item wildw machen von xxx oder virczig ayrenn zw ainem ay So nym czwo saw plater vnd das dye aine chlainer sey wen dy ander vnd wasch sy gar schon Innen aus mit wasser v nd nym dan dy ayr vnd schaid sy gar schon von ein ander das weys wesunder vnd dye tutter besunder vnd nym dan dy chlainen plater vnd rür Den tutter Durich ein ander vnd g gews in dye plater plater das sy voll werd von den tutteren vnd ∴ vnd verpint sy dan schon mit einem va dem vnd wirfs wirfs in ein hauenn vnd las woll syedenn vncz das sy h ert wirt vnd schell die plater ab d en den tutteren vnd nym dan j dise plater plater vnd schneid ein loch dar In als gros das der tutter dar a us mag gen vnd nee dye plater sch on wider czue vnd chlokh das we ys dan auch durich ein ander vnd n ym einen trachter vnd secz in oben In das loch vnd gews das weys dar auf denn tutter hin ein also das d ye plater voll werd vnd pints dar mit ainem vadem zue vnd legs in denn hauen so sawd das weys vmb den tutter vnd wirt ain aÿ vnd gi bs hin vnd ainen esseich dar czue etc.</p>
+        </div>
+        <div type="translation" xml:id="er2-116-trans" xml:lang="de" corresp="#er2-116-orig">
+          <p>Ein gutes Ei mach so.</p>
+          <p>Willst du aus dreißig oder vierzig Eiern ein Ei machen, so nimm zwei Saublasen, und die eine soll kleiner sein als die andere, und wasche sie innen ganz sauber mit Wasser aus. Und nimm dann die Eier und scheide sie ganz sauber voneinander, das Weiße für sich und die Dotter für sich.</p>
+          <p>Und nimm dann die kleine Blase und rühre den Dotter durcheinander und gieße ihn in die Blase, sodass sie von den Dottern voll wird. Und binde sie dann sauber mit einem Faden zu und wirf sie in einen Topf und lass sie gut sieden, bis sie hart wird. Und schäle die Blase von den Dottern ab.</p>
+          <p>Und nimm dann die andere Blase und schneide ein Loch hinein, so groß, dass der Dotter hindurchgehen kann, und nähe die Blase sauber wieder zu. Und schlage das Weiße dann auch durcheinander und nimm einen Trichter und setze ihn oben in das Loch und gieße das Weiße hinein auf den Dotter, sodass die Blase voll wird. Und binde sie mit einem Faden zu und lege sie in den Topf. So siedet das Weiße um den Dotter, und es wird ein Ei. Und gib es hin und einen Essig dazu, und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="xxx oder virczig ayrenn">Eier, dreißig oder vierzig</ingredient>
+            </item>
+            <item>
+              <ingredient en="vinegar" orig="esseich" commodity="wikidata:Q41354" source="#corema-ingredient-index">Essig</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-116-trans" resp="#fyndling">Was wird hier gemacht? Aus dreißig oder vierzig Eiern entsteht ein einziges großes Ei. Die verrührten Dotter sieden in der kleineren Saublase, bis sie hart sind; dann wird die Blase abgeschält. In die andere Blase kommt ein Loch, so groß wie der Dotter, sie wird wieder zugenäht, und durch einen Trichter im Loch fließt das geschlagene Weiße auf den Dotter, bis die Blase voll ist. Zugebunden siedet sie im Topf. Dass die Dotterkugel durch das Loch in die große Blase gelegt wird, sagt der Text nicht ausdrücklich; die Salzburger Handschrift hat hier „vnd den schewb dan hin ein“ und näht die Blase nur so weit zu, „daz ein trachtir mog gesteken“.
+
+Funktioniert das? Im Grundsatz ja: Dotter und Weißes werden beim Sieden fest, und die Blase hält die Masse in Form. Ein Zeichen für das Ende nennt der Text nur beim Dotter, er soll hart sein. Wie lange das ganze Ei siedet und ob die Dotterkugel in der Mitte bleibt, sagt er nicht.</note>
+        <note type="gloss" target="#er2-116-orig" n="saw plater" resp="#fyndling">Saublasen, die Harnblasen des Schweins. Sie sind hier die Hülle, in der zuerst der Dotter und dann das ganze Ei siedet.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#plater"/></note>
+        <note type="gloss" target="#er2-116-orig" n="chlokh" resp="#fyndling">Zu mittelhochdeutsch klocken, klopfen, schlagen: Das Weiße wird durcheinandergeschlagen. Die verwandten Fassungen schreiben an dieser Stelle „klopff“ oder „klop“.</note>
+        <note type="interpretive_choice" target="#er2-116-orig" n="gews das weys dar auf denn tutter hin ein" resp="#fyndling" subtype="contextual">Das Weiße wird durch den Trichter auf den Dotter gegossen, der also schon in der großen Blase liegt. Meister Hans schreibt „geuss das weiss oben auf das totter hinein“, die Salzburger Handschrift „hin ein auf den gesoten tutter“.<list type="alternatives"><item>„gieße das Weiße hinein, darauf den Dotter“: erst das Weiße, dann der Dotter durch den Trichter<note type="rationale">Die hart gesottene Dotterkugel ist so groß wie das Loch und geht nicht durch einen Trichter; alle verwandten Fassungen gießen das Weiße auf den Dotter.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#tutter"/></note>
+        <note type="interpretive_choice" target="#er2-116-orig" n="j dise plater" resp="#fyndling" subtype="contextual">Gemeint ist die zweite, größere Blase: In sie wird das Loch für den Dotter geschnitten, und sie wird mit dem Weißen voll. Die Salzburger Handschrift hat an dieser Stelle „nym den di grosse platter“. Das einzelne „j“ vor „dise“ ergibt kein Wort und bleibt unübersetzt.<list type="alternatives"><item>„diese Blase“: die eben vom Dotter abgeschälte kleine Blase<note type="rationale">Die kleine Blase war vom Dotter voll; ein Loch so groß wie der Dotter und die Füllung mit dem Weißen passen nur zur größeren.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#plater"/></note>
+        <note type="interpretive_choice" target="#er2-116-orig" n="dar aus mag gen" resp="#fyndling" subtype="philological">„so groß, dass der Dotter hindurchgehen kann“: Die Handschrift schreibt „dar aus“, heraus. Der Satz bestimmt die Größe des Lochs, durch das die Dotterkugel in die große Blase kommt; das Mondseer Kochbuch hat an derselben Stelle „dar In mug“.<list type="alternatives"><item>wörtlich „dass der Dotter herausgehen kann“<note type="rationale">Ein Herausnehmen des Dotters aus der großen Blase kommt im Ablauf nicht vor.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

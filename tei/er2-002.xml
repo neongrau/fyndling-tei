@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hühner mit Kalbfleischfüllung und Eiersauce</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-08">2026-12-08</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-002/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-002</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-002">
+        <head>Hühner mit Kalbfleischfüllung und Eiersauce</head>
+        <div type="original" xml:id="er2-002-orig" xml:lang="de-x-fnhd" corresp="#er2-002-trans">
+          <p>Item ain gut essen von kalbfleisch
+
+Item hakch grüns kalpfleich oder Swein neins das nicht zue vaizst sey vnd vnd hakch das chlain woll gewurczt vnd full hunner damit vnd hakch auch ayer darunder vnd wann die huner gesoten sind So nÿm vir herte aÿr vnd die h akch vnd treib sy durich ein tuech mit wein vnd nÿm darczue die Suppenn uon den hunern vnd gewurcz es wol mit pa reis kornnlein zymorinten langen pheffer In gwer muscat Muscatplued mit chlainen cardann vnd Saffrann etc.</p>
+        </div>
+        <div type="translation" xml:id="er2-002-trans" xml:lang="de" corresp="#er2-002-orig">
+          <p>Hacke frisches Kalbfleisch oder Schweinefleisch, das nicht zu fett ist, und hacke es klein, gut gewürzt, und fülle Hühner damit, und hacke auch Eier darunter.</p>
+          <p>Und wenn die Hühner gesotten sind, so nimm vier harte Eier und hacke sie und treib sie mit Wein durch ein Tuch. Und nimm dazu die Brühe von den Hühnern und würze es gut mit Paradieskörnern, Zimtrinde, langem Pfeffer, Ingwer, Muskat, Muskatblüte, mit kleinem Kardamom und Safran und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="chicken" orig="huner" commodity="wikidata:Q864693" source="#corema-ingredient-index">Hühner</ingredient>
+            </item>
+            <item>
+              <ingredient en="veal" orig="grüns kalpfleich" commodity="wikidata:Q957434" source="#fyndling-ingredient-context">Kalbfleisch, frisch, nicht zu fett</ingredient>
+            </item>
+            <item>
+              <ingredient orig="woll gewurczt">Gewürz für die Füllung, nicht näher bestimmt</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="ayer" commodity="wikidata:Q15260613" source="#corema-ingredient-index">Eier für die Füllung</ingredient>
+            </item>
+            <item><ingredient orig="vir herte aÿr">Eier, hart</ingredient> - 4</item>
+            <item>
+              <ingredient en="wine" orig="wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken stock" orig="die Suppenn uon den hunern" commodity="wikidata:Q96362076" source="#fyndling-ingredient-context">Brühe von den Hühnern</ingredient>
+            </item>
+            <item>
+              <ingredient en="grain of paradise" orig="pa reis kornnlein" commodity="wikidata:Q1503476" source="#fyndling-ingredient-registry">Paradieskörner</ingredient>
+            </item>
+            <item>
+              <ingredient en="cinnamon" orig="zymorinten" commodity="wikidata:Q28165" source="#corema-ingredient-index">Zimtrinde</ingredient>
+            </item>
+            <item>
+              <ingredient en="long pepper" orig="langen pheffer" commodity="wikidata:Q685336" source="#corema-ingredient-index">Langer Pfeffer</ingredient>
+            </item>
+            <item>
+              <ingredient en="ginger" orig="In gwer" commodity="wikidata:Q15046077" source="#fyndling-ingredient-registry">Ingwer</ingredient>
+            </item>
+            <item>
+              <ingredient en="nutmeg" orig="muscat" commodity="wikidata:Q83165" source="#corema-ingredient-index">Muskatnuss</ingredient>
+            </item>
+            <item>
+              <ingredient en="mace" orig="Muscatplued" commodity="wikidata:Q1882876" source="#corema-ingredient-index">Muskatblüte</ingredient>
+            </item>
+            <item>
+              <ingredient en="cardamom" orig="chlainen cardann" commodity="wikidata:Q14625808" source="#fyndling-ingredient-name">Kardamom</ingredient>
+            </item>
+            <item>
+              <ingredient en="saffron" orig="Saffrann" commodity="wikidata:Q25434" source="#corema-ingredient-index">Safran</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-002-trans" resp="#fyndling">Was ist das? Gefüllte, gesottene Hühner mit einer Sauce aus harten Eiern, Wein, Hühnerbrühe und einer langen Gewürzreihe. Die Füllung ist gehacktes Kalb- oder Schweinefleisch, nicht zu fett, gewürzt und mit gehackten Eiern vermengt.
+
+Die Füllung. Der Text sagt nur, dass Eier daruntergehackt werden. Ob rohe oder harte Eier gemeint sind, bleibt offen; das Verb hacken spricht eher für harte Eier, rohe Eier würden die Masse binden. Welche Gewürze in die Füllung kommen, sagt der Text nicht.
+
+Die Sauce. Die vier harten Eier werden gehackt und mit Wein durch ein Tuch gestrichen, das ergibt eine glatte, sämige Bindung. Dazu kommt die Brühe, in der die Hühner gesotten wurden, und das Gewürz. Wie Sauce und Hühner zusammenkommen, sagt der Text nicht; die Parallelfassung bei Meister Hans spricht nur von einer Sauce dazu. Heute liegt es nahe, die Sauce über die angerichteten Hühner zu geben.
+
+Parallelüberlieferung. Bei Meister Hans steht dieselbe Vorschrift mit mehr Einzelheiten: Den Hühnern werden die Füße abgeschlagen, für jede Henne rechnet man vier Eier, die Eier werden hart gesotten, klein gestoßen und ohne Wein durch ein Tuch gerieben, und die Gewürzreihe nennt Zimtblüte statt Zimtrinde, dazu Feldkümmel, Nelken und Koriander statt Kardamom. Die Eier in der Füllung und den Wein hat nur diese Fassung.
+
+Praxis. Fleisch mit dem Messer fein hacken, würzen, gehackte Eier untermengen, die Hühner füllen und sieden, bis Huhn und Füllung durchgegart sind; die Öffnung zuzustecken ist ein heutiger Behelf, der Text sagt dazu nichts. Die Gewürze sparsam dosieren und abschmecken, der Text nennt keine Mengen. Die Zubereitungszeit von etwa zweieinhalb Stunden ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#er2-002-orig" n="grüns kalpfleich" resp="#fyndling">Grün heißt hier frisch, roh: frisches Kalbfleisch, nicht die Farbe.</note>
+        <note type="gloss" target="#er2-002-orig" n="Swein neins" resp="#fyndling">Schweinern, also Schweinefleisch; der Text lässt die Wahl zwischen Kalb und Schwein.</note>
+        <note type="gloss" target="#er2-002-orig" n="pa reis kornnlein" resp="#fyndling">Paradieskörner, die scharfen Samen einer Pflanze aus der Familie der Ingwergewächse, ein pfefferartiges Gewürz.</note>
+        <note type="gloss" target="#er2-002-orig" n="langen pheffer" resp="#fyndling">Langer Pfeffer, die ährenförmigen Fruchtstände einer Pfefferart, süßlicher und wärmer als schwarzer Pfeffer.</note>
+        <note type="interpretive_choice" target="#er2-002-orig" n="hakch auch ayer darunder" resp="#fyndling" subtype="contextual">Wörtlich übersetzt: Eier werden unter die Fleischmasse gehackt. Hacken spricht für hart gesottene Eier, wie sie im selben Text für die Sauce genannt werden.<list type="alternatives"><item>Rohe Eier als Bindung der Füllung<note type="rationale">Rohe Eier binden eine Hackfüllung, lassen sich aber nicht hacken; der Text sagt nicht, welche Eier gemeint sind. Bei Meister Hans fehlt der Satz.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-002-orig" n="zymorinten" resp="#fyndling" subtype="lexical">Zimtrinde, also Zimt (mittelhochdeutsch zimetrinde).<list type="alternatives"><item>Zimtblüte<note type="rationale">Die Parallelfassung bei Meister Hans hat an dieser Stelle zimetplue (Zimtblüte); hier steht aber deutlich -rinten, also Rinde.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-002-orig" n="chlainen cardann" resp="#fyndling" subtype="contextual">Kardamom, mit dem Beiwort klein, das die Sorte oder die kleinen Samen meint.<list type="alternatives"><item>Klein gestoßener Kardamom<note type="rationale">Chlain kann auch fein zerkleinert heißen; als gebeugtes Beiwort zum Gewürz liegt die Sortenangabe näher. Meister Hans hat an derselben Stelle klain koriander.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eierkuchen und „Eierbrühe“ aus Mandeln und Wein für den Karfreitag</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-133/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-133</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-133">
+        <head>Eierkuchen und „Eierbrühe“ aus Mandeln und Wein für den Karfreitag</head>
+        <div type="original" xml:id="er2-133-orig" xml:lang="de-x-fnhd" corresp="#er2-133-trans">
+          <p>Guet chuchen mach also
+
+Item Wildw machen Gutt chuchen so nym gutt semell mell vnd tue das in ein char vnd slach ayr dar ein vnd rür es mit a inem lopffell so du dikchest mugst vnd salcz es zue massen vnd scheubs dann also weys in ain heffenn als gros als dy fewst das sein gutt ayr chuchen Wildu machen gutte ayr prue von mandell vnd von wein so stos den mandell chlain und streich in mit wein durich ain tuech vnd tue dar in ingwer vnd ain win czige prue von den durren vischenn ob du der visch prue nicht hast so gews ein wenig wasser dar vnder vnd machs gell und wan du an richtenn wild so schneid dar in petersill vnd semell wurflat das machstu geben an den charfreitag fur ain essenn oder suppen etc.</p>
+        </div>
+        <div type="translation" xml:id="er2-133-trans" xml:lang="de" corresp="#er2-133-orig">
+          <p>Gute Kuchen mach so. Willst du gute Kuchen machen, so nimm gutes Semmelmehl und tu das in eine Schüssel und schlag Eier hinein und rühr es mit einem Löffel, so dick du nur kannst, und salz es nach Maß. Und schieb es dann auf diese Weise in einen Topf, so groß wie die Faust. Das sind gute Eierkuchen.</p>
+          <p>Eierbrühe aus Mandeln und Wein. Willst du eine gute Eierbrühe aus Mandeln und aus Wein machen, so stoß die Mandeln klein und streich sie mit Wein durch ein Tuch und tu Ingwer hinein und ein klein wenig Brühe von den dürren Fischen. Hast du die Fischbrühe nicht, so gieß ein wenig Wasser darunter und mach es gelb.</p>
+          <p>Und wenn du anrichten willst, so schneide Petersilie und Semmel würfelig hinein. Das kannst du am Karfreitag als Essen oder als Suppe geben und so weiter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="white breadcrumbs" orig="gutt semell mell" commodity="wikidata:Q107262394" source="#fyndling-ingredient-context">Semmelmehl (feines Weizenmehl)</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="ayr" commodity="wikidata:Q15260613" source="#corema-ingredient-index">Eier</ingredient>
+            </item>
+            <item>
+              <ingredient en="table salt" orig="salcz" commodity="wikidata:Q11254" source="#corema-ingredient-index">Salz</ingredient>
+            </item>
+            <item>
+              <ingredient en="almond" orig="mandell" commodity="wikidata:Q184357" source="#corema-ingredient-index">Mandeln</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="ginger" orig="ingwer" commodity="wikidata:Q15046077" source="#corema-ingredient-index">Ingwer</ingredient>
+            </item>
+            <item>
+              <ingredient en="fish stock" orig="ain win czige prue von den durren vischenn" commodity="wikidata:Q5454675" source="#fyndling-ingredient-context">Brühe von getrockneten Fischen (ein klein wenig)</ingredient>
+            </item>
+            <item>
+              <ingredient en="parsley" orig="petersill" commodity="wikidata:Q25284" source="#corema-ingredient-index">Petersilie</ingredient>
+            </item>
+            <item>
+              <ingredient en="white bread" orig="semell wurflat" commodity="wikidata:Q1501889" source="#fyndling-ingredient-name">Semmel, würfelig geschnitten</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-133-trans" resp="#fyndling">Was ist das? Zwei Rezepte in einem Eintrag. Unter der roten Überschrift stehen Eierkuchen aus Semmelmehl und Eiern; ohne Überschrift, mitten in der Zeile, beginnt eine Brühe aus Mandeln und Wein, die für den Karfreitag bestimmt ist. Der Karfreitag gilt der Brühe, in die kein Ei kommt, nicht den Kuchen.
+
+Die Eierkuchen. Semmelmehl und Eier werden mit dem Löffel so steif gerührt, wie es geht, nach Maß gesalzen und in faustgroßen Stücken „in ain heffenn“ geschoben, in einen Topf. Fett, Hitze, Dauer und woran man sieht, dass sie fertig sind, nennt der Text nicht. Alle anderen Fassungen schieben die Stücke in den Ofen; in der Salzburger Handschrift hat der Schreiber „hafen“ zu „ofen“ verbessert. Ob hier ein Topf als Backgefäß in Glut oder Ofen gemeint ist oder der Ofen verschrieben wurde, bleibt offen.
+
+Die Mandelbrühe. Die Mandeln werden klein gestoßen und mit Wein durch ein Tuch gestrichen; so entsteht eine Mandel-Wein-Milch. Dazu kommen Ingwer und ein klein wenig Brühe von getrockneten Fischen, ersatzweise ein wenig Wasser. Die Brühe wird gelb gemacht, ein Mittel dafür nennt der Text nicht. Einen Garschritt nennt er ebenfalls nicht; ob die Brühe warm oder kalt gegeben wird, bleibt offen.
+
+Petersilie und Semmel. Beim Anrichten kommen hier Petersilie und Semmel würfelig hinein. Die Salzburger Handschrift und das Regensburger Kochbuch haben an dieser Stelle „gepat semel“, gebähte, also am Feuer geröstete Semmel, und keine Petersilie.
+
+Praxis. Heute backt man die faustgroßen Teigstücke im Backofen oder in einem gedeckten Topf, bis sie innen ganz durch sind; das ist eine heutige Entscheidung. Die Brühe kann man vor dem Anrichten kurz erwärmen, auch das sagt der Text nicht. Die Zubereitungszeit von etwa 60 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#er2-133-orig" n="char" resp="#fyndling">Schüssel, Gefäß zum Anrühren (mittelhochdeutsch kar, Geschirr, Schüssel). Die Salzburger Handschrift und das Regensburger Kochbuch schreiben an derselben Stelle „kar“.</note>
+        <note type="gloss" target="#er2-133-orig" n="ayr prue" resp="#fyndling">Eierbrühe heißt die Suppe, obwohl kein Ei hineinkommt: Sie besteht aus Mandeln, Wein, Ingwer und wenig Fischbrühe oder Wasser und wird gelb gemacht. Den Namen haben auch das Regensburger und das Mondseer Kochbuch; die Salzburger Handschrift sagt nur „prue“.</note>
+        <note type="gloss" target="#er2-133-orig" n="durren vischenn" resp="#fyndling">Dürre Fische sind getrocknete Fische wie Stockfisch.</note>
+        <note type="interpretive_choice" target="#er2-133-orig" n="semell mell" resp="#fyndling" subtype="lexical">Semmelmehl, feines Weizenmehl (Lexer sëmel-mël „amidum, simila“; Deutsches Wörterbuch semmelmehl „feines mehl, besonders weizenmehl“). Die Salzburger Fassung desselben Rezepts schreibt „semel melb“, das Regensburger Kochbuch „semel mell“ und „semel mer“; ein Verb des Reibens fehlt überall.<list type="alternatives"><item>Geriebene Semmel<note type="rationale">So wird das Wort an zwei anderen Stellen dieser Handschrift verstanden, wo es eine Masse bindet. Hier spricht im Text nichts dafür, und die Wörterbücher führen das Kompositum als Mehl.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-133-orig" n="heffenn" resp="#fyndling" subtype="philological">Topf (hafen), wie die Handschrift eindeutig schreibt. Die faustgroßen Stücke werden in einen Topf geschoben; wie sie darin garen, sagt der Text nicht.<list type="alternatives"><item>Ofen<note type="rationale">Alle anderen Fassungen schieben die Stücke „in den ofen“: die Salzburger Handschrift, das Regensburger Kochbuch zweimal und zwei weitere Fassungen. In der Salzburger Handschrift hat der Schreiber zuerst „hafen“ geschrieben und „ofen“ darübergesetzt, das Schwanken liegt also schon in der Überlieferung. „Scheuben“, einschieben, passt besser zum Ofen; diese Handschrift sagt aber Topf.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-133-orig" n="also weys" resp="#fyndling" subtype="philological" cert="unknown">„auf diese Weise“, so: weis als Adverb der Art und Weise (Frisch und Schottelius: lateinisch instar, in modum). Der Satz trägt so ohne Eingriff.<list type="alternatives"><item>„so weich“<note type="rationale">Zwei weitere Fassungen schreiben an derselben Stelle „also waichs“. Dagegen steht, dass der Teig kurz davor „so dick du nur kannst“ gerührt wird und „weys“ keine übliche Schreibung von weich ist.</note></item><item>„so groß“<note type="rationale">Die Salzburger Handschrift hat „also grosses“; das nimmt das folgende „als gros als dy fewst“ vorweg. Mit „weys“ hat es keine Ähnlichkeit.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

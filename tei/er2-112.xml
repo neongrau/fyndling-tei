@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gute Latwerge aus Regelbirnen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-08">2026-12-08</date>
+        <idno type="url">https://fyndling.de/rezepte/er2-112/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/er2-112</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Erlangen, Universitätsbibliothek Erlangen-Nürnberg, MS.B 37, fol. 45r-103r (Kochrezepte 1-178)</title>
+          <date notBefore="1400" notAfter="1499">15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.er2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">er2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.er2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch, 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="er2-112">
+        <head>Gute Latwerge aus Regelbirnen</head>
+        <div type="original" xml:id="er2-112-orig" xml:lang="de-x-fnhd" corresp="#er2-112-trans">
+          <p>Aber gut latwerig ∴
+
+Item wildw machenn Guett latwerig Von Regellspiren So scholl der pirenn gar schon schneydenn dy cheren dar aus vnd tue die piren in einen hauen vnd secz auf ain glued vnd gews dar ann an virtall wasser vnd ver mach den hauen das der tunst nicht aus gee wann si dann sein gnug habenn So stos sy chlain vnd tue sy in ein chess ell vnd secz auff ainen drifuezs vnd ein gutte glued dar vnder vnd rur sy firsitar fursytar vnd ye vber ein weill gews ein wenigs honikg dar an vnd stupp sy woll ab mit gutten gewurz So wirt sy gar guett etc. von mir</p>
+        </div>
+        <div type="translation" xml:id="er2-112-trans" xml:lang="de" corresp="#er2-112-orig">
+          <p>Noch eine gute Latwerge.</p>
+          <p>Willst du eine gute Latwerge aus Regelbirnen machen, so soll man den Birnen ganz sauber die Kerne herausschneiden. Gib die Birnen in einen Topf, setze ihn auf eine Glut, gieß ein Viertel Wasser daran und verschließ den Topf, damit der Dampf nicht entweicht.</p>
+          <p>Wenn sie dann genug haben, stoße sie klein, gib sie in einen Kessel und setze ihn auf einen Dreifuß mit einer guten Glut darunter. Rühre sie fortwährend und gieß von Zeit zu Zeit ein wenig Honig daran und bestäube sie gut mit gutem Gewürz. So wird sie sehr gut, und so weiter. Von mir.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="pear" orig="Regellspiren" commodity="wikidata:Q13099586" source="#corema-ingredient-index">Regelbirnen</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="virtall wasser" commodity="wikidata:Q283" source="#fyndling-ingredient-registry">Wasser (ein Viertel)</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="ein wenigs honikg" commodity="wikidata:Q10987" source="#fyndling-ingredient-registry">Honig (ein wenig)</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="gutten gewurz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#er2-112-trans" resp="#fyndling">Was ist das? Ein Mus aus Regelbirnen, im verschlossenen Topf weich gemacht, gestoßen und im Kessel unter ständigem Rühren mit Honig eingekocht, zum Schluss mit Gewürz bestreut.
+
+Schälen und Vierteln. Hier heißt es nur, man solle den Birnen die Kerne sauber herausschneiden. In der Parallelüberlieferung bei Meister Hans, in der Salzburger Handschrift und im Mondseer Kochbuch werden die Birnen zuerst geschält und in Viertel geschnitten („So schel dÿ piren schon vnd sneÿt si zw virtailen“, Salzburg). Ob das hier mitgemeint ist, sagt der Text nicht.
+
+Fortwährend rühren. Das doppelt geschriebene „firsitar fursytar“ ist dasselbe Wort wie „fur sich dar“ bei Meister Hans: immer weiter. Das Rühren hält das eindickende Mus vom Kesselboden fern.
+
+Honig oder Wasser. Hier und in der Salzburger Handschrift wird von Zeit zu Zeit ein wenig Honig zugegossen; Meister Hans sagt nur „geuss ein wenig daran“, das Mondseer Kochbuch nimmt Wasser.
+
+Wann ist es fertig? Ein Zeichen für das Ende nennt der Text nicht. Heute würde man so lange einkochen, bis die Masse dick vom Löffel fällt; das ist eine moderne Faustregel.
+
+Praxis. Die Zubereitungszeit von etwa 120 Minuten ist eine Schätzung, der Text gibt keine Zeit an. Einkochendes Mus spritzt und brennt leicht an; mit langem Löffel rühren. Welche Gewürze, lässt der Text offen.</note>
+        <note type="gloss" target="#er2-112-orig" n="latwerig" resp="#fyndling">Latwerge: ein dick eingekochtes Mus aus Früchten, hier mit Honig und Gewürz. Das Wort kommt vom lateinischen electuarium und bezeichnete auch eine Arznei in Breiform; dieses Rezept nennt keinen Heilzweck.</note>
+        <note type="gloss" target="#er2-112-orig" n="Regellspiren" resp="#fyndling">Regelbirnen, eine benannte alte Birnensorte; Lexer nennt sie eine Abart der Königsbirne. Welche heutige Sorte gemeint ist, bleibt offen. Im weiteren Text steht nur noch „pirenn“, Birnen.</note>
+        <note type="gloss" target="#er2-112-orig" n="virtall wasser" resp="#fyndling">Ein Viertel ist ein altes Hohlmaß. Wie groß es hier ist, sagt der Text nicht.</note>
+        <note type="gloss" target="#er2-112-orig" n="stupp sy woll ab mit gutten gewurz" resp="#fyndling">abstuppen heißt mit Pulver bestreuen, auch allgemein würzen. Welche Gewürze, nennt der Text nicht.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#stupp"/></note>
+        <note type="interpretive_choice" target="#er2-112-orig" n="So scholl der pirenn gar schon schneydenn dy cheren dar aus" resp="#fyndling" subtype="philological">„scholl“ = soll, wie sonst in dieser Handschrift („scholl sy chochen“): man soll den Birnen die Kerne sauber herausschneiden. Die Handschrift zeigt deutlich „scholl“; eine zweite Basler Handschrift (Cod. D II 30, „So sol dy pirn schon“) hat ebenfalls „sol“.<list type="alternatives"><item>„scholl“ verschrieben für „schel“ = schäle: die Birnen schälen, vierteln und entkernen<note type="rationale">So lautet der Satz bei Meister Hans, in der Salzburger Handschrift und im Mondseer Kochbuch. Im Wortlaut hier steht aber „scholl“, und der Satz ergibt so einen Sinn; das Schälen wird deshalb nicht in die Übersetzung eingesetzt.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#schon"/></note>
+        <note type="interpretive_choice" target="#er2-112-orig" n="firsitar fursytar" resp="#fyndling" subtype="lexical">Doppelt geschriebenes fürsich dar = immer weiter, fortwährend: rühre sie ohne Unterlass. fürsich heißt „vorwärts“ (Grimm, Goetze, Fränkisches Wörterbuch); Meister Hans hat an derselben Stelle „rur sy fur sich dar“, die Salzburger Handschrift „ruer es albeg“ (immer).<list type="alternatives"><item>behutsam, vorsichtig rühren<note type="rationale">Als „fürsichtig“ verstanden; die Form endet aber auf „-tar“ wie „fur sich dar“, und die Parallelen meinen ständiges Rühren.</note></item></list></note>
+        <note type="interpretive_choice" target="#er2-112-orig" n="von mir" resp="#fyndling" subtype="contextual" cert="unknown">Wörtlich als Schlussvermerk wiedergegeben. Er steht nach dem „etc.“ und fehlt in allen Parallelen.<list type="alternatives"><item>Der Schreiber oder Besitzer weist das Rezept als selbst erprobt oder eigen aus<note type="rationale">Möglich, im Text aber nicht ausgeführt.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
