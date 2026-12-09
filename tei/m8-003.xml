@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Claret: Würzwein mit Honig, Paradieskörnern und Safran</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/m8-003/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/m8-003</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>München, Bayerische Staatsbibliothek, Cgm 4206 (m8-001 fol. 37v-38v, m8-002 und m8-003 fol. 124r-125r)</title>
+          <date notBefore="1400" notAfter="1499">Mitte 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.m8/TEI_SOURCE</idno>
+          <idno type="corema-sigle">m8</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.m8</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (sächsisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="m8-003">
+        <head>Claret: Würzwein mit Honig, Paradieskörnern und Safran</head>
+        <div type="original" xml:id="m8-003-orig" xml:lang="de-x-fnhd" corresp="#m8-003-trans">
+          <p>W Iltu gute claret machin So nym czwei lot cynemeyn ein lot Ingeber ein halb lot pariskorner das sal man zcu puluer machin vnde das zcu stosin vnd thu dorczu gestossens safferns also gras als ein halbe erbeiß vnd nym ein halb no sil honigis vnd ein halb stobichin weyns der syne farbe heldit vnd trib das honig vnde den wein vndir einander vnd Guß denne den win ubir dis puluer in eyne kanne vnd Thu die kanne veste zcu vnd las sie stehin eyne stunde adir zcu vnd gus deme durch eyn rein seglein das sal gemacht sin als eyn lawgen sag vnde Geus denne darein vnde was vnde= ne durch gehit das guß oben widir yn bis so lange das iß lautir als golt far get vnde geus denne In ein glas vnde trinckes des morgens nuchtern das ist czuvil Dingin gut beide czum herczen vor geruch zcu allen dingen vnde Ist ein naturlich gud claret</p>
+        </div>
+        <div type="translation" xml:id="m8-003-trans" xml:lang="de" corresp="#m8-003-orig">
+          <p>Willst du guten Claret machen, so nimm zwei Lot Zimt, ein Lot Ingwer und ein halbes Lot Paradieskörner. Das soll man zu Pulver machen und zerstoßen. Und tu gestoßenen Safran dazu, so groß wie eine halbe Erbse.</p>
+          <p>Und nimm ein halbes Nößel Honig und ein halbes Stübchen Wein, der seine Farbe hält, und rühre den Honig und den Wein untereinander. Gieß dann den Wein über dieses Pulver in eine Kanne, mach die Kanne fest zu und lass sie eine Stunde oder zwei stehen.</p>
+          <p>Dann gieß es durch ein reines Säcklein; das soll gemacht sein wie ein Laugensack. Gieß es dann hinein, und was unten durchgeht, das gieß oben wieder hinein, so lange, bis es so klar wie Gold durchläuft.</p>
+          <p>Dann gieß es in ein Glas und trink es morgens nüchtern. Das ist zu vielen Dingen gut, beides zum Herzen und für den Geruch, zu allen Dingen, und ist ein natürlicher, guter Claret.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="ein halb stobichin weyns der syne farbe heldit">Wein, der seine Farbe hält (ein halbes Stübchen)</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="ein halb no sil honigis" commodity="wikidata:Q10987" source="#fyndling-ingredient-registry">Honig (ein halbes Nößel)</ingredient>
+            </item>
+            <item><ingredient orig="czwei lot cynemeyn">Zimt, zu Pulver gestoßen</ingredient> - 2 lot</item>
+            <item><ingredient en="ginger" orig="ein lot Ingeber" commodity="wikidata:Q15046077" source="#corema-ingredient-index">Ingwer, zu Pulver gestoßen</ingredient> - 1 lot</item>
+            <item><ingredient orig="ein halb lot pariskorner">Paradieskörner, zu Pulver gestoßen</ingredient> - 0.5 lot</item>
+            <item>
+              <ingredient orig="gestossens safferns also gras als ein halbe erbeiß">Safran, gestoßen (so groß wie eine halbe Erbse)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#m8-003-trans" resp="#fyndling">Was ist das? Ein Getränk: ein mit Honig gesüßter Würzwein. Zimt, Ingwer und Paradieskörner werden zu Pulver gestoßen, gestoßener Safran kommt dazu. Honig und Wein werden verrührt und in einer Kanne über das Pulver gegossen; die Kanne wird verschlossen und steht eine oder zwei Stunden. Dann wird der Wein durch ein Säcklein gegossen, und was unten durchläuft, kommt oben wieder hinein, bis er klar wie Gold läuft. Claret ist der Name dieses Getränks, keine Beschreibung als „klarer Wein“. Ein Feuer kommt im Text nicht vor, eine Gärung auch nicht: Ein Met ist es nicht. Dass der Trunk morgens nüchtern genommen werden soll und dem Herzen guttut, ist eine Aussage nach der Vorstellung der Zeit.
+
+Der Wein. Verlangt wird ein Wein, „der seine Farbe hält“. Ob rot oder weiß, sagt der Text nicht.
+
+Die Maße. Das Lot ist ein Gewichtsmaß. Nößel und Stübchen sind Hohlmaße, die von Ort zu Ort verschieden groß waren; das Stübchen ist das größere. Nach späteren Wörterbüchern hält ein Nößel etwa eine halbe Kanne und ein Stübchen vier Kannen. Dann käme auf acht Teile Wein ein Teil Honig. Für Dresden um 1450 ist das nicht gesichert.
+
+Das Säcklein. Es soll „wie ein Laugensack“ gemacht sein. Ein Laugensack war ein Sack, durch den man die Lauge aus Asche seihte. Worin seine Machart bestand, sagt der Text nicht. Das Rückgießen, bis der Wein klar läuft, kennt auch Ryff für seinen Claret.
+
+Praxis. Zimt, Ingwer und Paradieskörner im Mörser fein stoßen, den Safran dazugeben. Den Honig in den Wein rühren, bis er sich gelöst hat, über das Pulver in einen Krug gießen, fest verschließen und eine oder zwei Stunden stehen lassen. Als heutiger Behelf für das Säcklein dient ein sauberes Filtertuch, in ein Sieb gehängt. Das Durchgelaufene so oft wieder aufgießen, bis der Wein klar läuft. Paradieskörner und Ingwer sind scharf, und das Getränk ist unverdünnter Wein. Die Zubereitungszeit von etwa einer Dreiviertelstunde ist eine Schätzung, der Text gibt keine Arbeitszeit an; dazu kommen die eine oder zwei Stunden, die der Wein in der Kanne steht.</note>
+        <note type="gloss" target="#m8-003-orig" n="pariskorner" resp="#fyndling">Paradieskörner, auch Melegueta-Pfeffer: die scharfen Samen einer westafrikanischen Ingwerpflanze, im Mittelalter als pfefferartiges Gewürz gehandelt. Das Frühneuhochdeutsche Wörterbuch führt pariskorn als eigenes Stichwort für diese Samen.</note>
+        <note type="interpretive_choice" target="#m8-003-orig" n="eyne stunde adir zcu" resp="#fyndling" subtype="philological">„eine Stunde oder zwei“: Hinter „oder“ verlangt die Zeitangabe eine zweite Zahl, am ehesten das weibliche Zahlwort zwo (mhd. zwô) zu „stunde“. Die Handschrift schreibt das Wort genau wie das „zcu“ (zu) in „veste zcu“ eine Zeile darüber.<list type="alternatives"><item>„zcu“ als „zu“, etwa „eine Stunde oder so“<note type="rationale">Ergibt keinen glatten Satz; dass die Kanne zu ist, sagt schon der Satz davor.</note></item></list></note>
+        <note type="interpretive_choice" target="#m8-003-orig" n="vor geruch" resp="#fyndling" subtype="lexical" cert="unknown">„für den Geruch“, wörtlich: „vor“ steht in der Handschrift für „für“. Das Frühneuhochdeutsche Wörterbuch belegt „geruch“ als Geruch, der eher als Duft verstanden wird, und als Geruchssinn; welcher Bezug gemeint ist, sagt der Satz nicht.<list type="alternatives"><item>gegen üblen Geruch, etwa des Atems<note type="rationale">„für“ heißt in Arzneitexten oft „gegen“ (für den Husten); von einem Gestank steht aber nichts da.</note></item><item>für den Geruchssinn<note type="rationale">Zweite Bedeutung im Frühneuhochdeutschen Wörterbuch; der Satz nennt keinen weiteren Bezug.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

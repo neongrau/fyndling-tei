@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Diacitonion, gewürztes Quittenkonfekt mit Honigseim</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/m8-001/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/m8-001</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>München, Bayerische Staatsbibliothek, Cgm 4206 (m8-001 fol. 37v-38v, m8-002 und m8-003 fol. 124r-125r)</title>
+          <date notBefore="1400" notAfter="1499">Mitte 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.m8/TEI_SOURCE</idno>
+          <idno type="corema-sigle">m8</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.m8</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (sächsisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="m8-001">
+        <head>Diacitonion, gewürztes Quittenkonfekt mit Honigseim</head>
+        <div type="original" xml:id="m8-001-orig" xml:lang="de-x-fnhd" corresp="#m8-001-trans">
+          <p>Confectum VIltu machen diacitonieon So nym eyn halbes pfunt quitten vnde nym eynen gefugen kessil vnde fulle den mit wasser Wen das wasser siden wolle So lege die quitten gantcz in den kessil vnde los dorynne so lange syden bis das dy quitten an der hand zuc schrinden So nym sy auß dem kessil vnd las sy erkalden so schele sie schone wenne du sie geschelest schon So nym vnd sneid das weiche das do pul= pa heyszet alles abe vnd hute dich vor den steynen die indem grobisse seyn So nym das das do abe gesnitten hast vnd drucke es durch ein bestin sip das nicht czu cleyne noch zcu gros locher habe bisz das du es gar mit eynem leffil durch druckest vnde ist den der durch druc= ten pulpen ader materien ein pfund So nym anderhalb pfund honigseyms vnd thu das honigk in eynen kessil laß das bis daz du das gar reyn geschumest So nym dy materie vnd lege sie dor yn daz Das laß syden mit einandeer vnd rure das immer in heit mit einem grozen reibholtcze ader mit eyner schynen das es icht burne Wiltu denne vorsuchen abes gnugk ge soten sey So nym peyel ader ein slech= tin stein vnd thu sein einwenigk daruff is das es sich schone leßer dauon vnde nichten cleber andem steine ader an dem peyel ader an den hendin sunder? das sich let kulichen welchern vnder den henden also pillelein So hat es das sydens gnüg So nym ein halbes pfund Ingeber vir lot galgan vir lot czenemey eynen halbin vir ding macis Swarczes pfeffers muscat negelein iczliches eynen halben virdingk Spiklingin aloes das flewszer vsz dem paradiße inder apteken irkenstu das Car damomi gutes cleynes Citwars der virer iczlichs glichem loth disße wurrcze sal man wol stoßen vnd reib sie durch eyn cleyne sip das puluer sal vor bereit sy erdenne du an hebist dyacitonicon czu machen So nym das puluer vnde thu das in die vorgemachte pulpe vnd rure das also vaste vnder einnander an vnde las bis das es sich gar glich vnder einander gemischet So nym eynen schonen tisch vnd see das vorgnanten puluers dar uff durch ey sip vnde nym di materie vnde lege sie uff den tisch vnde czu breite sy mit eynem cleinem sinwellen holtcze also man thut dem teige der crapfen vnde las erkalden vnd zcu sneide es danne vnd lege es in eynen uwen topff vnd nutcze das dawer wol vnd vortreibet die wollekeid vnd den we vsz dem herrczen Sie wermet den magen vnd machet den wol dawen Sie ist gut den die zcu weichlich vnd czertlich erczogen sind Sie ist gut den edeln luten die nicht scharffer ercznei erleiden mogen Sie ist den gut die die henemuter haben Sie machet gute farwe vnd ist vil gut asmaticus das ist den die den dorten sichtum ha= ben vnd ist gut vor den husten vnde widder den stechin vnde widder an= der mancherleye sichtum</p>
+        </div>
+        <div type="translation" xml:id="m8-001-trans" xml:lang="de" corresp="#m8-001-orig">
+          <p>Willst du Diacitonion machen, so nimm ein halbes Pfund Quitten und nimm einen passenden Kessel und fülle ihn mit Wasser. Wenn das Wasser sieden will, so lege die Quitten ganz in den Kessel und lass sie darin so lange sieden, bis die Quitten an der Hand aufspringen. So nimm sie aus dem Kessel und lass sie erkalten, so schäle sie sauber.</p>
+          <p>Wenn du sie sauber geschält hast, so nimm und schneide das Weiche, das Pulpa heißt, ganz ab und hüte dich vor den Steinen, die im Kerngehäuse sind. So nimm das, was du abgeschnitten hast, und drücke es durch ein Sieb aus Bast, das weder zu kleine noch zu große Löcher hat, bis du es ganz mit einem Löffel durchgedrückt hast. Und ist es dann ein Pfund von der durchgedrückten Pulpa oder Masse, so nimm anderthalb Pfund Honigseim und tu den Honig in einen Kessel. Lass es, bis du es ganz rein abgeschäumt hast.</p>
+          <p>So nimm die Masse und lege sie hinein. Das lass miteinander sieden und rühre es immerzu mit einem großen Reibholz oder mit einer Schiene, damit es nicht anbrennt.</p>
+          <p>Die Probe. Willst du dann versuchen, ob es genug gesotten ist, so nimm ein Beil oder einen glatten Stein und tu ein wenig davon darauf. Ist es so, dass es sich sauber davon löst und weder am Stein noch am Beil noch an den Händen klebt, sondern dass es sich unter den Händen zu Kügelchen rollen lässt wie Pillen, so hat es genug gesotten.</p>
+          <p>Das Pulver. So nimm ein halbes Pfund Ingwer, vier Lot Galgant, vier Lot Zimt, einen halben Vierding Macis, schwarzen Pfeffer, Muskat, Nelken, von jedem einen halben Vierding; Spik, Lignum aloes, das aus dem Paradies fließt - in der Apotheke erkennst du das -, Kardamom, guten kleinen, und Zitwer, von diesen vieren jedes zu gleichem Lot. Diese Würze soll man gut stoßen und durch ein kleines Sieb reiben. Das Pulver soll vorbereitet sein, ehe du anfängst, Diacitonion zu machen.</p>
+          <p>Vermengen und Ausbreiten. So nimm das Pulver und tu es in die vorbereitete Pulpa und rühre es so kräftig untereinander, bis es sich ganz gleichmäßig untereinander gemischt hat. So nimm einen sauberen Tisch und streue von dem genannten Pulver durch ein Sieb darauf. Und nimm die Masse und lege sie auf den Tisch und breite sie mit einem kleinen runden Holz aus, wie man es mit dem Teig der Krapfen tut. Und lass es erkalten und zerschneide es dann und lege es in einen … Topf.</p>
+          <p>Wozu es gut ist. Und nutze es … wohl. Es vertreibt die Übelkeit und das Weh aus dem Herzen. Es wärmt den Magen und lässt ihn gut verdauen. Es ist gut für die, die zu weichlich und zärtlich erzogen sind. Es ist gut für die edlen Leute, die keine scharfe Arznei vertragen können. Es ist gut für die, die die Hebemutter haben. Es macht gute Farbe und ist sehr gut für Asthmatiker, das sind die, die das dürre Siechtum haben, und ist gut gegen den Husten und gegen das Stechen und gegen mancherlei andere Krankheit.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item><ingredient en="quince" orig="eyn halbes pfunt quitten" commodity="wikidata:Q2751465" source="#fyndling-ingredient-name">Quitten</ingredient> - 0.5 Pfund</item>
+            <item>
+              <ingredient en="water" orig="wasser" commodity="wikidata:Q283" source="#corema-ingredient-index">Wasser</ingredient>
+            </item>
+            <item><ingredient en="nectar" orig="anderhalb pfund honigseyms" commodity="wikidata:Q171934" source="#fyndling-ingredient-registry">Honigseim</ingredient> - 1.5 Pfund</item>
+            <item><ingredient en="ginger" orig="ein halbes pfund Ingeber" commodity="wikidata:Q15046077" source="#fyndling-ingredient-name">Ingwer, gestoßen</ingredient> - 0.5 Pfund</item>
+            <item><ingredient en="lesser galangal" orig="vir lot galgan" commodity="wikidata:Q27653540" source="#fyndling-ingredient-name">Galgant, gestoßen</ingredient> - 4 lot</item>
+            <item><ingredient en="cinnamon" orig="vir lot czenemey" commodity="wikidata:Q28165" source="#fyndling-ingredient-name">Zimt, gestoßen</ingredient> - 4 lot</item>
+            <item>
+              <ingredient orig="eynen halbin vir ding macis">Macis (Muskatblüte), einen halben Vierding</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Swarczes pfeffers">Schwarzer Pfeffer, einen halben Vierding</ingredient>
+            </item>
+            <item>
+              <ingredient en="nutmeg" orig="muscat" commodity="wikidata:Q83165" source="#corema-ingredient-index">Muskatnuss, einen halben Vierding</ingredient>
+            </item>
+            <item>
+              <ingredient en="clove" orig="negelein" commodity="wikidata:Q15622897" source="#corema-ingredient-index">Nelken, einen halben Vierding</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Spik">Narde (Spik), zu gleichem Lot</ingredient>
+            </item>
+            <item>
+              <ingredient orig="lingin aloes">Aloeholz (Lignum aloes), zu gleichem Lot</ingredient>
+            </item>
+            <item>
+              <ingredient orig="damomi gutes cleynes">Kardamom, kleiner, zu gleichem Lot</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Citwars">Zitwer, zu gleichem Lot</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#m8-001-trans" resp="#fyndling">Was ist das? Ein Quittenkonfekt in der Art des Apothekers: Quittenmus wird mit abgeschäumtem Honigseim zu einer festen Masse eingekocht, mit einem großen Gewürzpulver vermengt, auf dem bepulverten Tisch ausgebreitet und nach dem Erkalten geschnitten. Die Wirkungsaussagen am Schluss geben die Vorstellung der Zeit wieder, keine heutige Wirkung.
+
+Die Mengen. Der Text beginnt mit einem halben Pfund Quitten, rechnet dann aber mit einem Pfund durchgedrücktem Mus und anderthalb Pfund Honigseim dazu. Wie aus dem halben Pfund ein Pfund werden soll, sagt er nicht. Für die vier Drogen Spik, Aloeholz, Kardamom und Zitwer nennt er nur „gleiches Lot“, also gleich viel von jeder; ob je ein Lot gemeint ist, bleibt offen. Das Pulver ist mit einem halben Pfund Ingwer, vier Lot Galgant, vier Lot Zimt und je einem halben Vierding Macis, Pfeffer, Muskat und Nelken außergewöhnlich stark.
+
+Die Probe. Ein wenig Masse kommt auf ein Beil oder einen glatten Stein. Löst sie sich sauber, klebt nicht und lässt sich zu Kügelchen rollen, ist sie fest genug zum Ausbreiten und Schneiden. Heute tut ein kalter Teller denselben Dienst; das ist ein moderner Behelf.
+
+Das Sieb. Der Text verlangt ein Sieb aus Bast mit mittelgroßen Löchern. Ein Haarsieb ist ein heutiger Behelf.
+
+Praxis. Siedender Honig verbrennt die Haut und klebt; beim Einkochen nicht vom Rühren ablassen, sonst brennt die Masse am Kesselboden an. Aloeholz ist ein Duftholz und darf nicht mit dem Saft der Aloe verwechselt werden. Was für ein Topf zum Aufbewahren gemeint ist, lässt die Handschrift offen. Die Zubereitungszeit von etwa drei Stunden ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#m8-001-orig" n="diacitonieon" resp="#fyndling">Gelehrter Arzneiname, gebildet aus dem griechisch-lateinischen Wort für die Quitte: eine Zubereitung aus Quitten. Der Schreiber schreibt ihn zweimal verschieden (diacitonieon, dyacitonicon). Im Korpus nennt eine Arzneilatwerge dieselbe Zubereitung „Diacidonites das ist Kütten lattwergen“.</note>
+        <note type="gloss" target="#m8-001-orig" n="peyel" resp="#fyndling">Beil. Diefenbachs Glossar führt „fleisch-peyel“ für das Fleischbeil. Die Probe kommt also auf das Beil oder auf einen glatten Stein.</note>
+        <note type="gloss" target="#m8-001-orig" n="vir ding" resp="#fyndling">Vierding, wörtlich ein Viertel. Als Gewicht ist es ein Teil des Pfunds.</note>
+        <note type="gloss" target="#m8-001-orig" n="lingin aloes" resp="#fyndling">Lignum aloes, das Aloeholz: ein Duftholz, nicht der Saft der Aloe-Blätter. Der Text sagt, es fließe aus dem Paradies; Adelung nennt es noch Paradiesholz. Davor steht „Spik“, die Narde. Dieselbe Vierergruppe aus Narde, Aloeholz, Kardamom und Zitwer würzt auch ein Quittenbrot.</note>
+        <note type="gloss" target="#m8-001-orig" n="Citwars" resp="#fyndling">Zitwer, die Wurzel von Curcuma zedoaria, im Mittelalter Heilmittel und Gewürz.</note>
+        <note type="gloss" target="#m8-001-orig" n="henemuter" resp="#fyndling">Hebemutter: nach den mittelhochdeutschen Wörterbüchern Bauchgrimmen, Kolik, eigentlich das Aufsteigen der Gebärmutter.</note>
+        <note type="gloss" target="#m8-001-orig" n="dorten sichtum" resp="#fyndling">Das dürre Siechtum, die Dörr- oder Dürrsucht: nach dem Grimmschen Wörterbuch Schwindsucht, Auszehrung. Der Schreiber setzt es dem lateinischen „asmaticus“ gleich.</note>
+        <note type="gloss" target="#m8-001-orig" n="sinwellen holtcze" resp="#fyndling">Ein rundes Holz, ein Wellholz. Der Vergleich mit dem Krapfenteig meint das Ausbreiten der Masse.</note>
+        <note type="interpretive_choice" target="#m8-001-orig" n="Car damomi" resp="#fyndling" subtype="philological">Car damomi, also cardamomi, über den Zeilenumbruch geschrieben: Kardamom. Der rot gestrichelte Anfangsbuchstabe hat dieselbe Form wie das C von „Citwars“ eine Zeile tiefer, und erst so ergibt „der virer“ vier Drogen: Spik, Lignum aloes, Kardamom, Zitwer.<list type="alternatives"><item>„Lat“ als eigenes Wort vor dem lateinischen „damomi“<note type="rationale">ergibt kein bekanntes Wort und keine Vierzahl der Drogen.</note></item></list></note>
+        <note type="interpretive_choice" target="#m8-001-orig" n="rure das immer in heit" resp="#fyndling" subtype="philological" cert="unknown">immerzu rühren; „in heit“ bleibt unübersetzt. Die Handschrift ist an dieser Stelle schwer lesbar, das Rühren selbst ist durch „das es icht burne“ gesichert.<list type="alternatives"><item>„vnder“ statt „immer“: das untereinander rühren<note type="rationale">Das Kürzel nach „das“ lässt beide Auflösungen zu; der Sinn bliebe beim Rühren.</note></item></list></note>
+        <note type="interpretive_choice" target="#m8-001-orig" n="uwen topff" resp="#fyndling" subtype="philological" cert="unknown">Lücke: die Art des Topfs ist nicht sicher zu lesen. Vor „uwen“ steht ein über die Zeile reichender Schaft.<list type="alternatives"><item>„nuwen“, ein neuer Topf<note type="rationale">Formal möglich (mhd. niuwe, md. nuwe), aber der Anfangsbuchstabe ist nicht eindeutig.</note></item></list></note>
+        <note type="interpretive_choice" target="#m8-001-orig" n="nutcze das dawer wol" resp="#fyndling" subtype="lexical" cert="unknown">„dawer“ ist in keinem der geprüften Wörterbücher belegt (FWB, Lexer, BMZ, DWB, MHDBDB, Diefenbach); im Text steht deshalb „…“.<list type="alternatives"><item>zum Verdauen, zu mhd. döuwen, dewen<note type="rationale">Derselbe Text sagt kurz danach „machet den wol dawen“; eine Form „dawer“ dazu ist aber nicht belegt.</note></item><item>Dauer, also auf Dauer<note type="rationale">ohne Beleg und ohne Stütze im Zusammenhang.</note></item></list></note>
+        <note type="interpretive_choice" target="#m8-001-orig" n="wollekeid" resp="#fyndling" subtype="lexical" cert="unknown">Übelkeit, zu wüllen „Ekel erregen, Brechreiz verursachen“ (Grimmsches Wörterbuch); die Lexer-Nachträge kennen „vertreibt das übrig wüllen“ in derselben Wendung. Die Form „wollekeid“ selbst ist nicht belegt.<list type="alternatives"><item>allgemeines Unwohlsein<note type="rationale">unschärfer; die Wortgeschichte von wüllen spricht für Brechreiz.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
