@@ -1,0 +1,784 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schwedischer Met und Reisenotizen um 1500 (Aschaneus-Handschrift) (Robert Geete (Hrsg.), Sex ekonomiska traktater från medeltiden (Stockholm 1913), S. 267-275: Nr. 2-5 nach der Aschaneus-Handschrift F b 3 (Kungl. Biblioteket Stockholm), Nr. 6 „Om brännvins nytta“ nach Uppsala UB cod. C 213)</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <idno type="url">https://fyndling.de/rezepte/quellen/aschaneus/</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Robert Geete (Hrsg.), Sex ekonomiska traktater från medeltiden (Stockholm 1913), S. 267-275: Nr. 2-5 nach der Aschaneus-Handschrift F b 3 (Kungl. Biblioteket Stockholm), Nr. 6 „Om brännvins nytta“ nach Uppsala UB cod. C 213</title>
+          <date when="1500" cert="low">um 1500</date>
+          <idno type="URI">https://archive.org/details/SmastyckenPaFornSvenska2</idno>
+          <note>Text: Robert Geete (Hrsg.), Sex ekonomiska traktater från medeltiden, Stockholm 1913; Transkription fyndling.de</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="und">Spätaltschwedisch mit lateinischen Rubriken (Ende 15./Anfang 16. Jh.); anonyme Notizen, Edition Geete 1913, an der Handschrift gegengelesen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="asc-001">
+        <head>Met mit Eierprobe und Malzwürze</head>
+        <div type="original" xml:id="asc-001-orig" xml:lang="und" corresp="#asc-001-trans">
+          <p>Ad commiscendum medonem
+Naar laghen är swdin tha sköli vaxed oc wrikid i lagenom sidan sywde honoget medh saa mykin lag ther til höre en köth sodh oc skwmad wäll Sidan lathe honoget i eth kar oc laghen then andra lathe i maang kar ath han warder swal oc tha han är saa at han man kan haalla haandena vthi honom late han i kared til honoget oc pröffwe tha medh ith äg hwru mäctoger han skal warda at är triydingen offwan aa äggiena tha är han mäctoger ath han ey kan drikkas innan ij aar Flyter saa mykit offuan aa äggiena som en rinsk gylle tha är han fulmectoger at liggia ith aar for än han drikx Flyter han ey mera oppe än som en ortug tha wara han ey lenge Man skal jämpt taga wara at han ey faar heta gierd vtan han skal vara som ny molkad miölk oc ey hetare Oc han skal väl tekkias oc göres j ix daga ath minsta oc han skal göres medh nya oc ferska dräggh Jtem Tha han är giorder i iij daga tha haffue reeda ena ferska bergning aff goda wtkorada malth oc thage en soa aff främsta vörthenne oc slaa han til iij tynnor miöd oc swale jw wörthena at hon är som ny molket miölk Jtem Sidan tynna han oc täppe medh
+naagra duch skal han ey sprundas [inn]an en maanad oc fylla han sidan tha widertorff medh miöd ey nyom [eller g]amblom vtan then som fersker är som är antige v wikna eller ther vnder</p>
+        </div>
+        <div type="translation" xml:id="asc-001-trans" xml:lang="de" corresp="#asc-001-orig">
+          <p>Met zu mischen.</p>
+          <p>Wenn die Würze gesotten ist, soll man das Wachs und die Wabenreste in der Würze ausspülen. Danach siede den Honig mit so viel Würze, wie dazugehört, wie einen Fleischsud, und schäume ihn gut ab.</p>
+          <p>Dann gib den Honig in ein Gefäß und die übrige Würze in viele Gefäße, damit sie abkühlt. Wenn sie so weit ist, dass man die Hände darin halten kann, gieße sie in das Gefäß zum Honig. Prüfe dann mit einem Ei, wie stark der Met werden wird.</p>
+          <p>Die Eierprobe. Steht ein Drittel des Eis oben heraus, so ist er so stark, dass man ihn nicht vor Ablauf von zwei Jahren trinken kann. Schwimmt so viel vom Ei oben wie ein rheinischer Gulden, so ist er vollstark und soll ein Jahr liegen, bevor man ihn trinkt. Schwimmt es nicht weiter oben als ein Örtug, so hält er sich nicht lange.</p>
+          <p>Die Gärung. Man muss genau darauf achten, dass er keine heiße Gärung bekommt; er soll so warm sein wie frisch gemolkene Milch und nicht wärmer. Er soll gut zugedeckt werden und mindestens neun Tage gären, und er soll mit neuer, frischer Hefe vergoren werden.</p>
+          <p>Malzwürze am dritten Tag. Wenn er drei Tage gegoren hat, halte eine frische Maische aus gutem, ausgelesenem Malz bereit, nimm ein Schöpfgefäß voll von der ersten Würze und gieße es zu drei Fässern (etwa 375 l) Met. Kühle die Würze stets ab, bis sie so warm ist wie frisch gemolkene Milch.</p>
+          <p>In die Fässer. Danach fülle ihn in Fässer und verschließe sie mit etwas Tuch; er soll nicht vor Ablauf eines Monats verspundet werden. Danach fülle ihn bei Bedarf mit Met auf, nicht mit neuem oder altem, sondern mit frischem, der fünf Wochen alt ist oder jünger.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="honey" orig="honoget" commodity="wikidata:Q10987" source="#fyndling-ingredient-registry">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient orig="vaxed oc wrikid">Wachs und Wabenreste (vom Honig)</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="laghen" commodity="wikidata:Q42527" source="#fyndling-ingredient-name">Würze (gesottene Flüssigkeit für den Honig)</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="ith äg" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Ei (nur für die Probe)</ingredient>
+            </item>
+            <item>
+              <ingredient orig="nya oc ferska dräggh">Hefe, neu und frisch</ingredient>
+            </item>
+            <item>
+              <ingredient orig="goda wtkorada malth">Malz, gut und ausgelesen (Getreideart nicht genannt)</ingredient>
+            </item>
+            <item>
+              <ingredient orig="en soa aff främsta vörthenne">erste Malzwürze, ein Schöpfgefäß voll auf drei Fässer Met</ingredient>
+            </item>
+            <item>
+              <ingredient orig="then som fersker är">frischer Met zum Auffüllen, höchstens fünf Wochen alt</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="asc-002">
+        <head>Claret: Würzwein mit Honig, durch Tuch und Beutel geklärt</head>
+        <div type="original" xml:id="asc-002-orig" xml:lang="und" corresp="#asc-002-trans">
+          <p>Ad faciendum claretum
+Primo tag til iiij stoop viin eth stop honog äller lithet minna ij lood kanel oc ij lood ingefära ij lood paradisakorn j otting aff j lood saffran, honaget laat siwda oc vel skwma oc laath thet sidan j eth reenth kaar oc laath vineth ther in til oc röör thet saman tag swa ffornempde crydde oc nogot viin j eth kaar oc riiff thet vel ganska grant genom eth cläde oc sla thet swa til vineth oc Honoget oc röör swa alt til saman oc slaa swa j en grannan säk oc thet som försth wtlöper laath thet ather j säkken swa länge thet warder ful clarth ffunnet etc</p>
+        </div>
+        <div type="translation" xml:id="asc-002-trans" xml:lang="de" corresp="#asc-002-orig">
+          <p>Zuerst nimm zu 4 Stop (etwa 5,2 l) Wein einen Stop (etwa 1,3 l) Honig oder etwas weniger, 2 Lot (etwa 26 g) Zimt und 2 Lot (etwa 26 g) Ingwer, 2 Lot (etwa 26 g) Paradieskörner und ein Achtel von einem Lot (etwa 1,7 g) Safran.</p>
+          <p>Den Honig lass sieden und schäume ihn gut ab. Gib ihn danach in ein sauberes Gefäß, gieße den Wein dazu und rühre es zusammen.</p>
+          <p>Nimm dann die genannten Gewürze und etwas Wein in ein Gefäß und reibe es gut und ganz fein durch ein Tuch. Gieße es so zum Wein und zum Honig und rühre alles zusammen.</p>
+          <p>Gieße es dann in einen feinen Filterbeutel, und was zuerst herausläuft, das lass wieder in den Beutel laufen, so lange, bis es ganz klar befunden wird.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item><ingredient en="wine" orig="iiij stoop viin" commodity="wikidata:Q282" source="#fyndling-ingredient-registry">Wein</ingredient> - 5.3 l</item>
+            <item><ingredient en="honey" orig="eth stop honog äller lithet minna" commodity="wikidata:Q10987" source="#fyndling-ingredient-registry">Honig</ingredient> - 1.3 l</item>
+            <item><ingredient en="cinnamon" orig="ij lood kanel" commodity="wikidata:Q28165" source="#fyndling-ingredient-name">Zimt</ingredient> - 26 g</item>
+            <item><ingredient en="ginger" orig="ij lood ingefära" commodity="wikidata:Q15046077" source="#fyndling-ingredient-registry">Ingwer</ingredient> - 26 g</item>
+            <item><ingredient en="grain of paradise" orig="ij lood paradisakorn" commodity="wikidata:Q1503476" source="#fyndling-ingredient-registry">Paradieskörner</ingredient> - 26 g</item>
+            <item><ingredient en="saffron" orig="j otting aff j lood saffran" commodity="wikidata:Q25434" source="#fyndling-ingredient-registry">Safran</ingredient> - 1.7 g</item>
+            <item>
+              <ingredient orig="nogot viin">Wein zum Durchreiben der Gewürze</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="asc-003">
+        <head>Salbeibier: Salbei ins frisch gefasste Bier</head>
+        <div type="original" xml:id="asc-003-orig" xml:lang="und" corresp="#asc-003-trans">
+          <p>⟨Jtem ad faciendum ypocras⟩
+Ad faciendum Saluie ööl
+Naar öleth är nytunnath thå kasta ij äller iij handfulla saluia j tunnana oc lath henne ther sidan
+i bliffua naar ölet är giorth tha syunker saluian på botnen j dreggena här van rentelen [något senare tillägg:] dhregh thet är nid ganghet till Brendhe wijn</p>
+        </div>
+        <div type="translation" xml:id="asc-003-trans" xml:lang="de" corresp="#asc-003-orig">
+          <p>Um Salbeibier zu machen. Wenn das Bier frisch ins Fass gefüllt ist, dann wirf zwei oder drei Handvoll Salbei ins Fass und lass ihn danach darin bleiben. Wenn das Bier fertig ist, sinkt der Salbei auf den Boden in die Hefe. Davon wird es rein.</p>
+          <p>Späterer Nachtrag: Die Hefe, die hinabgegangen ist, zum Branntwein.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="öleth">Bier, frisch ins Fass gefüllt</ingredient>
+            </item>
+            <item><ingredient orig="ij äller iij handfulla saluia">Echter Salbei</ingredient> - Handvoll</item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="asc-004">
+        <head>Vom Nutzen des Branntweins</head>
+        <div type="original" xml:id="asc-004-orig" xml:lang="und" corresp="#asc-004-trans">
+          <p>Om brännvins nytta
+Jpocras som var en dyr och kostelighen mästare i bokeligha konsth och serdelis i arstedia som är lekedom han haffuer fwnnedh listh och konstena huru man skal brenna thät vathneth som förlängher människiona liff Thät vatnith skal brennas aff rödha vine hwar ey thät haffuer han brenne thät aff hwita vine hwar ekke haffuer vin han brenne thät aff
+myödh eller goth öl Nar thu brenner thät aff vin tha far thu aff x mattor ena, aff myödenom xx mattor och aff olena samaledis om thät kraffto[g]th är
+Thätta är thät vatnis dygdh Försth är thät goth för ykthene ho thät nöther Thät är goth them thär adronar och senonar krwmpna then thär mädh sik smör och väther them thär mädher, hwar thät drikker thät fördriffuer förgifftilse, thät fördriffuer kräffthen som hether vppa latino cancer, thät fördriffuer ena handa sywko och kallas fistel ho thät drikker och sik thär mäder smör, thät stadgher och krafftoghan gör maghan och smälther väl i honom ho thät drikker om morgonen en lithen drik blandaden mädh vin eller vatn then daghen skal han ey smittas aff soth som honom dragher til dödhin Alth köth och annan maath lather thät vatneth smelta och ekke rotna, första man thät thär mädher stenker kringeth tha skal man thät aff twa, för en han thät sywdher eller ether eller thät vardher för krafftogth Vare thät sa ath man lathe thät i en dödhan man thär kwndhe inghen ondh lokth til koma Och kwnna han ey i mangh ar rotna Och skal thu merkia ena stora dygdh aff thenna vatnena läther man olio i thät hon sywnker til grwndha som andra ärther thät är goth för hovudh verk och sterker hiernan Thät är goth them thär marken haffuer i bakenom, och för hoffdeno thy han dräper them, thät är goth them marken haffuer i hareno om han väther thät thär vthi Thät läker the ondha howdhen thär man vardher försmadher före, thät dräper gnyther i harena och driffuer lys aff hoffdena,
+Thät är och goth före ögna verk ho sik thär mädher väther Och fördriffuer the ondha haren Thät stiller och flytandhe öghon, och fördriffuer blanadh i öghon och alla handha mal i öghon, Hwar sik thär mädher stryker om them, thät borth tagher alla handa krydhe och rätther syna makth alth thät thär varder lakth vthi Thät vpnygher onth vin och gör bätre, wardher thät gwtidh i förskaladh vin eller lakth tha komber thät ather til syna makth Thät fördriffuer och sywkdom aff lwngone och mältonom och lewerne Haffuer thu och noghen krankdom i liffueno när thu thät kenner tha gör eth plasther och veth thät väl i vineno och lägh thär a thu kenner värken, Thät är goth i öron them thär ekke höre blandath mädh enne roth som man plägher lathe vndher, Thät fördriffuer örna klank Thät fördriffuer fläkker aff ä[n]lithen och alla handa mal Hwar sik thär mädher smether thät fördriffuer alth thät ondha och kalla vädreth w maganom ok liffuer Thät fördriffuer liffuer byldh och stärker nywran Jtem ho som haffuer stenen i blädrone huru hardher eller gamal han är tha skal han drikka thätta vineth mädh andra vine blandath afftan och morghon twädelena skulu vare vin och tridia delin brenth vin han skal [ey] förgas, Thät gör och giffuer glath hierta Thät giffuer och gör eth fagerth och klarth anlithe hwar sik thär mädher smör Thät fördriffuer eth swagerth modh och giffuer frydh när man drikker om morgonom mädh andra vine mänkth Thät är goth them blodith faller för öronen och ey fa väl hörth han skal lathe thät i öronen Thät är och goth för
+ondan andha och gör honom godhan Hwa som onth haffuer i maghan han skal drikka thät och vätha i the bomwl eller eth linedh klädhe och lägghe thät vppa nafflan Thät är och goth för fallandis sothene ho thät drikker blandath mädh andra vine Thät moghnar och heta boldha och andra byldh och bryther them Thät är och goth för tanna värk tha skal man halla thär litidh aff i mwnnen en litzla stwndh och lathe thät ather vtlöpa, och göre sa twa resor, iij eller iiij eller mera effther the som värkin är stoor til han skal borth gha Thät är goth them som ekke getidh väl ätidh och smälther väl i magha Thät är goth them bwkin sullin är thät fördriffuer vatusothena then thät ikkeliga drikker och smöria sik thär mädher Thät är goth them thär tänder haffua hola och lösa thät fästher them, och twa them thär mäder Thät är goth quinnom som vfrw[k]thsama äre aff kaldha saker eller natura thät gör them varma Thät är goth them maledh vil förgha och hwesser thät Thät är goth them sigh haffua förrykth i lidomen them skal man thär mädher twa Thät är goth för alla stynghie och krankheth i liffrena, Thät fordriffuer the hender heta äre som the brwnno Thätta äre dygdena aff brändho vinena nogoth aff them thär före hether thät liffuande vatn thy ath thät lenar människio för manga handa krankheth och thy kalladis thät aff mästarom arstedia en moder Amen</p>
+        </div>
+        <div type="translation" xml:id="asc-004-trans" xml:lang="de" corresp="#asc-004-orig">
+          <p>Hippokrates, der ein werter und kostbarer Meister in der Buchgelehrsamkeit war und besonders in der Arzneikunst, das ist Heilkunde, hat die Fertigkeit und die Kunst gefunden, wie man das Wasser brennen soll, das das Leben der Menschen verlängert.</p>
+          <p>Dieses Wasser soll aus rotem Wein gebrannt werden. Wer den nicht hat, der brenne es aus weißem Wein. Wer keinen Wein hat, der brenne es aus Met oder gutem Bier. Wenn du es aus Wein brennst, so bekommst du aus 10 Maß eines, aus dem Met aus 20 Maß, und aus dem Bier ebenso, wenn es kräftig ist.</p>
+          <p>Dies ist die Tugend des Wassers. Erstens ist es gut gegen die Gicht, wer es gebraucht. Es ist gut für die, denen Adern und Sehnen sich krümmen, wer sich damit einreibt und sie damit benetzt. Wer es trinkt, dem vertreibt es Vergiftung. Es vertreibt den Krebs, der auf Latein cancer heißt. Es vertreibt eine Art Krankheit, die Fistel genannt wird, wer es trinkt und sich damit einreibt. Es festigt den Magen und macht ihn kräftig und verdaut gut in ihm, wer morgens einen kleinen Trunk davon trinkt, gemischt mit Wein oder Wasser; an diesem Tag soll er nicht von Krankheit angesteckt werden, die ihn zum Tode zieht.</p>
+          <p>Alles Fleisch und andere Speise lässt das Wasser verdauen und nicht faulen. Wenn man es zuerst damit ringsum besprengt, so soll man es abwaschen, bevor man es siedet oder isst, sonst wird es zu stark. Wäre es so, dass man es in einen toten Mann gäbe, so könnte kein übler Geruch dazukommen, und er könnte in vielen Jahren nicht verwesen. Und du sollst eine große Tugend dieses Wassers bemerken: Gibt man Öl hinein, so sinkt es zu Boden wie Erbsen. Es ist gut gegen Kopfschmerz und stärkt das Gehirn.</p>
+          <p>Es ist gut für die, die Maden im Hinterteil haben, und für die Köpfe, denn es tötet sie. Es ist gut für die, die Maden im Haar haben, wenn er es darin benetzt. Es heilt die bösen Köpfe, derentwegen man verachtet wird. Es tötet die Nissen im Haar und vertreibt die Läuse von den Köpfen.</p>
+          <p>Es ist auch gut gegen Augenschmerz, wer sich damit benetzt, und es vertreibt die bösen Haare. Es stillt auch fließende Augen und vertreibt Trübung in den Augen und allerlei Flecken in den Augen, wer es sich um sie herum streicht. Es nimmt allerlei Kräuter weg und stellt die Kraft von allem wieder her, was darin hineingelegt wird. Es erneuert schlechten Wein und macht ihn besser; wird es in schal gewordenen Wein gegossen oder gelegt, so kommt er wieder zu seiner Kraft. Es vertreibt auch Krankheit von Lunge, Milz und Leber.</p>
+          <p>Hast du irgendeine Krankheit im Leib, wenn du sie spürst, so mach ein Pflaster und feuchte es gut in dem Wein und lege es dorthin, wo du den Schmerz spürst. Es ist gut in den Ohren derer, die nicht hören, gemischt mit einer Wurzel, die man darunter zu geben pflegt. Es vertreibt das Klingen der Ohren. Es vertreibt Flecken aus dem Antlitz und allerlei Male. Wer sich damit einreibt, dem vertreibt es alles Üble und den kalten Wind in Magen und Leber. Es vertreibt Leberbeulen und stärkt die Nieren.</p>
+          <p>Ebenso: Wer den Stein in der Blase hat, wie hart oder alt er auch sei, der soll diesen Wein mit anderem Wein gemischt trinken, abends und morgens; zwei Teile sollen Wein sein und der dritte Teil gebrannter Wein. Er soll [nicht] zugrunde gehen. Es macht und gibt ein frohes Herz. Es gibt und macht ein schönes und klares Antlitz, wer sich damit einreibt. Es vertreibt einen schwachen Mut und gibt Freude, wenn man es morgens mit anderem Wein gemengt trinkt. Es ist gut für die, denen das Blut vor die Ohren fällt und die nicht gut hören: Er soll es in die Ohren geben. Es ist auch gut gegen üblen Atem und macht ihn gut.</p>
+          <p>Wer Übel im Magen hat, der soll es trinken und Baumwolle oder ein leinenes Tuch darin tränken und das auf den Nabel legen. Es ist auch gut gegen die Fallsucht, wer es mit anderem Wein gemischt trinkt. Es reift heiße Beulen und andere Beulen und bricht sie auf. Es ist auch gut gegen Zahnschmerz: Dann soll man ein wenig davon eine kleine Weile im Mund halten und es wieder auslaufen lassen, und das zweimal, drei- oder viermal oder öfter tun, je nachdem wie groß der Schmerz ist, bis er weggeht.</p>
+          <p>Es ist gut für die, die nicht gut essen können, und es verdaut gut im Magen. Es ist gut für die, deren Bauch geschwollen ist; es vertreibt die Wassersucht, wer es beständig trinkt und sich damit einschmiert. Es ist gut für die, die hohle und lose Zähne haben: Es festigt sie, und man wasche sie damit. Es ist gut für Frauen, die aus kalten Ursachen oder von Natur unfruchtbar sind; es macht sie warm. Es ist gut für die, denen die Sprache vergehen will, und es schärft sie. Es ist gut für die, die sich in den Gliedern verrenkt haben; die soll man damit waschen. Es ist gut gegen alle Stiche und Krankheit der Leber. Es vertreibt es, wenn die Hände heiß sind, als ob sie brennten.</p>
+          <p>Dies sind die Tugenden des gebrannten Weins, ein Teil davon. Darum heißt es das lebendige Wasser, weil es dem Menschen bei vielerlei Krankheit Linderung bringt, und darum wurde es von den Meistern der Arzneikunst eine Mutter genannt. Amen.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="rödha vine">Rotwein</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="hwita vine" commodity="wikidata:Q282" source="#fyndling-ingredient-registry">Weißwein</ingredient>
+            </item>
+            <item>
+              <ingredient orig="myödh">Met</ingredient>
+            </item>
+            <item>
+              <ingredient en="beer" orig="goth öl" commodity="wikidata:Q44" source="#fyndling-ingredient-name">Bier</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="asc-005">
+        <head>Speisefolge an einem nicht mehr lesbaren Ort (Suppe mit Fett, Weißkohl mit Schweinefleisch, Räucherfleisch)</head>
+        <div type="original" xml:id="asc-005-orig" xml:lang="und" corresp="#asc-005-trans" subtype="excerpt">
+          <p>fercula generalia et modus viuendi in [</p>
+          <p><gap reason="editorial-excerpt"/></p>
+          <p><gap reason="editorial-excerpt"/>.]
+Primo offe cum vnguine 2° ferst köth lithet saltat 3° hwit ka[al] litet sodh oc öwerst j stykke ferst Swinaköth [</p>
+          <p><gap reason="editorial-excerpt"/>.] 4° [</p>
+          <p><gap reason="editorial-excerpt"/>.] oc j salitter vin oc pepra medh [</p>
+          <p><gap reason="editorial-excerpt"/>]thenne, vltimo loco rökt kok[öth] medh sood lithet</p>
+        </div>
+        <div type="translation" xml:id="asc-005-trans" xml:lang="de" corresp="#asc-005-orig">
+          <p>Die gewöhnlichen Gerichte und die Lebensweise in […].</p>
+          <p>Erstens: Suppe mit Fett.</p>
+          <p>Zweitens: frisches Fleisch, ein wenig gesalzen.</p>
+          <p>Drittens: Weißkohl mit ein wenig Brühe, und obenauf ein Stück frisches Schweinefleisch […].</p>
+          <p>Viertens: […] und in salitter Wein und Pfeffer mit […]thenne.</p>
+          <p>Zuletzt: geräuchertes Kochfleisch mit ein wenig Brühe.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="offe cum vnguine">Suppe mit Fett</ingredient>
+            </item>
+            <item>
+              <ingredient en="meat" orig="ferst köth lithet saltat" commodity="wikidata:Q10990" source="#fyndling-ingredient-context">Frisches Fleisch, ein wenig gesalzen</ingredient>
+            </item>
+            <item>
+              <ingredient en="stock" orig="hwit ka[al] litet sodh" commodity="wikidata:Q3075310" source="#fyndling-ingredient-context">Weißkohl mit ein wenig Brühe</ingredient>
+            </item>
+            <item>
+              <ingredient en="pork" orig="j stykke ferst Swinaköth" commodity="wikidata:Q191768" source="#fyndling-ingredient-context">Frisches Schweinefleisch</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="vin" commodity="wikidata:Q282" source="#fyndling-ingredient-registry">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="pepper" orig="pepra" commodity="wikidata:Q3143131" source="#fyndling-ingredient-registry">Pfeffer</ingredient>
+            </item>
+            <item>
+              <ingredient en="stock" orig="rökt kok[öth] medh sood lithet" commodity="wikidata:Q3075310" source="#fyndling-ingredient-context">Geräuchertes Kochfleisch mit ein wenig Brühe</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="asc-006">
+        <head>Speisefolgen in Nürnberg: Fischtag, Christtag und weitere Gerichte</head>
+        <div type="original" xml:id="asc-006-orig" xml:lang="und" corresp="#asc-006-trans" subtype="excerpt">
+          <p>Jtem more nurenbergensi fercula generalia
+Primo suffen de pane triticio et oleo 2° fersk fisk medh salt a[</p>
+          <p><gap reason="editorial-excerpt"/>] ofiellat skarpt sodna medh viin, 3° sma skorna roffuar medh g[</p>
+          <p><gap reason="editorial-excerpt"/>] olia 4° fersk fisk medh swart sood, oc ther j neglicor oc pudr[ada] valnötter oc äple, et hoc generaliter in hospiciis in diebus piscium Jtem [före?] hwar räth tages op trätallercor som liggia paa tentallercor et v[</p>
+          <p><gap reason="editorial-excerpt"/>] obosa arborea munda, Sed ante presentacionem pomorum et nucium tagas alla tallercor, post ammocionem mensalis apportatur aqua in pelui et p[onatur] in mensa Jtem in mensa dantur 2cia vina lutter vin in vitris mu[</p>
+          <p><gap reason="editorial-excerpt"/>] in crucibus uel stopis argenteis
+## Jtem ibidem die natiuitatis christi
+Primo eth sudet kalffuahwffuet medh salt oc vatn vthan krydde 2° kookötth medh lithet sood salt oc vatn j [½] färst oc j nyrökt 3° hwudkaal cloffuen j fiärdunga vel suden medh feeth färsk maat oc öwerst et stykke färst fetth swinaköth aff reffuen, et sic leua omnibus obosis concludebatur cum caseo et fructibus more solito
+## Jtem ibidem aliquociens
+Jtem galree aff iarpar medh swart sodh
+Jtem smaa skorna sodna roffuor medh osalt smör oc öwärst opp[a] än eggekaku
+Jtem galree giorth paa grisakötth
+Jtem sma fogla stecta orensada, tessliges siwdas the medh sodh</p>
+        </div>
+        <div type="translation" xml:id="asc-006-trans" xml:lang="de" corresp="#asc-006-orig">
+          <p>Nürnberg: Ebenso die gewöhnlichen Gerichte nach Nürnberger Art.</p>
+          <p>Erstens: Suppe aus Weizenbrot und Öl.</p>
+          <p>Zweitens: frischer Fisch mit Salz […], nicht geschuppt, scharf gesotten mit Wein.</p>
+          <p>Drittens: klein geschnittene Rüben mit [gutem] Öl.</p>
+          <p>Viertens: frischer Fisch mit schwarzer Brühe, und darin Nelken und gepulverte Walnüsse und Äpfel. Und dies gewöhnlich in den Herbergen an Fischtagen.</p>
+          <p>Ebenso werden [vor] jedem Gang die Holzteller abgenommen, die auf Zinntellern liegen, und […] saubere Holzteller. Vor dem Auftragen der Äpfel und Nüsse aber werden alle Teller weggenommen. Nach dem Abnehmen des Tischtuchs wird Wasser in einem Becken gebracht und auf den Tisch gestellt. Ebenso werden bei Tisch zweierlei Weine gegeben: reiner Wein in Gläsern, mu[…] in Krügen oder silbernen Stopen.</p>
+          <p>Ebenda am Christtag:</p>
+          <p>Erstens: ein gesottener Kalbskopf mit Salz und Wasser, ohne Gewürz.</p>
+          <p>Zweitens: Kochfleisch mit wenig Brühe, Salz und Wasser, halb frisch und halb frisch geräuchert.</p>
+          <p>Drittens: Kopfkohl, in Viertel gespalten, gut gesotten mit fetter frischer Speise, und obenauf ein Stück frisches fettes Schweinefleisch von der Rippe. Und so wurde, nachdem alle Teller [abgehoben waren], nach gewohnter Sitte mit Käse und Früchten beschlossen.</p>
+          <p>Ebenda bisweilen: Sülze von Haselhühnern mit schwarzer Brühe.</p>
+          <p>Ebenso klein geschnittene, gesottene Rüben mit ungesalzener Butter und obenauf ein Eierkuchen.</p>
+          <p>Ebenso Sülze, aus Schweinefleisch gemacht.</p>
+          <p>Ebenso kleine Vögel, gebraten, nicht ausgenommen; ebenso werden sie mit Brühe gesotten.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="pane triticio">Weizenbrot</ingredient>
+            </item>
+            <item>
+              <ingredient en="cooking oil" orig="oleo" commodity="wikidata:Q427457" source="#fyndling-ingredient-registry">Öl</ingredient>
+            </item>
+            <item>
+              <ingredient orig="fersk fisk">Fisch, frisch</ingredient>
+            </item>
+            <item>
+              <ingredient en="table salt" orig="salt" commodity="wikidata:Q11254" source="#fyndling-ingredient-registry">Salz</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="viin" commodity="wikidata:Q282" source="#fyndling-ingredient-registry">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="turnip" orig="roffuar" commodity="wikidata:Q3916957" source="#fyndling-ingredient-name">Rüben</ingredient>
+            </item>
+            <item>
+              <ingredient en="stock" orig="swart sood" commodity="wikidata:Q3075310" source="#fyndling-ingredient-context">Schwarze Brühe</ingredient>
+            </item>
+            <item>
+              <ingredient en="clove" orig="neglicor" commodity="wikidata:Q15622897" source="#fyndling-ingredient-name">Nelken</ingredient>
+            </item>
+            <item>
+              <ingredient orig="valnötter">Walnüsse</ingredient>
+            </item>
+            <item>
+              <ingredient en="apple" orig="äple" commodity="wikidata:Q89" source="#fyndling-ingredient-registry">Äpfel</ingredient>
+            </item>
+            <item>
+              <ingredient en="nut" orig="nucium" commodity="wikidata:Q11009" source="#fyndling-ingredient-name">Nüsse</ingredient>
+            </item>
+            <item>
+              <ingredient orig="lutter vin">Wein, rein</ingredient>
+            </item>
+            <item>
+              <ingredient en="calf head" orig="kalffuahwffuet" commodity="wikidata:Q1542282" source="#fyndling-ingredient-name">Kalbskopf</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="vatn" commodity="wikidata:Q283" source="#fyndling-ingredient-registry">Wasser</ingredient>
+            </item>
+            <item>
+              <ingredient en="boiling meat" orig="kookötth">Kochfleisch</ingredient>
+            </item>
+            <item>
+              <ingredient orig="hwudkaal">Kopfkohl</ingredient>
+            </item>
+            <item>
+              <ingredient en="pork" orig="fetth swinaköth aff reffuen" commodity="wikidata:Q191768" source="#fyndling-ingredient-context">Schweinefleisch, fett, von der Rippe</ingredient>
+            </item>
+            <item>
+              <ingredient en="cheese" orig="caseo" commodity="wikidata:Q10943" source="#fyndling-ingredient-registry">Käse</ingredient>
+            </item>
+            <item>
+              <ingredient orig="fructibus">Früchte</ingredient>
+            </item>
+            <item>
+              <ingredient en="hazel grouse" orig="iarpar" commodity="wikidata:Q182761" source="#fyndling-ingredient-name">Haselhühner</ingredient>
+            </item>
+            <item>
+              <ingredient orig="osalt smör">Butter, ungesalzen</ingredient>
+            </item>
+            <item>
+              <ingredient orig="eggekaku">Eierkuchen</ingredient>
+            </item>
+            <item>
+              <ingredient en="pork" orig="grisakötth" commodity="wikidata:Q191768" source="#fyndling-ingredient-context">Schweinefleisch</ingredient>
+            </item>
+            <item>
+              <ingredient en="small poultry" orig="sma fogla" commodity="wikidata:Q107262076" source="#fyndling-ingredient-name">Kleine Vögel</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="asc-007">
+        <head>Gerichte in Bayern und Leipzig</head>
+        <div type="original" xml:id="asc-007-orig" xml:lang="und" corresp="#asc-007-trans" subtype="excerpt">
+          <p>Jn bawaria
+Jtem smaa ploccat oc wel blötth bergira fisk suden medh clwffuen som ferska fiska medh sood oc ther j good sööth olia är j god räth
+## Jtem in lipsk
+Jtem til steek syltat faaramiölk j salsar
+Jtem rätikia riffuen j blankt vijn
+Jtem haffreff sodna tälingor lagda j röth vin oc sidan sk[</p>
+          <p><gap reason="editorial-excerpt"/>.] j salsar giffuas oc medh steek, tesliges j nurenberg
+Jtem steekt äple oc sidan rensath oc stötth sma oc opsudeth medh osalt smör giffs til saman medh sma bacada fiska medh miöl stänkte oc stecta j olia eller osalt smör
+Jtem riis siudet medh vatn oc flotth tunt som velling är oc j räth autem rome addito saffrano
+Jtem til collass bacada munka beströdda medh succher
+Jtem confect pa ingefära oc cobeber mandel anis canelbark</p>
+        </div>
+        <div type="translation" xml:id="asc-007-trans" xml:lang="de" corresp="#asc-007-orig">
+          <p>In Bayern: Ebenso klein gehackter und gut eingeweichter Bergener Fisch, mit dem Kloben gesotten wie frische Fische mit Brühe, und darin gutes süßes Öl. Das ist ein gutes Gericht.</p>
+          <p>In Leipzig: Ebenso zum Braten: eingesülzte Schafsmilch in Saucenschälchen.</p>
+          <p>Ebenso Rettich, gerieben, in Weißwein.</p>
+          <p>Ebenso haffreff, gesottene Knäkenten, in Rotwein gelegt und danach [geschnitten], in Saucenschälchen gereicht und auch zum Braten; ebenso in Nürnberg.</p>
+          <p>Ebenso gebratene Äpfel, danach geputzt, klein gestoßen und mit ungesalzener Butter aufgekocht. Sie werden zusammen gereicht mit kleinen gebackenen Fischen, mit Mehl bestäubt und in Öl oder ungesalzener Butter gebraten.</p>
+          <p>Ebenso Reis, mit Wasser und Fett gesotten, dünn, wie Välling ist, und das ist ein Gericht; in Rom aber unter Zugabe von Safran.</p>
+          <p>Ebenso zur Kollation gebackene Krapfen, mit Zucker bestreut.</p>
+          <p>Ebenso Konfekt aus Ingwer, Kubeben, Mandeln, Anis und Zimtrinde.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="bergira fisk">Bergener Fisch (Stockfisch)</ingredient>
+            </item>
+            <item>
+              <ingredient orig="good sööth olia">Öl, süß</ingredient>
+            </item>
+            <item>
+              <ingredient orig="faaramiölk">Schafsmilch, eingesülzt</ingredient>
+            </item>
+            <item>
+              <ingredient en="radish" orig="rätikia" commodity="wikidata:Q33669098" source="#fyndling-ingredient-name">Rettich</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="blankt vijn" commodity="wikidata:Q282" source="#fyndling-ingredient-registry">Weißwein</ingredient>
+            </item>
+            <item>
+              <ingredient orig="tälingor">Knäkenten (Deutung unsicher)</ingredient>
+            </item>
+            <item>
+              <ingredient orig="röth vin">Rotwein</ingredient>
+            </item>
+            <item>
+              <ingredient orig="steekt äple">Äpfel, gebraten</ingredient>
+            </item>
+            <item>
+              <ingredient orig="osalt smör">Butter, ungesalzen</ingredient>
+            </item>
+            <item>
+              <ingredient orig="sma bacada fiska">Kleine Fische, gebacken</ingredient>
+            </item>
+            <item>
+              <ingredient en="flour" orig="miöl" commodity="wikidata:Q36465" source="#fyndling-ingredient-registry">Mehl</ingredient>
+            </item>
+            <item>
+              <ingredient en="rice" orig="riis" commodity="wikidata:Q5090" source="#fyndling-ingredient-name">Reis</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="vatn" commodity="wikidata:Q283" source="#fyndling-ingredient-registry">Wasser</ingredient>
+            </item>
+            <item>
+              <ingredient orig="flotth">Fett</ingredient>
+            </item>
+            <item>
+              <ingredient en="saffron" orig="saffrano" commodity="wikidata:Q25434" source="#fyndling-ingredient-registry">Safran</ingredient>
+            </item>
+            <item>
+              <ingredient orig="bacada munka">Krapfen, gebacken</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="succher" commodity="wikidata:Q57656231" source="#fyndling-ingredient-registry">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient en="ginger" orig="ingefära" commodity="wikidata:Q15046077" source="#fyndling-ingredient-registry">Ingwer</ingredient>
+            </item>
+            <item>
+              <ingredient en="cubeb" orig="cobeber" commodity="wikidata:Q161927" source="#fyndling-ingredient-name">Kubeben</ingredient>
+            </item>
+            <item>
+              <ingredient en="almond" orig="mandel" commodity="wikidata:Q184357" source="#corema-ingredient-index">Mandeln</ingredient>
+            </item>
+            <item>
+              <ingredient en="anise" orig="anis" commodity="wikidata:Q33873455" source="#corema-ingredient-index">Anis</ingredient>
+            </item>
+            <item>
+              <ingredient en="cinnamon" orig="canelbark" commodity="wikidata:Q28165" source="#fyndling-ingredient-name">Zimtrinde</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="asc-008">
+        <head>Gerichte in Vissenborg, Innsbruck, Verdeya und Branciola</head>
+        <div type="original" xml:id="asc-008-orig" xml:lang="und" corresp="#asc-008-trans">
+          <p>Jtem i vissenborg smafogla sodna medh röth viin oc neglicor rare
+## i[n]sbruc
+Jtem sod aff rötth vin oc ther j hönsa kräffuor oc bacat äller steekt äg, oc gramunka ther j vthan harda oc innan blöta
+## Jn verdeya
+Jtem Smafogla steekta oc steekhet färsk mätister nyrökt steekt paa eth faath oc ther til syltat faramiölk
+Jtem kaluahuffuet sudet medh salt oc vatn oc hiärnen bepudrath medh ingefära
+Jtem raa rätikia i skiffuor oc salath ther owan oppa
+## Jn branciola
+Jtem stekter löök cloffuen i fiärdunga medh sudne butnar kalla lagda j vinätikia cum modico oleo
+Jtem beta heelsuden lagd op i hoop oc owan oppa j stykke bergena fisk heelt oc stekt oc medh stekta skanska siller paa fat breddena
+Jtem raa roffuor äller rätikior skoren i skiffuor oc ther oppa suden butnar kaall medh ätikia oc olia, in leuigo</p>
+        </div>
+        <div type="translation" xml:id="asc-008-trans" xml:lang="de" corresp="#asc-008-orig">
+          <p>In Vissenborg: Item Kleinvögel, gesotten mit Rotwein und sparsam mit Nelken.</p>
+          <p>Innsbruck: Item ein Sud aus Rotwein, darin Hühnerkröpfe und gebackene oder gebratene Eier, und darin Gramunka, außen hart und innen weich.</p>
+          <p>In Verdeya: Item Kleinvögel, gebraten, und bratheiße frische Medisterwurst, frisch geräuchert, gebraten, auf einer Schüssel, und dazu eingesülzte Schafsmilch.</p>
+          <p>Item ein Kalbskopf, gesotten mit Salz und Wasser, und das Hirn mit Ingwer bestreut.</p>
+          <p>Item roher Rettich in Scheiben und Salat obenauf.</p>
+          <p>In Branciola: Item gebratene Zwiebeln, in Viertel gespalten, mit gesottenen Böden, kalt, in Weinessig gelegt, mit ein wenig Öl.</p>
+          <p>Item Bete, ganz gesotten, zu einem Haufen gelegt, und obenauf ein Stück Bergener Fisch, ganz und gebraten, und gebratene Schonen-Heringe auf dem Rand der Schüssel.</p>
+          <p>Item rohe Rüben oder Rettiche, in Scheiben geschnitten, und darauf gesottene Böden, kalt, mit Essig und Öl, in Leuigo.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="smafogla">Kleinvögel</ingredient>
+            </item>
+            <item>
+              <ingredient orig="röth viin">Rotwein</ingredient>
+            </item>
+            <item>
+              <ingredient en="clove" orig="neglicor" commodity="wikidata:Q15622897" source="#fyndling-ingredient-name">Nelken</ingredient>
+            </item>
+            <item>
+              <ingredient orig="hönsa kräffuor">Hühnerkröpfe</ingredient>
+            </item>
+            <item>
+              <ingredient orig="äg">Eier, gebacken oder gebraten</ingredient>
+            </item>
+            <item>
+              <ingredient orig="gramunka">Gramunka</ingredient>
+            </item>
+            <item>
+              <ingredient orig="färsk mätister nyrökt">Medisterwurst, frisch geräuchert</ingredient>
+            </item>
+            <item>
+              <ingredient orig="syltat faramiölk">Schafsmilch, eingesülzt</ingredient>
+            </item>
+            <item>
+              <ingredient en="calf head" orig="kaluahuffuet" commodity="wikidata:Q1542282" source="#fyndling-ingredient-name">Kalbskopf</ingredient>
+            </item>
+            <item>
+              <ingredient en="table salt" orig="salt" commodity="wikidata:Q11254" source="#fyndling-ingredient-registry">Salz</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="vatn" commodity="wikidata:Q283" source="#fyndling-ingredient-registry">Wasser</ingredient>
+            </item>
+            <item>
+              <ingredient en="calf's brains" orig="hiärnen" commodity="wikidata:Q107246449" source="#fyndling-ingredient-name">Kalbshirn</ingredient>
+            </item>
+            <item>
+              <ingredient en="ginger" orig="ingefära" commodity="wikidata:Q15046077" source="#fyndling-ingredient-registry">Ingwer</ingredient>
+            </item>
+            <item>
+              <ingredient orig="raa rätikia">Rettich, roh</ingredient>
+            </item>
+            <item>
+              <ingredient orig="salath">Salat</ingredient>
+            </item>
+            <item>
+              <ingredient orig="stekter löök">Zwiebeln, gebraten</ingredient>
+            </item>
+            <item>
+              <ingredient orig="sudne butnar">Böden, gesotten</ingredient>
+            </item>
+            <item>
+              <ingredient en="vinegar" orig="vinätikia" commodity="wikidata:Q41354" source="#fyndling-ingredient-name">Weinessig</ingredient>
+            </item>
+            <item>
+              <ingredient en="cooking oil" orig="cum modico oleo" commodity="wikidata:Q427457" source="#fyndling-ingredient-registry">Öl</ingredient>
+            </item>
+            <item>
+              <ingredient orig="beta heelsuden">Bete, ganz gesotten</ingredient>
+            </item>
+            <item>
+              <ingredient orig="bergena fisk">Bergener Fisch (Stockfisch)</ingredient>
+            </item>
+            <item>
+              <ingredient orig="skanska siller">Schonen-Heringe</ingredient>
+            </item>
+            <item>
+              <ingredient orig="raa roffuor">Rüben, roh</ingredient>
+            </item>
+            <item>
+              <ingredient orig="butnar kaall">gesottene Böden, kalt</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="asc-009">
+        <head>Speisefolge in Venedig: Tischgerät, Fischtag und Abendessen</head>
+        <div type="original" xml:id="asc-009-orig" xml:lang="und" corresp="#asc-009-trans">
+          <p>Venetiis
+Primo quadranguli obesi stannej et desuper arborej more solito Jtem ij obesa stannea pro bocalibus deinde cum quolibet obeso cultellus paris valens Jtem die piscium in prandio j owm pro viro Jtem carpor medh swart sood oc neglicor 3° granarisi cum pernis et scilicet assatis vino impositis demum poma et ficus et auellane contrite Jtem coclearia arborea
+Jtem alio in vespere sallat, ferska fiska sodna medh vin oc salt Jtem assata poma diuisa sucaro et aniso respersa, deinde caseus</p>
+        </div>
+        <div type="translation" xml:id="asc-009-trans" xml:lang="de" corresp="#asc-009-orig">
+          <p>In Venedig, erstens: viereckige Zinnteller und darüber hölzerne, wie üblich. Ebenso zwei Zinnteller für die Krüge. Dann zu jedem Teller ein Messer von gleichem Wert.</p>
+          <p>Ebenso am Fischtag zum Mittagessen: ein Ei für jeden Mann. Ebenso Karpfen mit schwarzer Brühe und Nelken.</p>
+          <p>Drittens: Reis mit Schinken, und zwar gebratenen, in Wein gelegten.</p>
+          <p>Zuletzt: Äpfel und Feigen und zerstoßene Haselnüsse. Ebenso hölzerne Löffel.</p>
+          <p>Ebenso ein andermal am Abend: Salat, frische Fische, gesotten mit Wein und Salz. Ebenso gebratene Äpfel, geteilt, mit Zucker und Anis bestreut, danach Käse.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="chicken egg" orig="j owm" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Ei</ingredient>
+            </item>
+            <item>
+              <ingredient en="carp" orig="carpor" commodity="wikidata:Q83355448" source="#fyndling-ingredient-name">Karpfen</ingredient>
+            </item>
+            <item>
+              <ingredient en="stock" orig="swart sood" commodity="wikidata:Q3075310" source="#fyndling-ingredient-context">Schwarze Brühe</ingredient>
+            </item>
+            <item>
+              <ingredient en="clove" orig="neglicor" commodity="wikidata:Q15622897" source="#fyndling-ingredient-name">Nelken</ingredient>
+            </item>
+            <item>
+              <ingredient en="rice" orig="granarisi" commodity="wikidata:Q5090" source="#fyndling-ingredient-name">Reis</ingredient>
+            </item>
+            <item>
+              <ingredient orig="pernis">Schinken, gebraten, in Wein gelegt</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="vino" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="apple" orig="poma" commodity="wikidata:Q89" source="#fyndling-ingredient-registry">Äpfel</ingredient>
+            </item>
+            <item>
+              <ingredient en="fig" orig="ficus" commodity="wikidata:Q2746643" source="#fyndling-ingredient-name">Feigen</ingredient>
+            </item>
+            <item>
+              <ingredient orig="auellane contrite">Haselnüsse, zerstoßen</ingredient>
+            </item>
+            <item>
+              <ingredient orig="sallat">Salat</ingredient>
+            </item>
+            <item>
+              <ingredient orig="ferska fiska">Frische Fische, gesotten</ingredient>
+            </item>
+            <item>
+              <ingredient en="table salt" orig="salt" commodity="wikidata:Q11254" source="#fyndling-ingredient-registry">Salz</ingredient>
+            </item>
+            <item>
+              <ingredient en="sugar" orig="sucaro">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient en="anise" orig="aniso" commodity="wikidata:Q33873455" source="#fyndling-ingredient-name">Anis</ingredient>
+            </item>
+            <item>
+              <ingredient en="cheese" orig="caseus" commodity="wikidata:Q10943" source="#fyndling-ingredient-registry">Käse</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#asc-001-trans" resp="#fyndling">Was ist das? Ein Met, der mit Hefe vergoren und in Fässern gelagert wird. Honig- und Wassermengen nennt der Text nicht; die Stärke stellt man allein mit dem Ei ein, und die Stärke entscheidet über die Lagerzeit.
+
+Waben und Würze. Der Honig kommt mit Wachs und Wabenresten. Sie werden in der gesottenen Würze ausgespült, sodass der anhaftende Honig in die Würze geht; dann siedet man den Honig mit Würze und schäumt ab wie bei einer Fleischbrühe. Die übrige Würze kühlt in vielen Gefäßen, bis man die Hände hineinhalten kann, und kommt erst dann zum Honig.
+
+Die Eierprobe. Das Ei kommt in die abgekühlte Mischung. Der Text nennt drei Marken: ein Drittel des Eis über der Würze, so viel wie ein rheinischer Gulden, so viel wie ein Örtug. Je mehr herausragt, desto stärker der Met und desto länger soll er liegen: zwei Jahre, ein Jahr, oder er hält sich nicht lange. Heute weiß man, dass eine Flüssigkeit mit mehr gelöstem Honig dichter ist und das Ei höher trägt; Messwerte gibt der Text nicht her.
+
+Die Gärung. Die Hefe kommt bei der Wärme frisch gemolkener Milch dazu, und der Text warnt ausdrücklich vor einer heißen Gärung. Zugedeckt gärt der Ansatz mindestens neun Tage. Am dritten Tag kommt ein Schöpfgefäß voll der ersten Würze aus frischem Malz dazu, ebenfalls auf Milchwärme gekühlt. Wie viel ein Schöpfgefäß fasst, sagt der Text nicht; auf drei Fässer ist es ein Zusatz, keine Bierwürze als Grundlage.
+
+Die Fässer. In den Fässern bleibt der Met einen Monat nur mit Tuch verschlossen und wird erst danach verspundet. Nachgefüllt wird nur mit frischem Met, der höchstens fünf Wochen alt ist. Heute würde man sagen: das noch gärende Fass muss Gas abgeben können; fest verschlossen kann es unter Druck geraten.
+
+Praxis. Für einen Nachbau muss man Honig- und Wassermenge selbst festlegen und mit dem Ei prüfen. Der Text verlangt nur neue, frische Hefe; heute nimmt man Bier-, Met- oder Weinhefe. Den Malzzusatz kann man mit einer kleinen, frisch gemaischten Würze aus Braumalz nachstellen. Das Gärgefäß in der ersten Zeit nur locker verschließen.</note>
+        <note type="gloss" target="#asc-001-orig" n="laghen" resp="#fyndling">Die Würze: die Flüssigkeit, in der Wachs und Waben ausgespült werden und mit der der Honig siedet. Wie viel davon und woraus sie besteht, sagt der Text nicht.</note>
+        <note type="gloss" target="#asc-001-orig" n="rinsk gylle" resp="#fyndling">Rheinischer Gulden, eine Goldmünze. Gemeint ist ihre Größe: so viel vom Ei ragt über die Würze.</note>
+        <note type="gloss" target="#asc-001-orig" n="ortug" resp="#fyndling">Örtug, eine kleine schwedische Münze. Auch hier zählt nur die Größe; die Reihe Drittel, Gulden, Örtug geht von stark zu schwach.</note>
+        <note type="gloss" target="#asc-001-orig" n="tynnor" resp="#fyndling">Fass, zugleich Hohlmaß (schwedisch tunna, deutsch Tonne). Die metrische Angabe folgt dem Stockholmer Maß des 19. Jahrhunderts (Tonne etwa 125 l); wie groß ein solches Fass um 1500 war, ist nicht genau bekannt.</note>
+        <note type="interpretive_choice" target="#asc-001-orig" n="Lesung und Lücken (Handschrift bl. 144r)" resp="#fyndling" subtype="philological">Die Übersetzung folgt Geetes Edition; der Text ist Zeile für Zeile an der Handschrift gegengelesen. Die untere linke Ecke des Blattes ist abgerissen. '[inn]an' (vor Ablauf eines Monats): erhalten ist die Endschleife, die genau dem Wortende von 'innan' weiter oben auf dem Blatt entspricht, also sicher. '[eller g]amblom' (oder altem): 'amblom' ist lesbar, davor der Rest eines g; für 'eller' reicht der Platz nur in gekürzter Form, wie sie dieselbe Hand am Zeilenende schreibt, also wahrscheinlich. Beide sind ohne Klammern übersetzt. Die Handschrift hat zusätzlich 'at han man kan haalla' statt Geetes 'at man kan'; das Transkript folgt der Handschrift, das überzählige Pronomen ändert den Sinn nicht.<list type="alternatives"><item>Statt 'eller gamblom' eine andere Verbindung wie 'oc gamblom'.<note type="rationale">Möglich, aber ohne Folge für den Sinn (weder neu noch alt) und ohne sichtbaren Rest.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-001-orig" n="heta gierd" resp="#fyndling" subtype="lexical">Keine heiße Gärung: gierd ist die Gärung. Söderwalls altschwedisches Wörterbuch (Supplement 1925, gärdh 'jäsning') führt genau diese Stelle als Beleg; ebenso deutet es 'giorder i iij daga' als 'drei Tage gegoren'.<list type="alternatives"><item>Nicht zu heiß an die Hefe kommen (gierd als Hefe).<note type="rationale">Liegt beim folgenden Satz über die Milchwärme nahe und war die frühere Lesung, hat aber keinen Wörterbuchbeleg; für die Hefe steht im Text 'dräggh'.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-001-orig" n="bergning" resp="#fyndling" subtype="lexical">Maische: ein frischer Malzansatz, aus dem die erste Würze geschöpft wird. Geete druckt 'bergning' mit aufgelöster Kürzung; die Handschrift schreibt b mit Kürzungszeichen und 'gning'.<list type="alternatives"><item>'brygning', ein Gebräu oder Brauansatz.<note type="rationale">Söderwall (Supplement 1925) hält 'bergning' an dieser Stelle für verschrieben für 'brygning'. Da das 'er' nur eine Auflösung der Kürzung ist, braucht diese Lesung nicht einmal einen Schreibfehler. Für den Arbeitsgang ändert sich nichts: man schöpft die erste Würze eines frischen Malzansatzes.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-001-orig" n="en köth sodh" resp="#fyndling" subtype="contextual">Vergleich: den Honig sieden und abschäumen wie einen Fleischsud. Söderwall belegt 'kiötsudh' mit dieser Stelle als Abkochung von Fleisch, Fleischbrühe.<list type="alternatives"><item>Mengenangabe: so viel Würze, wie man für einen Fleischsud nimmt.<note type="rationale">Ohne Satzzeichen kann 'en köth sodh' auch zu 'saa mykin lag ther til höre' gehören.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-001-orig" n="vaxed oc wrikid" resp="#fyndling" subtype="lexical" cert="unknown">Das Wachs und die Wabenreste, die mit dem Honig kommen und in der Würze ausgespült werden ('sköli' = man soll ausspülen, Söderwall skylia mit dieser Stelle).<list type="alternatives"><item>Ein anderer Rückstand der Honiggewinnung (Seihreste, Bienenbrot).<note type="rationale">'wrikid' ist in den Wörterbüchern nicht zu finden (nachgeschlagen: wrikid, vrikid, vrik, vrak); die Deutung beruht nur auf dem Zusammenhang mit 'vaxed'.</note></item></list></note>
+        <note type="preparation_tip" target="#asc-002-trans" resp="#fyndling">Was ist das? Ein Claret: Wein, gesüßt mit gesottenem und abgeschäumtem Honig, gewürzt mit Zimt, Ingwer, Paradieskörnern und Safran und durch einen Beutel geklärt. Gegoren wird nicht; es ist ein Mischgetränk aus der Familie des Hypocras.
+
+Der Honig. Er wird für sich gesotten und gut abgeschäumt, kommt dann in ein sauberes Gefäß, und der Wein wird dazugegossen. Ob der Honig dabei noch heiß ist oder vorher abkühlt, sagt der Text nicht.
+
+Die Gewürze. Sie werden mit etwas Wein in ein eigenes Gefäß genommen und „ganz fein“ durch ein Tuch gerieben; was durchgeht, kommt zu Wein und Honig. Dass die Gewürze vorher gestoßen werden, steht nicht da. Durch ein Tuch reiben lässt sich aber nur fein Gestoßenes, und die verwandten Claret-Rezepte stoßen die Gewürze zu Pulver. Heute: die Gewürze fein mahlen, mit etwas Wein anrühren und durch ein Leinentuch drücken.
+
+Das Klären. Alles kommt in einen feinen Beutel. Was zuerst herausläuft, wird zurückgegossen, so oft, bis es klar läuft. Wie lange das dauert und wie lange sich der Claret hält, sagt der Text nicht.
+
+Praxis. Maßgeblich ist das Verhältnis: vier Teile Wein auf einen Teil Honig oder etwas weniger. Als Beutel dient heute ein spitzer Beutel aus feinem Leinen oder Baumwolle, an einem Gestell aufgehängt, mit einem Gefäß darunter. Siedender Honig ist sehr heiß und schäumt leicht über; den Topf zum Abschäumen nicht zu voll machen.</note>
+        <note type="gloss" target="#asc-002-orig" n="claretum" resp="#fyndling">Lateinisch für Claret. Söderwall erklärt klaret als gewürzten, mit Honig gemischten Wein. Gegoren wird er nicht; er steht dem Hypocras nahe, der nach Ryff mit Zucker statt mit Honig gemacht wird.</note>
+        <note type="gloss" target="#asc-002-orig" n="stoop, lood" resp="#fyndling">Schwedische Maße. Die Werte in Klammern folgen Doursther (1840) für Stockholm: ein Stop etwa 1,3 l, ein Lot etwa 13 g (32 Lot auf ein Skålpund von etwa 423 g). Was Stop und Lot um 1500 genau maßen, ist nicht bekannt; maßgeblich ist das Verhältnis von vier Teilen Wein zu einem Teil Honig.</note>
+        <note type="gloss" target="#asc-002-orig" n="otting" resp="#fyndling">Achtel. Söderwall führt genau diese Stelle („j otting aff j lood saffran“) als Beleg für die Bedeutung Achtel an: gemeint ist ein Achtel Lot Safran.</note>
+        <note type="gloss" target="#asc-002-orig" n="paradisakorn" resp="#fyndling">Paradieskörner oder Melegueta-Pfeffer (Aframomum melegueta), die scharfen Samen einer westafrikanischen Ingwerpflanze. Söderwall kennt auch die Form paris korn.</note>
+        <note type="gloss" target="#asc-002-orig" n="grannan säk" resp="#fyndling">säk ist Sack oder Beutel, hier der Seihbeutel. grannan heißt fein: Söderwall belegt grander als „fin, tunn“ (fein, dünn), auch in der Wendung „syla ginom eth grant kläde“ (durch ein feines Tuch seihen).</note>
+        <note type="interpretive_choice" target="#asc-002-orig" n="riiff thet vel ganska grant genom eth cläde" resp="#fyndling" subtype="contextual">Die Gewürze werden mit etwas Wein ganz fein durch ein Tuch gerieben, und was durchgeht, kommt zu Wein und Honig. Dass sie vorher gestoßen werden, sagt der Text nicht; die Claret-Rezepte bei Ryff (ryf-037) und in m8-003 stoßen die Gewürze ausdrücklich zu Pulver, und „ganska grant“ (ganz fein) beschreibt das Ergebnis.<list type="alternatives"><item>Ganze oder grob zerkleinerte Gewürze werden nur im Tuch mit Wein ausgerieben, ohne sie vorher zu stoßen.<note type="rationale">Wörtlich möglich. Durch ein Tuch reiben lässt sich aber nur fein Gestoßenes, und dann wäre „ganz fein“ kaum zu erreichen.</note></item></list></note>
+        <note type="preparation_tip" target="#asc-003-trans" resp="#fyndling">Was ist das? Eine Kellernotiz, kein Braurezept: Das Bier ist schon gebraut und frisch ins Fass gefüllt, wenn der Salbei dazukommt. Er bleibt im Fass, bis das Bier fertig ist, und sinkt dann mit der Hefe zu Boden.
+
+Der Zeitpunkt. „nytunnath“ heißt frisch ins Fass gefüllt. Bier, das gerade gefasst ist, arbeitet noch; der Salbei liegt also im gärenden Bier und gibt dort seinen Geschmack ab. Der Text nennt weder die Größe des Fasses noch eine Dauer.
+
+„Davon wird es rein“. Die Quelle verbindet das Absinken des Salbeis in die Hefe mit dem Klarwerden des Biers. Ob sie dem Salbei eine klärende Wirkung zuschreibt oder nur festhält, dass er mit der Hefe absinkt, lässt der knappe Satz offen.
+
+Der Nachtrag. Eine spätere Hand bestimmt die abgesunkene Hefe für den Branntwein. Branntwein wurde nicht nur aus Wein gebrannt; der Branntweintraktat in Geetes Ausgabe nennt auch Met und gutes Bier als Ausgangsstoff. Wie gebrannt wird, sagt der Nachtrag nicht.
+
+Praxis. Zwei oder drei Handvoll auf ein Fass ist das Verhältnis des Textes. Ob frischer oder getrockneter Salbei gemeint ist, sagt er nicht. Die Quelle wirft die Blätter lose ins Fass und lässt sie mit der Hefe absinken; wer heute nachbraut, kann sie stattdessen in einem Hopfensäckchen einhängen (modernes Hilfsmittel), damit sie beim Abziehen nicht mitlaufen.</note>
+        <note type="gloss" target="#asc-003-orig" n="nytunnath" resp="#fyndling">Frisch ins Fass gefüllt. Söderwall (Supplement 1925) erklärt das Wort mit genau dieser Stelle als „nyss tappad på tunnor“, eben in Fässer gezapft.</note>
+        <note type="gloss" target="#asc-003-orig" n="dreggena / dhregh" resp="#fyndling">Von altschwedisch dräg: Hefe, auch Bodensatz (Söderwall). Im gärenden Fass ist beides dasselbe. Dieselbe Sammlung verlangt für den Met „nya oc ferska dräggh“, neue und frische Hefe.</note>
+        <note type="interpretive_choice" target="#asc-003-orig" n="här van rentelen" resp="#fyndling" subtype="lexical" cert="unknown">„Davon wird es rein“: här van = hiervon, davon; rentelen zu ren „rein, sauber“ (Söderwall). Die Form rentelen ist in den Wörterbüchern nicht belegt, der Satz hat kein Verb; „wird es“ ist für die Übersetzung ergänzt.<list type="alternatives"><item>„Von hier an rein“: oberhalb der Hefe ist das Bier klar und kann abgezogen werden.<note type="rationale">här van kann auch „von hier an“ heißen. Der Unterschied liegt nur darin, ob die Quelle dem Salbei eine Wirkung zuschreibt; der Text entscheidet es nicht.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-003-orig" n="thet är nid ganghet till Brendhe wijn" resp="#fyndling" subtype="contextual">Die Hefe, die hinabgegangen (abgesunken) ist, zum Branntwein: Der Nachtrag bestimmt den Hefesatz als Brenngut. Brendhe wijn ist Branntwein; Söderwall nennt ihn aus Wein, auch aus Met oder Bier gebrannt. Der Satz hat kein Prädikat und wird so knapp übersetzt.<list type="alternatives"><item>nid ganghet als „verbraucht, abgegangen“: die ausgediente Hefe wird zu Branntwein verwertet.<note type="rationale">Ergibt dieselbe Handlung. Die wörtliche Lesung „hinabgegangen“ knüpft an „syunker ... på botnen“ des Grundtexts an und wird deshalb vorgezogen.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-003-orig" n="saluia" resp="#fyndling" subtype="contextual">Salbei ohne Angabe, ob frisch oder getrocknet; die Übersetzung lässt es offen. Söderwall bestimmt suluie ööl als Bier mit Salvia officinalis.<list type="alternatives"><item>Getrocknete Salbeiblätter.<note type="rationale">So die lateinische Salbei-Ale-Anweisung im Korpus („folia salgie desiccata“, ms550-011); für diesen Text nicht belegt.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-003-orig" n="Handschrift bl. 23v" resp="#fyndling" subtype="philological">Geetes Text ist an der Handschrift gelesen und im Wortlaut bestätigt, auch die Zahlen ij und iij. Der Eintrag hat keine Lücken. Geetes Hinweis auf einen etwas späteren Nachtrag stimmt: Der Schlusssatz steht in dunklerer Tinte und anderer Schrift und wird von einer gezeichneten Zeigehand eingeleitet, die Geete nicht erwähnt. Ebenfalls nicht gedruckt ist eine durchgestrichene Überschrift über der Rubrik, „Jtem ad faciendum ypocras“; das Transkript gibt sie als erste Zeile in ⟨…⟩ wieder. Unsicher bleibt am Bild nur van in „här van rentelen“.<list type="alternatives"><item>vaff oder vass statt van.<note type="rationale">Das Wort zeigt zwei Unterlängen, die auch zu Buchstaben der Zeile darüber gehören können. Ohne bessere Aufnahme bleibt Geetes Lesung van.</note></item></list></note>
+        <note type="preparation_tip" target="#asc-004-trans" resp="#fyndling">Was ist das? Kein Rezept, sondern eine kurze Abhandlung über den gebrannten Wein: ein Satz dazu, woraus man ihn brennt, dann eine lange Reihe von Wirkungen am Körper, an Speisen und am Wein. Das Erzeugnis entspricht heute einem Weinbrand; der Text kennt auch den Brand aus Met und aus Bier. Ein deutscher Verwandter ist mha-153 'Die Tugenden des Branntweins' mit denselben Aussagen über verdorbenen Wein, Lunge, Leber, Milz und Geschwüre.
+
+Das Brennen. Rotwein zuerst, dann Weißwein, ohne Wein Met oder gutes Bier. Die Ausbeute gibt der Text als Verhältnis: aus zehn Maß Wein eines, aus zwanzig Maß Met eines, aus Bier ebenso, wenn es kräftig ist. Wie groß ein Maß war, wie oft gebrannt wird und mit welchem Gerät, sagt der Text nicht.
+
+Das Öl. Die 'große Tugend', dass Öl im Branntwein zu Boden sinkt, ist eine richtige Beobachtung. Heute würde man sagen: Öl ist leichter als Wasser, aber schwerer als Alkohol, und sinkt deshalb nur in einem starken Destillat. Der Text führt das als Eigenschaft des Wassers an, nicht als Prüfverfahren.
+
+Fleisch und Wein. Fleisch und andere Speisen, die man ringsum mit Branntwein besprengt, sollen nicht faulen; vor dem Sieden oder Essen soll man sie abwaschen, sonst wird es zu stark. Schal gewordener Wein soll durch Zugießen wieder zu Kraft kommen - dieselbe Aussage steht in mha-153.
+
+Gebrauch nach dem Text. Innerlich nimmt man ihn verdünnt: morgens einen kleinen Trunk mit Wein oder Wasser, gegen den Blasenstein zwei Teile Wein und einen Teil Branntwein, abends und morgens. Äußerlich wird eingerieben, benetzt, Baumwolle oder Leinen getränkt auf den Nabel gelegt, ein getränktes Pflaster auf die schmerzende Stelle gelegt; gegen Zahnschmerz hält man ihn eine Weile im Mund und lässt ihn wieder auslaufen. Das ist Zeitzeugnis, keine Anwendungsempfehlung.
+
+Praxis. Nachzumachen gibt es nichts: Der Text beschreibt kein Gerät, und Brennen ist kein Küchenhandgriff; Alkoholdampf ist brennbar. Wer den Text vorliest, hat mit einem Weinbrand das Erzeugnis, das der Text gebrannten Wein nennt.</note>
+        <note type="gloss" target="#asc-004-orig" n="Jpocras" resp="#fyndling">Hippokrates, der antike Arzt. Der Text schreibt ihm die Erfindung des Branntweins zu; das ist die Zuschreibung der Quelle, kein Beleg für eine antike Herkunft. Mit dem Gewürzwein Hypocras hat der Name hier nichts zu tun.</note>
+        <note type="gloss" target="#asc-004-orig" n="mattor" resp="#fyndling">Mehrzahl von mat, Maß, ein Gefäß bestimmter Größe (Söderwall: 'mått, kärl af en viss rymd'). Wie groß dieses Maß war, sagt der Text nicht; es zählt das Verhältnis: eines aus zehn beim Wein, eines aus zwanzig beim Met und beim kräftigen Bier.</note>
+        <note type="gloss" target="#asc-004-orig" n="ykthene" resp="#fyndling">Die Gicht. Söderwall gibt für ikt 'Gicht' und allgemein 'Schmerz'.</note>
+        <note type="gloss" target="#asc-004-orig" n="kräffthen som hether vppa latino cancer" resp="#fyndling">Der Text erklärt das Wort selbst mit dem lateinischen cancer; Söderwall übersetzt die Stelle mit 'Krebsgeschwulst'. Was damals alles so hieß, deckt sich nicht mit dem heutigen Krankheitsbegriff.</note>
+        <note type="gloss" target="#asc-004-orig" n="fallandis sothene" resp="#fyndling">Die Fallsucht, in heutigen Begriffen Epilepsie.</note>
+        <note type="gloss" target="#asc-004-orig" n="vatusothena" resp="#fyndling">Die Wassersucht, das Anschwellen des Leibes; der Satz davor nennt den geschwollenen Bauch. Geete druckt die Form so.</note>
+        <note type="gloss" target="#asc-004-orig" n="förskaladh vin" resp="#fyndling">Schal gewordener Wein, der seine Kraft verloren hat. Söderwall erklärt forskala mit 'dufna' und zitiert dieselbe Stelle aus einer zweiten altschwedischen Fassung: 'om tz [brenth wiin] varder latet i forskalat win, tha kobmer tz aather tiil syna förra mackth'.</note>
+        <note type="gloss" target="#asc-004-orig" n="liffuande vatn" resp="#fyndling">'Lebendiges Wasser', der Name des Branntweins im Text. Der Text begründet ihn damit, dass er dem Menschen bei vielen Krankheiten Linderung bringe.</note>
+        <note type="interpretive_choice" target="#asc-004-orig" n="Geetes Ergänzungen: krafft-o[g]th, ä[n]lithen, [ey] förgas, vfrw[k]thsama" resp="#fyndling" subtype="philological">Die Uppsalaer Handschrift ist bei Alvin digitalisiert (alvin-record:198004, der Text auf Bl. 189r-190r); am Bild geprüft ist bisher nur die Stelle beim Blasenstein, die übrigen Ergänzungen nach Geetes Druckseiten. Drei Ergänzungen sind sicher und stehen ohne Klammer in der Übersetzung: krafftogth 'kräftig' (dieselbe Form steht ungeklammert auf derselben Seite, die zweite Fassung hat 'om tz (ölet) krafftokth är'), änlithen 'Antlitz' (der Text schreibt kurz darauf anlithe), vfrwkthsama 'unfruchtbar' (Söderwall ofruktsamber, Nebenform wfruktsamber). Beim Blasenstein hat die Handschrift (Bl. 189v, drittletzte Zeile) nur 'han skal förgas', ohne ey: Geetes [ey] ist seine Konjektur, kein verlorener Text. Die Übersetzung folgt der Konjektur und lässt sie als '[nicht]' erkennbar.<list type="alternatives"><item>Ohne [ey]: 'Er soll vergehen' - han meint dann wie im Vordersatz ('huru hardher eller gamal han är') den Stein.<note type="rationale">Grammatisch ebenso möglich und ohne Eingriff in den Text: So steht es in der Handschrift (Bl. 189v). Geetes Ergänzung glättet den Bezug auf den Kranken.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-004-orig" n="som andra ärther" resp="#fyndling" subtype="lexical">'Wie Erbsen' (wörtlich 'wie andere Erbsen'): Das Öl sinkt im Branntwein zu Boden, wie Erbsen sinken. Söderwall belegt für ärt 'Erbse' genau diese Pluralform (ärther, erther) und ein Sinkbild 'swasom ena ärth insiwnka' (wie eine Erbse einsinkt); art 'Art' erscheint dagegen als ardh, arth, aardh.<list type="alternatives"><item>'Wie andere Arten (von Stoffen)'.<note type="rationale">Inhaltlich denkbar, aber für art sind Formen mit ä nicht belegt.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-004-orig" n="thät borth tagher alla handa krydhe och rätther syna makth alth thät thär varder lakth vthi" resp="#fyndling" subtype="contextual" cert="unknown">Ein eigener Satz über Kräuter: Es nimmt allerlei Kräuter weg und stellt die Kraft von allem wieder her, was hineingelegt wird. krydhe ist bei Söderwall 'Kräuter, Gewürze'; der folgende Satz handelt ebenfalls von dem, was man in den Branntwein gibt (schal gewordener Wein), und mha-153 hat die verwandte Aussage 'allen wurczen behalt er die krafft'.<list type="alternatives"><item>Der Satz gehört zur Augenstelle: Wer es sich um die Augen streicht, dem nimmt es allerlei krydhe weg - dann wäre krydhe ein Augenleiden.<note type="rationale">Der Text stellt den Wer-Satz sonst gern vor den Hauptsatz ('Hwar sik thär mädher smether thät fördriffuer …'). Ein Augenleiden namens krydhe ist aber nicht belegt.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-004-orig" n="blanadh i öghon" resp="#fyndling" subtype="lexical" cert="unknown">'Trübung in den Augen', aus dem Zusammenhang (fließende Augen, daneben allerlei Flecken in den Augen).<list type="alternatives"><item>Eine Verfärbung oder ein blauer Fleck im Auge, zu blå 'blau'.<note type="rationale">Die Wortbildung läge nahe; ein Wörterbuchbeleg für blanadh fand sich nicht.</note></item></list></note>
+        <note type="preparation_tip" target="#asc-005-trans" resp="#fyndling">Was ist das? Eine knappe Notiz über die gewöhnlichen Gerichte an einem Ort, dessen Name nicht mehr lesbar ist: fünf Gänge, von der Suppe bis zum Räucherfleisch. Zubereitung, Würzung und Mengen nennt der Text nicht, außer dass das frische Fleisch ein wenig gesalzen ist und Kohl und Kochfleisch mit ein wenig Brühe kommen.
+
+Suppe mit Fett. Der erste Gang heißt lateinisch offe cum vnguine. Offa steht in den Glossaren der Zeit für Suppe oder übergossenes Brot; mehr verrät die Notiz nicht.
+
+Brühe, nicht gesotten. Beim Kohl steht litet sodh. Dieselbe Hand schreibt das Partizip 'gesotten' sonst suden oder sodna; sodh ist die Brühe, wie im letzten Gang medh sood lithet.
+
+Der vierte Gang. Vom vierten Gang sind nur Wein und Pfeffer sicher. Das Gericht selbst, das Wort salitter und das Wort vor -thenne sind ungeklärt; die Übersetzung lässt sie stehen.</note>
+        <note type="gloss" target="#asc-005-orig" n="kokött" resp="#fyndling">Kochfleisch, Fleisch zum Sieden. Söderwalls Wörterbuch des Altschwedischen führt es als kokiöt (auch koköth, koo-); Belege um 1500 messen es nach Pfund, Schiffspfund und Tonnen, auch gesalzen. Hier ist es geräuchert.</note>
+        <note type="interpretive_choice" target="#asc-005-orig" n="Lücken in Rubrik und Text" resp="#fyndling" subtype="philological" cert="unknown">Geete druckt sechs Stellen als Lücke oder Ergänzung; alle sind in der Handschrift (bl. 24r) nachgesehen. Zwei Ergänzungen Geetes bestätigen die sichtbaren Reste: ka[al] (Kohl; das k steht noch in der beschädigten Blattecke) und kok[öth] (am Zeilenende stehen 'ko' und ein dritter Buchstabe vor der ausgerissenen Kante; Söderwall kokiöt). Vier Stellen bleiben offen und stehen im Text als […]: der Ortsname nach 'in' in der Überschrift (die spätere Blattzählung 24 steht über der verblassten Tinte), ein kurzes Wort nach 'Swinaköth' (Reste etwa 'lomb…'), das Wort nach '4°' am rechten Rand und der Anfang von '…thenne' (ein langes s und ein Buchstabe mit Oberlänge).<list type="alternatives"><item>Nach 'Swinaköth' lat. lumbus 'Lende' als Angabe des Fleischstücks<note type="rationale">Die Reste und die Stelle passen dazu (in der Nürnberger Weihnachtsfolge steht dort 'aff reffuen', von der Rippe), aber die Buchstaben sind zu blass für eine Ergänzung.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-005-orig" n="offe cum vnguine" resp="#fyndling" subtype="lexical">'Suppe mit Fett': lateinisch offa wird in spätmittelalterlichen Glossaren mit 'supp', 'soppe', 'wasser vnd brot' und 'begossen brot' wiedergegeben (Diefenbach, Glossarium latino-germanicum, s.v. Offa), also Brot, das mit Flüssigkeit übergossen ist; unguen ist Fett.<list type="alternatives"><item>Bissen, Kloß oder Stück (Köbler, Mittellatein, s.v. offa)<note type="rationale">Die klassische Grundbedeutung; als erster Gang einer Mahlzeit passt die Suppenbedeutung der Glossare besser.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-005-orig" n="hwit ka[al] litet sodh" resp="#fyndling" subtype="lexical">'Weißkohl mit ein wenig Brühe': sodh/sood ist in dieser Hand das Substantiv (Söderwall sudh: Absud, Brühe, Sauce), wie am Schluss 'medh sood lithet'; das Partizip von siudha schreibt dieselbe Hand suden, sodna, sudet.<list type="alternatives"><item>'Weißkohl, wenig gesotten'<note type="rationale">Inhaltlich möglich, aber die Form sodh ohne Endung ist in diesen Notizen nirgends Partizip.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-005-orig" n="j salitter vin" resp="#fyndling" subtype="lexical" cert="unknown">salitter unübersetzt: Söderwall hat kein solches Wort, die Bedeutung ist ungeklärt. Die Handschrift hat hier keine Lücke; das Wort ist gut lesbar.<list type="alternatives"><item>mittelhochdeutsch salitter 'Salpeter' (Lexer, Frisch)<note type="rationale">Die Form stimmt genau; dass Salpeter hier in Wein und Pfeffer zu einem Gericht gehört, belegt der Text aber nicht.</note></item><item>eine Form von salsa 'Sauce' bzw. salser 'Saucenschüssel' (Söderwall), also 'in Sauce aus Wein und Pfeffer'<note type="rationale">Passt in den Sinn, ist aber lautlich nicht gedeckt.</note></item></list></note>
+        <note type="preparation_tip" target="#asc-006-trans" resp="#fyndling">Was ist das? Keine Kochanweisung, sondern eine Notiz über die gewöhnlichen Gerichte in Nürnberg: was an Fischtagen in den Herbergen auf den Tisch kommt, was es am Christtag gab und welche Gerichte man dort bisweilen bekommt, dazu Beobachtungen zur Tischordnung. Der Text nennt Garart und Beigaben, aber keine Mengen, Zeiten oder Gefäße.
+
+Die Teller. Holzteller liegen auf Zinntellern; bei jedem Gang werden die Holzteller abgenommen und saubere gegeben, vor Äpfeln und Nüssen kommen alle Teller weg. Am Christtag schließt die Mahlzeit nach derselben Ordnung mit Käse und Früchten. Das Wasser im Becken nach dem Abnehmen des Tischtuchs diente wohl zum Händewaschen; der Text sagt nur, dass es auf den Tisch gestellt wird.
+
+Scharf gesotten. skarpt sodna medh viin steht beim Fisch des zweiten Gangs. Heute liest man das am einfachsten als kräftig in Wein gesotten (moderne Lesart). Das altschwedische skarper heißt aber auch trocken, hart; dann wäre knapp, mit wenig Flüssigkeit, gesotten gemeint. Der Text entscheidet es nicht.
+
+Halb frisch, halb geräuchert. Beim Kochfleisch steht in der Handschrift zweimal das Halb-Zeichen: die eine Hälfte frisches, die andere frisch geräuchertes Fleisch, beides mit wenig Brühe, Salz und Wasser.</note>
+        <note type="gloss" target="#asc-006-orig" n="ofiellat" resp="#fyndling">Nicht geschuppt. Söderwall führt ofiälladher (ofjällad) mit genau dieser Stelle als Beleg.</note>
+        <note type="gloss" target="#asc-006-orig" n="galree" resp="#fyndling">Sülze, Gallert (Söderwall: galrey = Gelee, mit dieser Stelle). Woraus sie geliert ist, sagt der Text nicht; einmal ist sie von Haselhühnern, einmal aus Schweinefleisch.</note>
+        <note type="gloss" target="#asc-006-orig" n="swart sood" resp="#fyndling">Schwarze Brühe, zweimal genannt: zum frischen Fisch, mit Nelken, gepulverten Walnüssen und Äpfeln darin, und zur Haselhuhnsülze. Woraus die Brühe selbst besteht, sagt der Text nicht.</note>
+        <note type="gloss" target="#asc-006-orig" n="lutter vin" resp="#fyndling">Reiner, unvermischter Wein (Söderwall: lutter = ren, oblandad).</note>
+        <note type="gloss" target="#asc-006-orig" n="stopis argenteis" resp="#fyndling">Silberne Stopen, Schankkannen. Der Stop ist auch ein Hohlmaß (in Stockholm im 19. Jahrhundert etwa 1,3 l); hier ist das Gefäß gemeint, keine Menge.</note>
+        <note type="interpretive_choice" target="#asc-006-orig" n="Lücken am ausgerissenen rechten Rand von bl. 24r" resp="#fyndling" subtype="philological">In der Handschrift gelesen: das Halb-Zeichen steht beim Kochfleisch beide Male (halb frisch, halb geräuchert); Geete löst nur das erste auf. Zu den Resten am Rand passen Geetes Ergänzungen pudr[ada] (gepulvert), p[onatur] (wird gestellt) und opp[a] (obenauf); sie stehen ohne Klammern im Text. Erschlossen und in eckigen Klammern: g[od], gutes Öl, nach 'good sööth olia' der Bayern-Notiz derselben Handschrift, und Geetes Sinnergänzung [före?], vor jedem Gang. Offen bleiben das Wort nach 'salt' (nur ein Buchstabenrest, Geetes a), das Verb nach den Zinntellern (die Handschrift zeigt noch ein v) und der Name des zweiten Weins (mu und ein weiterer Schaft).<list type="alternatives"><item>[efter] statt [före]: nach jedem Gang<note type="rationale">Passt ebenso zum Tellerwechsel; die Zeile endet mit 'Jtem' an der Papierkante, ob dort ein Wort stand, ist nicht zu sehen.</note></item><item>salt o[c]: mit Salz und, nicht geschuppt<note type="rationale">Möglich, der Buchstabenrest am Rand entscheidet zwischen a und o nicht.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-006-orig" n="obosa arborea munda / lena omnibus obosis" resp="#fyndling" subtype="lexical" cert="unknown">obosa als Wort für Teller: Die Handschrift hat beide Male obos- (Geete druckt einmal obesa), und die Venedig-Notiz derselben Handschrift legt hölzerne obesi auf zinnerne und gibt zu jedem obesus ein Messer. Daher 'saubere Holzteller'. Für Geetes lena erlauben die gleichförmigen Schäfte der Hand auch leua, wohl für leuatis: 'nachdem alle Teller abgehoben waren'. Das passt zu 'vor Äpfeln und Nüssen werden alle Teller weggenommen' und steht deshalb in eckigen Klammern. Das Transkript folgt an beiden Stellen der Handschrift (obosa, leua).<list type="alternatives"><item>obsonia, Gerichte: 'nach allen Gerichten'<note type="rationale">Gäbe für den Schluss am Christtag Sinn, nicht aber für 'saubere hölzerne obosa' beim Tellerwechsel.</note></item><item>lena wie gedruckt<note type="rationale">Ergibt hier kein passendes lateinisches Wort.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-006-orig" n="cloffuen j fiärdunga vel suden" resp="#fyndling" subtype="lexical">vel steht im schwedischen Satz und ist väl, gut: 'in Viertel gespalten, gut gesotten'. Die Bayern-Notiz schreibt ebenso 'wel blötth' (gut eingeweicht); Söderwall belegt 'wel krydadan mat'.<list type="alternatives"><item>lateinisch vel, oder: 'in Viertel gespalten oder gesotten'<note type="rationale">Die Notizen wechseln zwar die Sprache, aber nur satzweise; 'gespalten oder gesotten' ist zudem kein Gegensatz.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-006-orig" n="skarpt sodna medh viin" resp="#fyndling" subtype="lexical">Wörtlich 'scharf gesotten mit Wein', im Sinn von kräftig gesotten.<list type="alternatives"><item>knapp, mit wenig Flüssigkeit gesotten<note type="rationale">Söderwall kennt skarper als trocken, hart (skarpa gedder, getrockneter Hecht); für Gesottenes ist die Bedeutung nicht belegt.</note></item></list></note>
+        <note type="preparation_tip" target="#asc-007-trans" resp="#fyndling">Was ist das? Eine Liste von Gerichten, die man in Bayern und in Leipzig auftischt, mit Seitenblicken auf Nürnberg und Rom. Sie sagt, wie einzelne Speisen vorbereitet oder gereicht werden, nennt aber keine Mengen, Zeiten oder Würzungen.
+
+Der Bergener Fisch. Der Stockfisch wird klein gehackt, gut eingeweicht und gesotten wie frischer Fisch, mit Brühe und süßem Öl. Was medh clwffuen („mit dem Kloben“) bedeutet, bleibt offen; Söderwall erklärt das Wort als gespaltenen Ast oder Stab. Wer das Gericht heute nachstellt, siedet den gewässerten Fisch frei in der Brühe - das ist eine moderne Vereinfachung, keine Angabe der Quelle.
+
+Zum Braten. In Leipzig kommen eingesülzte Schafsmilch und in Rotwein gelegte Enten in kleinen Saucenschälchen zum Braten auf den Tisch. Wie die Schafsmilch eingesülzt und die Enten gewürzt wurden, sagt der Text nicht.
+
+Apfelmus mit Fischchen. Die Äpfel werden erst gebraten, dann geputzt, klein gestoßen und mit ungesalzener Butter aufgekocht; dazu gibt es kleine, mit Mehl bestäubte und in Öl oder Butter gebratene Fische.
+
+Reis. Der Reis wird mit Wasser und Fett dünn wie ein Välling gekocht; in Rom kommt Safran dazu.</note>
+        <note type="gloss" target="#asc-007-orig" n="bergira fisk" resp="#fyndling">Bergener Fisch, also Stockfisch, der über Bergen gehandelt wurde (Söderwall: bergerfisker). Der Text verlangt ihn klein gehackt (smaa ploccat) und gut eingeweicht (wel blötth).</note>
+        <note type="gloss" target="#asc-007-orig" n="salsar" resp="#fyndling">Saucenschälchen. Söderwall erklärt salser an dieser Stelle als Saucenschüssel oder kleine Schüssel, nicht als Sauce.</note>
+        <note type="gloss" target="#asc-007-orig" n="flotth" resp="#fyndling">Fett. Söderwall führt die Stelle unter flut in der Bedeutung „flott, fett“, das Fett, das beim Kochen obenauf schwimmt.</note>
+        <note type="gloss" target="#asc-007-orig" n="velling" resp="#fyndling">Välling, ein dünner Brei oder eine Suppe (Söderwall vällinger: „välling, gröt, soppa“). Der Reis soll so dünn sein.</note>
+        <note type="gloss" target="#asc-007-orig" n="collass" resp="#fyndling">Kollation, eine Mahlzeit nach dem Essen oder am Abend. Söderwall erklärt kollas an dieser Stelle als Festmahl (kalas, festmåltid); der Text nennt dazu nur die gezuckerten Krapfen.</note>
+        <note type="interpretive_choice" target="#asc-007-orig" n="suden medh clwffuen" resp="#fyndling" subtype="lexical" cert="unknown">„Mit dem Kloben gesotten“: clwffuen ist nach Söderwall (Supplement, klovi, mit Zitat dieser Stelle) die bestimmte Form von klovi, „kluven gren el. stång“, ein gespaltener Ast oder Stab. Nach medh steht ein Substantiv. Wie der Kloben beim Sieden gebraucht wurde, sagt der Text nicht.<list type="alternatives"><item>Mit dem Bund: klove als Zählmaß für Stockfisch, der in einem gespaltenen Stab gebündelt wurde<note type="rationale">Söderwall belegt diese Bedeutung in Rechnungen, ordnet unsere Stelle aber der ersten Bedeutung zu.</note></item><item>Gespalten: Partizip von klyva wie hwudkaal cloffuen und löök cloffuen auf demselben Blatt<note type="rationale">Dort steht das Wort ohne medh und mit j fiärdunga; hier verlangt medh ein Substantiv.</note></item><item>Knoblauchzehen<note type="rationale">Ohne Beleg; die Knoblauchzehe heißt klyfta, und ein Laucheintrag fehlt.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-007-orig" n="haffreff sodna tälingor" resp="#fyndling" subtype="lexical" cert="unknown">„haffreff, gesottene Knäkenten“: Söderwall stellt tälingor an dieser Stelle zu täling, „ankfågeln anas querquedula Lin., årta?“, also die Knäkente, mit Fragezeichen; mittelniederdeutsch und mittelniederländisch taling ist eine kleine Ente. Das Zerschneiden nach dem Einlegen in Rotwein passt zu Geflügel. haffreff bleibt unverstanden und steht unübersetzt (nachgeschlagen: haffreff, hafri, ohne Treffer).<list type="alternatives"><item>Stücke oder Schnitze<note type="rationale">Söderwalls zweite Bedeutung von täling ist ein Stück (Tuch) für Stiefel; für Speisen nicht belegt.</note></item><item>haffreff als Hafer-Gericht<note type="rationale">Der Anklang an hafre (Hafer) trägt allein keine Deutung.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-007-orig" n="syltat faaramiölk" resp="#fyndling" subtype="lexical">„Eingesülzte Schafsmilch“: Söderwall zitiert diese Stelle unter sylta, „inlägga (födoämnen med salt, kryddor o. s. v.) för konservering“, also einlegen, einsülzen. Wie das geschah, sagt der Text nicht.<list type="alternatives"><item>Gestockte, dick gewordene Schafsmilch<note type="rationale">Liegt bei Milch nahe, ist für sylta aber nicht belegt.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-007-orig" n="Handschrift bl. 24r-24v" resp="#fyndling" subtype="philological">Geetes Text ist an der Handschrift gelesen (bl. 24r unten, bl. 24v oben) und stimmt bis auf eine Stelle: Zwischen ingefära und cobeber steht das Kürzel für oc („und“), wo Geete ein Komma druckt; das Transkript folgt der Handschrift, der Sinn ändert sich nicht. Die einzige Lücke, sk[....], steht am Zeilenende, wo die untere rechte Ecke von bl. 24r abgerissen ist; nach sk ist nur der Rest eines Buchstabens zu sehen, es fehlen etwa vier bis sechs Buchstaben. Ergänzt ist [geschnitten], skorna, nach der Formel sma skorna roffuar auf demselben Blatt und weil es zu lagda passt; das ist eine Konjektur.<list type="alternatives"><item>Lücke offen lassen<note type="rationale">Möglich, da nur sk sicher ist; der Satz bleibt aber auch mit der Ergänzung beim Text.</note></item><item>Ein anderes Verb auf sk- (etwa skafna, geschabt)<note type="rationale">Ohne Gegenstück auf dem Blatt; skorna wiederholt eine Formel derselben Hand.</note></item></list></note>
+        <note type="preparation_tip" target="#asc-008-trans" resp="#fyndling">Was ist das? Kein Rezept, sondern eine Liste von Gerichten unter Ortsnamen. Sie sagt, was an jedem Ort aufgetragen wird, und manchmal, wie es gegart ist (gesotten, gebraten, roh, kalt in Essig). Mengen, Zeiten, Würzung über das Genannte hinaus und eine Reihenfolge der Gänge nennt sie nicht.
+
+Hühnerkröpfe und Medisterwurst. Zwei Wörter, die man leicht falsch versteht: hönsa kräffuor sind nicht Krebse, sondern Kröpfe von Hühnern; mätister ist nicht Speisefett, sondern eine Wurst, schwedisch medisterkorv. Beides belegt Söderwalls Wörterbuch mit genau dieser Stelle. Ob die Kröpfe gefüllt sind, sagt der Text nicht.
+
+Kalte Gerichte mit Essig und Öl. In Branciola stehen gleich zwei solche Teller: geviertelte gebratene Zwiebeln mit gesottenen Böden, kalt in Weinessig mit etwas Öl, und rohe Rüben oder Rettiche, darauf wieder gesottene Böden, kalt, mit Essig und Öl. Was die Böden sind, bleibt offen. Artischockenböden wären eine heutige Vermutung, kein Befund.</note>
+        <note type="gloss" target="#asc-008-orig" n="vissenborg, verdeya, branciola, leuigo" resp="#fyndling">Ortsnamen wie gedruckt. Keiner ist sicher gedeutet; für leuigo am Schluss wird Levico erwogen, belegt ist das nicht. Ob in leuigo nur zum letzten Gericht oder zu allen Branciola-Gerichten gehört, sagt der Text nicht.</note>
+        <note type="gloss" target="#asc-008-orig" n="gramunka" resp="#fyndling">Wörtlich „Graumönche“. Söderwall führt die Stelle unter gramunker mit „eine Art Gebäck?“, also selbst mit Fragezeichen. munka allein heißt in diesen Notizen Krapfen. Der Text sagt nur: außen hart, innen weich, im Rotweinsud.</note>
+        <note type="gloss" target="#asc-008-orig" n="steekhet färsk mätister" resp="#fyndling">steekhet ist „bratheiß“, mätister die Medisterwurst (schwedisch medisterkorv); Söderwall belegt beide Wörter mit dieser Stelle. Die Wurst ist frisch, frisch geräuchert und gebraten.</note>
+        <note type="gloss" target="#asc-008-orig" n="syltat faramiölk" resp="#fyndling">Schafsmilch, syltat: eingesülzt. Söderwall erklärt sylta als „einlegen, um es haltbar zu machen“. Wie die Milch dafür behandelt wurde, sagt der Text nicht.</note>
+        <note type="gloss" target="#asc-008-orig" n="bergena fisk / skanska siller" resp="#fyndling">Bergener Fisch ist Stockfisch, Schonen-Hering Hering aus Schonen. Das sind die Namen, die der Schreiber gebraucht; woher die Ware an diesem Ort kam, sagt der Text nicht.</note>
+        <note type="interpretive_choice" target="#asc-008-orig" n="hönsa kräffuor" resp="#fyndling" subtype="lexical">Hühnerkröpfe. Söderwall führt bei höns das Kompositum hönsa kräva und verweist bei kräva (Kropf) darauf; die Form kräffuor ist der Plural von kräva.<list type="alternatives"><item>Hühner und Krebse, oder „Hühnerkrebse“<note type="rationale">Krebs heißt kräfta, Plural kräftor; das t fehlt hier. Söderwall stellt die Stelle nicht zu kräfta.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-008-orig" n="sudne butnar" resp="#fyndling" subtype="lexical" cert="unknown">Gesottene Böden. Söderwall stellt genau diese Stelle unter butn „Boden, Scheibe“. Welche Böden gemeint sind, sagt weder er noch der Text.<list type="alternatives"><item>Artischockenböden<note type="rationale">Würde zu einem kalten Teller mit Zwiebeln, Essig und Öl passen, ist aber eine heutige Vermutung ohne Beleg.</note></item><item>Butnar unübersetzt stehen lassen<note type="rationale">Vorsichtiger, verschenkt aber den Wörterbuchbeleg.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-008-orig" n="butnar kaall (Geete: lactuca kaall)" resp="#fyndling" subtype="philological">Gesottene Böden, kalt: In der Handschrift steht butnar kaall, wo Geete lactuca kaall druckt. Das Wort hat dieselbe Form wie butnar in der ersten Branciola-Zeile (sudne butnar kalla), ein Ausgang auf -ca fehlt. Die Zeile wiederholt also die Formel der ersten. Das Transkript folgt der Handschrift.<list type="alternatives"><item>Lattichkohl nach Geetes lactuca kaall<note type="rationale">Druck von 1913; kal ist bei Söderwall auch ein Gericht aus gekochtem Kohl oder ähnlichen Pflanzen. Das Schriftbild spricht dagegen.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-008-orig" n="Lesung und Lücken (i[n]sbruc)" resp="#fyndling" subtype="philological">Geetes Text wurde Zeile für Zeile an der Handschrift (bl. 24v) gelesen und stimmt bis auf die Stelle butnar kaall, wo Geete lactuca kaall druckt (siehe dort). Die einzige Ergänzung Geetes ist das n in i[n]sbruc: Die Handschrift hat klein über der Zeile isbruc, ohne n und ohne Kürzungsstrich. Die Ergänzung ist also Deutung, nicht verlorener Text; sie folgt dem Lautbild von Innsbruck. Weitere Lücken hat der Eintrag nicht.<list type="alternatives"><item>isbruc als anderer Ort<note type="rationale">Möglich, solange kein zweiter Beleg vorliegt; Lautbild und Nachbarschaft zu Bayern und Venedig sprechen für Innsbruck.</note></item></list></note>
+        <note type="preparation_tip" target="#asc-009-trans" resp="#fyndling">Was ist das? Keine Anleitung, sondern eine Notiz darüber, wie in Venedig gedeckt und was aufgetragen wird: zuerst das Gedeck, dann ein Mittagessen am Fischtag und ein Abendessen. Garweisen nennt sie nur knapp (in schwarzer Brühe, gebraten und in Wein gelegt, mit Wein und Salz gesotten, gebraten und bestreut). Mengen, Zeiten und Würzung über das Genannte hinaus fehlen.
+
+Teller, Messer, Löffel. Zinnteller mit hölzernen darüber, zwei Zinnteller für die Krüge, zu jedem Teller ein Messer, dazu hölzerne Löffel. Dass obesi hier Teller sind, ergibt sich aus der Nürnberger Notiz derselben Handschrift, die dasselbe Gedeck aus Holz- und Zinntellern beschreibt.
+
+Reis und Schinken am Fischtag. Der dritte Gang ist wahrscheinlich Reis mit gebratenen, in Wein gelegten Schinken. An einem Fischtag ist Fleisch ein Widerspruch; italienisch kann perna auch eine Muschel sein. Eine Zahl nennt die Handschrift nicht: Geetes „zehn“ (x) ist dort das Zeichen für „und“.
+
+Bestreute Bratäpfel. Die gebratenen Äpfel werden geteilt und mit Zucker und Anis bestreut. Geete druckt hier summo; die Handschrift hat sucaro, Zucker.
+
+Zum Nachkochen. Karpfen in schwarzer Brühe gibt es im Rezeptbestand als Rezept, etwa aus dem Michaelbeurer Kochbuch (Blut und Wein, dazu Zwiebeln oder saure Äpfel) und aus dem Kochbuch der Philippine Welser (Blut und Wein, dunkler Dicksaft, Zucker, Ingwer, Zimt und Nelken). Ob die Brühe in Venedig so gemacht wurde, sagt diese Notiz nicht.</note>
+        <note type="gloss" target="#asc-009-orig" n="swart sood" resp="#fyndling">Schwedisch „schwarze Brühe“; Söderwall führt sood unter sudh (Absud, Brühe, Sauce) und zitiert genau diese Stelle. Woraus sie bestand und womit sie schwarz wurde, sagt der Text nicht.</note>
+        <note type="gloss" target="#asc-009-orig" n="bocalibus" resp="#fyndling">Von bocalis, italienisch boccale: Krug, Kanne.</note>
+        <note type="gloss" target="#asc-009-orig" n="cultellus paris valens" resp="#fyndling">„Ein Messer von gleichem Wert“: paris ist in der Handschrift gekürzt (par mit Kürzungshaken). Woran der Wert gemessen wird, ob am Teller oder unter den Messern gleich, sagt der Text nicht. Fest steht, dass zu jedem Teller ein Messer gehört.</note>
+        <note type="interpretive_choice" target="#asc-009-orig" n="Handschrift bl. 24v: x, summo, alias" resp="#fyndling" subtype="philological">Geetes Text ist an der Handschrift (bl. 24v) Zeile für Zeile gelesen. Geete hat in diesem Eintrag keine Lücke und keine Ergänzung; sein Text weicht an drei Stellen ab, das Transkript folgt jeweils der Handschrift. Für Geetes x (zehn) in cum pernis x scilicet steht ein Zeichen wie eine 7: das tironische et, also „mit Schinken, und zwar gebratenen“, ohne Zahl. Für Geetes summo steht sucaro, Zucker; das passt zu den Bratäpfeln und zu „bacada munka beströdda medh succher“ in der Leipziger Notiz derselben Hand. Geetes alias steht gekürzt als al(i)o da; der Sinn „ein andermal“ bleibt.<list type="alternatives"><item>Geetes Lesungen: x = zehn Schinken, summo, alias<note type="rationale">Druck von 1913; das Bild zeigt kein x und für summo einen geschlossenen Bogen statt der Schäfte von mm.</note></item><item>Ziffer 7 statt et<note type="rationale">Der Schreiber setzt kurz davor eine Ziffer (3°); sieben Schinken zum Reis sind aber so unwahrscheinlich wie zehn.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-009-orig" n="quadranguli obesi stannej / obesa / obeso" resp="#fyndling" subtype="lexical" cert="unknown">„Teller“: obesus steht hier als Substantiv (obesi, obesa, obeso), nicht als Adjektiv „dick“. Die Nürnberger Notiz derselben Handschrift beschreibt das Gedeck schwedisch als hölzerne Teller, die auf Zinntellern liegen (trätallercor som liggia paa tentallercor), und nennt sie lateinisch obosa arborea (Geete druckt obesa). „Darüber hölzerne, wie üblich“ passt genau dazu. Einen Wörterbuchbeleg für obesus als Teller gibt es nicht.<list type="alternatives"><item>„dick“ als Adjektiv (viereckige, dicke [Stücke] aus Zinn)<note type="rationale">klassische Bedeutung; dann fehlt in allen drei Sätzen das Nomen, und „zwei dicke aus Zinn für die Krüge“ bleibt ohne Gegenstand.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-009-orig" n="granarisi" resp="#fyndling" subtype="lexical" cert="unknown">„Reis“, gelesen als g(ra)na risi, Reiskörner. In der Handschrift steht ein g mit Kürzungsstrich und narisi; mittellateinisch risum (Genitiv risi) ist Reis, und dieselben Notizen nennen schwedisch riis, mit Wasser und Fett gesotten.<list type="alternatives"><item>ein unbekanntes Wort oder Gericht granarisi<note type="rationale">Geete druckt es als ein Wort; ob die Kürzung gra- oder gran- meint und wo das Wort zu trennen ist, zeigt die Handschrift nicht.</note></item></list></note>
+        <note type="interpretive_choice" target="#asc-009-orig" n="pernis" resp="#fyndling" subtype="contextual" cert="unknown">„Schinken“: lateinisch perna ist die Hinterkeule, der Schinken.<list type="alternatives"><item>ein Weichtier, die Steckmuschel (italienisch perna, bei Florio 1611 „Nakre-fish“)<note type="rationale">Der Gang steht im Mittagessen des Fischtags, an dem kein Fleisch gegessen wurde. Gebraten und in Wein gelegt passt zu beidem; der Text entscheidet nicht.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
