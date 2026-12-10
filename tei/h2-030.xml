@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Eingelegte Nüsse in Honig</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/h2-030/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/h2-030</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 551, fol. 186r-204r (Kochrezepte 1-103 in zwei Blöcken)</title>
+          <date notBefore="1471" notAfter="1475">I. 1471-1475 / II. um 1475 / III. 1450-1455</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.h2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">h2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.h2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="h2-030">
+        <head>Eingelegte Nüsse in Honig</head>
+        <div type="original" xml:id="h2-030-orig" xml:lang="de-x-fnhd" corresp="#h2-030-trans">
+          <p>Ein gemacht nusz
+
+Wiltu machenn ein gemacht nuß So nÿm die nusz acht tag vor subendenn Vnd nÿm einen pfrÿmen vnd stich In ygkliche nusz funff locher vnd lasz sie ligen In wasser acht tag vnd schel sie danne In wein vnd sewd sie dann ein wenig Vnd lasz sie dann ein tag Rwenn Vnd sewd sie dann In honig vnd thw sie danne her wider ausz Vnd besteck sie danne mit negelein vnd mit ymber vnd mit zymetrindenn vnd nÿm danne ein sawber honig vnd lasz das siedenn vnd machs auch mit gutemm Ingwer gestupp vnd leg dan die nusz dar ein vnd thw sie dann In ein veszlein ader In ein verglastenn hafenn</p>
+        </div>
+        <div type="translation" xml:id="h2-030-trans" xml:lang="de" corresp="#h2-030-orig">
+          <p>Eingelegte Nüsse. Willst du eingelegte Nüsse machen, so nimm die Nüsse acht Tage vor Sonnwende. Und nimm einen Pfriem und stich in jede Nuss fünf Löcher und lass sie acht Tage im Wasser liegen. Und schäle sie dann im Wein und siede sie dann ein wenig, und lass sie dann einen Tag ruhen. Und siede sie dann in Honig und nimm sie dann wieder heraus.</p>
+          <p>Und bestecke sie dann mit Nelken und mit Ingwer und mit Zimtrinde. Und nimm dann einen sauberen Honig und lass den sieden und mach ihn auch mit gutem Ingwerpulver an. Und lege dann die Nüsse hinein und tu sie dann in ein Fässchen oder in einen glasierten Topf.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="nut" orig="die nusz" commodity="wikidata:Q11009" source="#fyndling-ingredient-name">Nüsse (unreife Walnüsse)</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="wasser" commodity="wikidata:Q283" source="#corema-ingredient-index">Wasser</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honig" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="clove" orig="negelein" commodity="wikidata:Q15622897" source="#corema-ingredient-index">Nelken</ingredient>
+            </item>
+            <item>
+              <ingredient en="ginger" orig="ymber" commodity="wikidata:Q15046077" source="#corema-ingredient-index">Ingwer (Stücke zum Bestecken)</ingredient>
+            </item>
+            <item>
+              <ingredient en="cinnamon" orig="zymetrindenn" commodity="wikidata:Q28165" source="#corema-ingredient-index">Zimtrinde</ingredient>
+            </item>
+            <item>
+              <ingredient en="ginger" orig="gutemm Ingwer gestupp" commodity="wikidata:Q15046077" source="#fyndling-ingredient-name">Ingwerpulver</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#h2-030-trans" resp="#fyndling">Was ist das? Ein Vorrat: Unreife Nüsse werden durchstochen, acht Tage gewässert, im Wein geschält und angesotten, nach einem Ruhetag in Honig gesotten, mit Nelken, Ingwer und Zimtrinde besteckt und in frisch gesottenen, mit Ingwerpulver angemachten Honig gelegt. Eine Zubereitungszeit nennt der Text nicht; allein das Wässern dauert acht Tage, dazu kommt der Ruhetag.
+
+Die Nüsse. Welche Nüsse gemeint sind, sagt der Text nicht. Die Ernte acht Tage vor Sonnwende, also um Mitte Juni, und die fünf Löcher mit dem Pfriem passen nur zu unreifen Walnüssen, deren Schale noch weich ist. Wozu die Löcher und das Wässern dienen, steht nicht da, und auch nicht, ob das Wasser gewechselt wird.
+
+Ruhen statt Trocknen. Nach dem kurzen Sieden im Wein lässt dieser Text die Nüsse „ein tag Rwenn“, einen Tag ruhen. Das Mondseer Kochbuch und das Salzburger Kochbuch lassen sie an derselben Stelle einen Tag trocknen (Salzburg: „laz truchkeren ainen tag“). Was im Wein geschält wird, sagt keine der Fassungen.
+
+Zwei Honigbäder. Die Nüsse werden zuerst in Honig gesotten und wieder herausgenommen, dann besteckt. Danach wird ein sauberer Honig für sich gesotten und mit Ingwerpulver angemacht; in ihn kommen die Nüsse. Ob dieser Honig heiß oder abgekühlt über die Nüsse kommt, sagt der Text nicht. Ingwer steht also zweimal im Rezept: als Stück in der Nuss und als Pulver im Honig. In welcher Form Nelken und Zimtrinde eingesteckt werden, steht nicht da.
+
+Das Gefäß. Dieser Text lässt die Wahl zwischen einem Fässchen und einem glasierten Topf. Das Salzburger Kochbuch schließt mit „verdeck daz schon so pleÿbent si“: gut verdeckt halten sich die Nüsse. Dieser Satz fehlt hier.
+
+Praxis. Die grüne Walnussschale färbt die Haut für lange Zeit braun; heute schält man sie mit Gummihandschuhen. Siedender Honig klebt und verbrennt leicht. Wer heute grüne Walnüsse wässert, wechselt das Wasser meist regelmäßig; das ist heutige Praxis, der Text sagt nichts davon.</note>
+        <note type="gloss" target="#h2-030-orig" n="subendenn" resp="#fyndling">Sonnwende. Gemeint ist der Johannistag, der 24. Juni; Schmeller (Bayerisches Wörterbuch) belegt die Form ohne n: „Sand Johannes Suben (Sunnwend) Gürtl“. Acht Tage davor sind Walnüsse noch grün und weich.</note>
+        <note type="gloss" target="#h2-030-orig" n="pfrÿmen" resp="#fyndling">Pfriem, eine Ahle: ein spitzes Stechwerkzeug.</note>
+        <note type="gloss" target="#h2-030-orig" n="ymber" resp="#fyndling">Ingwer. Er kommt zweimal vor: als Stück zum Bestecken der Nüsse und als Pulver im Honig.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#ymber"/></note>
+        <note type="gloss" target="#h2-030-orig" n="gestupp" resp="#fyndling">Stupp ist feines Pulver, in der Küche gepulvertes Gewürz (Schmeller, Bayerisches Wörterbuch, s. v. Stupp). Ingwer gestupp ist Ingwerpulver.</note>
+        <note type="interpretive_choice" target="#h2-030-orig" n="nusz" resp="#fyndling" subtype="contextual">Unreife Walnüsse mit noch weicher Schale: Geerntet wird acht Tage vor Sonnwende, und jede Nuss wird mit dem Pfriem fünfmal durchstochen.<list type="alternatives"><item>Reife Walnüsse oder Haselnüsse<note type="rationale">Der Text sagt nur ‚nusz‘. Reife Walnüsse mit verholzter Schale lassen sich nicht durchstechen, und Haselnüsse sind Mitte Juni noch zu klein.</note></item></list></note>
+        <note type="interpretive_choice" target="#h2-030-orig" n="schel sie danne In wein" resp="#fyndling" subtype="contextual">Schäle sie dann im Wein: wörtlich übersetzt; was geschält wird, sagt der Text nicht.<list type="alternatives"><item>Schäle sie und lege sie dann in Wein<note type="rationale">So liest das Erlanger Kochbuch, das die Nüsse erst schälen und dann in Wein legen lässt. Hier fehlt ein zweites Verb; das Mondseer und das Salzburger Kochbuch schreiben wie dieser Text ‚schäle sie im Wein‘.</note></item></list></note>
+        <note type="interpretive_choice" target="#h2-030-orig" n="machs auch mit gutemm Ingwer gestupp" resp="#fyndling" subtype="contextual">Der gesottene saubere Honig wird mit Ingwerpulver angemacht, bevor die Nüsse hineinkommen.<list type="alternatives"><item>Die Nüsse werden mit Ingwerpulver bestäubt<note type="rationale">Der Satz steht unmittelbar nach dem Honig, und die Parallelfassungen haben ‚mach daz ab mit guten ÿnberren stuppenn‘ mit dem Honig als Objekt.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

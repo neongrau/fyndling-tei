@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Käsegestrick mit Eiern und Rosinen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/h2-022/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/h2-022</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 551, fol. 186r-204r (Kochrezepte 1-103 in zwei Blöcken)</title>
+          <date notBefore="1471" notAfter="1475">I. 1471-1475 / II. um 1475 / III. 1450-1455</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.h2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">h2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.h2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="h2-022">
+        <head>Käsegestrick mit Eiern und Rosinen</head>
+        <div type="original" xml:id="h2-022-orig" xml:lang="de-x-fnhd" corresp="#h2-022-trans">
+          <p>Von einem gestrick von keß machenn
+
+Nym Murbenn keß vnd semelnn vnd Reyb das vnttereinander Vnd nÿm mer kese dann semelnn Vnd leg es auff ein pret Vnd welb es mit aÿrenn das es Icht Zu starck werd Vnd mach dar auß Zoel die nicht Zu groß werdenn Vnd sneÿd die nicht zu kleÿn Vnd nÿm ein Morßerr Vnd thue ein schmaltz dar ein Vnd setz es Zu demm fewerr Vnd laß es haÿsz werdenn Vnd leg die Zollen dar ein Vnd nÿm aÿr als vil du wilt vnd Zuckerr vnd weinper vnd wurtz es wol Vnd Zeuch es danne nit mer dÿnn vmb danne Zwir Vnd thue es von demm fewer vnd das es nicht Zu kalt werd es verdirbt anders</p>
+        </div>
+        <div type="translation" xml:id="h2-022-trans" xml:lang="de" corresp="#h2-022-orig">
+          <p>Von einem Gestrick aus Käse.</p>
+          <p>Nimm mürben Käse und Semmel und reibe das untereinander, und nimm mehr Käse als Semmel. Lege es auf ein Brett und walke es mit Eiern durch, damit es nicht zu fest wird. Mache daraus Röllchen, die nicht zu groß werden, und schneide sie nicht zu klein.</p>
+          <p>Nimm einen Mörser, gib Schmalz hinein, setze ihn ans Feuer und lass es heiß werden. Lege die Röllchen hinein. Nimm Eier, so viele du willst, und Zucker und Rosinen und würze es gut. Wende es dann darin nicht öfter als zweimal. Nimm es vom Feuer, aber so, dass es nicht zu kalt wird, sonst verdirbt es.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="Murbenn keß">Mürber (weicher) Käse</ingredient>
+            </item>
+            <item>
+              <ingredient en="white bread" orig="semelnn" commodity="wikidata:Q1501889" source="#corema-ingredient-index">Semmel, gerieben</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="aÿrenn" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Eier (zum Durchwalken der Käsemasse)</ingredient>
+            </item>
+            <item>
+              <ingredient en="animal fat" orig="schmaltz" commodity="wikidata:Q1423543" source="#fyndling-ingredient-context">Schmalz</ingredient>
+            </item>
+            <item>
+              <ingredient orig="aÿr als vil du wilt">Eier, so viele du willst</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="Zuckerr" commodity="wikidata:Q57656231" source="#corema-ingredient-index">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient en="raisin" orig="weinper" commodity="wikidata:Q13186" source="#fyndling-ingredient-context">Rosinen</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="wurtz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz, nicht näher bestimmt</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#h2-022-trans" resp="#fyndling">Was ist das? Ein süßes Käsegebäck: Mürber Käse und Semmel werden zusammen gerieben, mit Eiern durchgewalkt, zu Röllchen geformt und geschnitten und dann in einem Mörser in heißem Schmalz am Feuer gebacken. Eier, Zucker und Rosinen kommen dazu, gewürzt wird ohne Angabe, womit.
+
+Käse und Semmel. Mürb heißt weich: Der Käse muss sich mit der Semmel verreiben lassen; eine Sorte nennt der Text nicht. Der Mengensatz lautet hier „mehr Käse als Semmel“. Die zweite Fassung dieses Rezepts in derselben Handschrift, die Basler Handschrift und die verwandten Fassungen haben an dieser Stelle „mehr Käse als Mehl“ (melbs); gemeint ist dort wohl dieselbe geriebene Semmel.
+
+Nicht zu groß, nicht zu klein. Hier sollen die Röllchen „nicht zu klein“ geschnitten werden. Die zweite Fassung in derselben Handschrift und die übrigen Fassungen sagen dagegen „schneide sie klein“.
+
+Der Mörser als Backgefäß. Das Schmalz wird im Mörser selbst am Feuer heiß gemacht. Aus welchem Material der Mörser ist, sagt der Text nicht; ein steinerner kann am Feuer springen.
+
+Die Eier. Wohin Eier, Zucker und Rosinen kommen, sagt der Text nicht ausdrücklich. Heute liegt es nahe, die Eier mit Zucker und Rosinen zu verquirlen und über die Röllchen in den Mörser zu gießen; das ist eine heutige Annahme. Danach höchstens zweimal wenden, damit die Röllchen ganz bleiben. Die zweite Fassung in derselben Handschrift und die Basler Handschrift sagen nur, man solle es „nicht mehr umziehen in dem Mörser“, ohne Zahl.
+
+Vom Feuer, aber warm. Der Schluss warnt: Vom Feuer nehmen, aber nicht zu kalt werden lassen, „es verdirbt anders“. Die zweite Fassung in derselben Handschrift schließt stattdessen mit „versalze es nicht“.
+
+Praxis. Die Quelle nennt keine Mengen, nur das Verhältnis „mehr Käse als Semmel“ und so viel Ei, dass die Masse formbar, aber nicht zu fest bleibt. Heißes Schmalz in einem tiefen Gefäß spritzt beim Einlegen; die Röllchen einzeln hineingeben. Die Zubereitungszeit von etwa 45 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#h2-022-orig" n="gestrick" resp="#fyndling">Wort der Überschrift. Das Frühneuhochdeutsche Wörterbuch kennt gestricke als gestricktes Zeug, Netz. Worauf sich der Name bei diesem Käsegebäck bezieht, sagt der Text nicht. Andere Handschriften nennen dasselbe Gericht ein „Gefülltes“ oder ein „Gestücktes“.</note>
+        <note type="gloss" target="#h2-022-orig" n="Zoel / Zollen" resp="#fyndling">Bairisch die Zollen ist ein kompakter, meist walzenförmiger Klumpen (Schmeller, nach dem Mittelhochdeutschen Wörterbuch von Benecke, Müller und Zarncke). Hier Röllchen aus der Käsemasse; ein Längenmaß ist nicht gemeint.</note>
+        <note type="gloss" target="#h2-022-orig" n="Morßerr" resp="#fyndling">Der Mörser ist hier das Backgefäß: Das Schmalz wird in ihm am Feuer heiß gemacht, die Röllchen backen darin. Gestoßen wird nichts.</note>
+        <note type="interpretive_choice" target="#h2-022-orig" n="welb es mit aÿrenn" resp="#fyndling" subtype="lexical">Mit Eiern durchwalken: welben ist im Deutschen Wörterbuch als „wälzen“ verzeichnet, wëlgen bei Lexer als „rollen, wälzen“, verwandt mit walken. Die Parallelen haben an derselben Stelle welg, well oder walgs; das Haus- und Arzneibuch übersetzt „walke sie mit Eiern durch“. Der Nachsatz „damit es nicht zu fest wird“ zeigt, dass das Ei eingearbeitet wird.<list type="alternatives"><item>Die Masse in Ei wälzen<note type="rationale">Wörtlich möglich, macht die Masse aber nicht weniger fest; der Nachsatz spricht dagegen.</note></item><item>Wölben, rund formen (welben wie wölben)<note type="rationale">Das Formen folgt erst im nächsten Satz („mach dar auß Zoel“).</note></item></list></note>
+        <note type="interpretive_choice" target="#h2-022-orig" n="Zeuch es danne nit mer dÿnn vmb danne Zwir" resp="#fyndling" subtype="lexical">„Wende es dann darin nicht öfter als zweimal“: dÿnn ist dinne „darin“ (Lexer: dinne = dâ inne; FWB: s. darin), zwir „zweimal“. Die Brixner Kochrezepte und das Haus- und Arzneibuch haben an derselben Stelle „nicht mer vmb dan zwier/zwir in dem morser“.<list type="alternatives"><item>Nicht öfter als zweimal umrühren<note type="rationale">umbziehen kann auch rühren heißen; bei Röllchen, die ganz bleiben sollen, liegt Wenden näher.</note></item><item>Nicht dünner ausziehen als ein Zwirn<note type="rationale">Die Parallelen mit „in dem morser“ und „zwier“ zeigen, dass dÿnn hier „darin“ und Zwir die Zahl ist.</note></item></list></note>
+        <note type="interpretive_choice" target="#h2-022-orig" n="nÿm aÿr als vil du wilt vnd Zuckerr vnd weinper" resp="#fyndling" subtype="contextual">Eier, Zucker und Rosinen kommen nach dem Einlegen zu den Röllchen in den Mörser; dafür spricht die Reihenfolge und das anschließende Wenden „darin“.<list type="alternatives"><item>Eier, Zucker und Rosinen werden schon in die Käsemasse gearbeitet<note type="rationale">Der Text sagt nur „nimm“, nicht wohin; die Stellung nach dem Einlegen spricht dagegen.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#weinper"/></note>
+      </div>
+    </back>
+  </text>
+</TEI>

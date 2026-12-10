@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gefüllte Morcheln in Brühe</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-10">2026-12-10</date>
+        <idno type="url">https://fyndling.de/rezepte/h2-099/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/h2-099</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 551, fol. 186r-204r (Kochrezepte 1-103 in zwei Blöcken)</title>
+          <date notBefore="1471" notAfter="1475">I. 1471-1475 / II. um 1475 / III. 1450-1455</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.h2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">h2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.h2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="h2-099">
+        <head>Gefüllte Morcheln in Brühe</head>
+        <div type="original" xml:id="h2-099-orig" xml:lang="de-x-fnhd" corresp="#h2-099-trans">
+          <p>∴ Ein essen von gesulczten morchen ∴
+
+So full die morchen mit einer guten full von eirn an spisczlein vnd prat sy schun vnd geusz dar an eine gute pru die gemacht sey von gesulczten fischen oder sunst ein gute pru die gemacht sey von guten dingen etc.</p>
+        </div>
+        <div type="translation" xml:id="h2-099-trans" xml:lang="de" corresp="#h2-099-orig">
+          <p>Ein Gericht von gesülzten Morcheln.</p>
+          <p>So fülle die Morcheln mit einer guten Füllung von Eiern, an Spießchen, und brate sie schön und gieß eine gute Brühe daran, die von gesülzten Fischen gemacht sei, oder sonst eine gute Brühe, die von guten Dingen gemacht sei etc.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="morel" orig="morchen" commodity="wikidata:Q1129282" source="#corema-ingredient-index">Morcheln</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="eirn" commodity="wikidata:Q15260613" source="#corema-ingredient-index">Eier (für die Füllung)</ingredient>
+            </item>
+            <item>
+              <ingredient en="fish stock" orig="eine gute pru die gemacht sey von gesulczten fischen" commodity="wikidata:Q5454675" source="#fyndling-ingredient-context">Brühe von gesülzten Fischen</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#h2-099-trans" resp="#fyndling">Was ist das? Morcheln werden mit einer Füllung von Eiern gefüllt, an Spießchen gebraten und mit einer Brühe übergossen. Die Brühe ist entweder eine von gesülzten Fischen oder sonst eine gute Brühe „von guten dingen“.
+
+Die Überschrift. Die rote Überschrift nennt die Morcheln „gesulczten“, gesülzt. Der Text selbst nennt aber kein Geliermittel und sagt nicht, dass die Brühe erkalten oder fest werden soll. Dasselbe Rezept im Salzburger, im Erlanger, im Mondseer und im Regensburger Kochbuch gibt der Brühe danach Hausenblase dazu, „ein gute hilff von haussenpletern“, wie es im Salzburger Kochbuch heißt, damit sie fest wird; dort ist das Gericht eine Morchelsülze. Hier und in der Basler Handschrift fehlt dieser Satz. Eine Brühe von gesülzten Fischen kann allerdings selbst schon eine Gallertbrühe sein: Die Kölner Küchenmeisterei nennt „fisch brue als von gesultzten fischen“ als fertige Grundlage ihrer Morchelsülze. Ob die Morcheln hier in der Brühe erstarren sollen oder warm in der Brühe gegeben werden, lässt der Text offen. Der Titel folgt deshalb dem, was dasteht.
+
+Die Spießchen. Der Satz sagt nur „an spisczlein“, ohne Verb. Die Salzburger, Erlanger, Mondseer und Regensburger Fassung haben es: „stoß sy dan an ain spisslein“, stecke sie dann an ein Spießchen. Gemeint ist dasselbe: Die gefüllten Morcheln werden aufgesteckt und so gebraten. Die Basler Handschrift hat das Verb ebenfalls nicht.
+
+Die Füllung. Wie die Eierfüllung gemacht und gewürzt wird, sagt der Text nicht. Roh eingefüllt stockt sie beim Braten. Auch die Schlussformel „versalz es nicht“, die die anderen Fassungen haben, fehlt hier; der Schreiber schließt mit „etc.“.
+
+Praxis. Morcheln gründlich säubern und nie roh essen: Sie müssen ganz durchgaren, und die Eierfüllung muss stocken. Die Morcheln füllen, auf Holzspießchen stecken und braten, bis sie gar sind. Dann die Brühe daran gießen. Wer die Sülze der anderen Fassungen nachstellen will, nimmt eine gelierende Fischbrühe und lässt sie über den Morcheln kalt werden; mit einer gewöhnlichen heißen Brühe wird das Gericht warm gegeben. Außerhalb der Saison behilft man sich heute mit getrockneten, eingeweichten Morcheln. Die Zubereitungszeit von etwa einer Dreiviertelstunde ist eine Schätzung, der Text gibt keine Zeit an; die Brühe ist dabei nicht mitgerechnet.</note>
+        <note type="gloss" target="#h2-099-orig" n="morchen" resp="#fyndling">Morcheln. Andere Handschriften desselben Rezepts schreiben „maurochen“. Das ältere Wort kann auch die Möhre meinen; Füllen und Spieß passen hier aber nur zum hohlen Hut der Morchel.</note>
+        <note type="interpretive_choice" target="#h2-099-orig" n="gesulczten (morchen, fischen)" resp="#fyndling" subtype="contextual">Gesülzt, als Sülze bereitet: Lexer kennt sulzen als „einsülzen“ mit „gesülzte visch“, das Grimmsche Wörterbuch als „als sülze bereiten“. Die Brühe von gesülzten Fischen ist dann eine Fischgallertbrühe. Ob sie über den Morcheln erstarren soll, sagt der Text nicht, ein Geliermittel nennt er nicht.<list type="alternatives"><item>Eingesalzen, in Salzbrühe eingelegt<note type="rationale">Campe und das Grimmsche Wörterbuch kennen sulzen auch im Sinn von Salz, und die Koch und Kellermeisterei sagt an derselben Stelle wie die Kölner Küchenmeisterei „gesaltzen Fischbrüh“. Zu den Morcheln der Überschrift passt das nicht, und die übrigen Fassungen desselben Rezepts machen eine Sülze.</note></item><item>Morchelsülze mit Hausenblase wie in den anderen Fassungen<note type="rationale">Das Rezept ist dort dasselbe, aber diese Fassung hat den Satz mit der Hausenblase nicht; er wird nicht ergänzt.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

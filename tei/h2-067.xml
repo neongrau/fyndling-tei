@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Weichselsalse auf Vorrat</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/h2-067/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/h2-067</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 551, fol. 186r-204r (Kochrezepte 1-103 in zwei Blöcken)</title>
+          <date notBefore="1471" notAfter="1475">I. 1471-1475 / II. um 1475 / III. 1450-1455</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.h2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">h2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.h2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="h2-067">
+        <head>Weichselsalse auf Vorrat</head>
+        <div type="original" xml:id="h2-067-orig" xml:lang="de-x-fnhd" corresp="#h2-067-trans">
+          <p>∴ Ein salsen von weischeln ∴
+
+Wildw machen ein gute salssen von weischeln so thu die weischeln In einen haffen vnd secz In auf ein glut vnd lasz sy sieden vnd lasz sy den kalt werden vnd streich sy den durch ein tuch vnd thu sy den wider In einen haffen vnd secz sy aber auf ein glut vnd lasz sy woll sieden vnd rur sie pisz sy dick werd vnd thu dar ein hong vnd geribens prot vnd negellein vnd gut wurcz gar genung vnd thu sy In ein fesslein so beleibt sy ein Iar gut etc.</p>
+        </div>
+        <div type="translation" xml:id="h2-067-trans" xml:lang="de" corresp="#h2-067-orig">
+          <p>Willst du eine gute Salse von Weichseln machen, so gib die Weichseln in einen Topf und setze ihn auf eine Glut und lass sie sieden und lass sie dann kalt werden und streiche sie dann durch ein Tuch.</p>
+          <p>Und gib sie dann wieder in einen Topf und setze sie abermals auf eine Glut und lass sie gut sieden und rühre sie, bis sie dick wird.</p>
+          <p>Und gib Honig hinein und geriebenes Brot und Nelken und gutes Gewürz, reichlich genug, und gib sie in ein Fässchen, so bleibt sie ein Jahr gut etc.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="sour cherry" orig="weischeln" commodity="wikidata:Q68438267" source="#corema-ingredient-index">Weichseln (Sauerkirschen)</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="hong" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="breadcrumb" orig="geribens prot" commodity="wikidata:Q54082577" source="#corema-ingredient-index">Brot, gerieben</ingredient>
+            </item>
+            <item>
+              <ingredient en="clove" orig="negellein" commodity="wikidata:Q15622897" source="#corema-ingredient-index">Nelken</ingredient>
+            </item>
+            <item>
+              <ingredient orig="gut wurcz gar genung">Gewürz, reichlich</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#h2-067-trans" resp="#fyndling">Was ist das? Ein dick eingekochtes Mus aus Weichseln mit Honig, geriebenem Brot, Nelken und Gewürz, das in ein Fässchen kommt und als Vorrat dient. Im Bairischen heißt so ein eingekochter Fruchtsaft Salse.
+
+Zweimal sieden. Beim ersten Sieden werden die Weichseln weich; nach dem Abkühlen werden sie durch ein Tuch gestrichen, Kerne und Häute bleiben im Tuch zurück. Beim zweiten Sieden auf der Glut wird das Mark unter Rühren eingedickt, Zeichen für das Ende ist „pisz sy dick werd“, bis sie dick wird. Das geriebene Brot bindet zusätzlich.
+
+Honig, Brot und Gewürz. Sie kommen erst hinein, wenn die Masse schon dick ist. Ob danach noch einmal gekocht wird, sagt der Text nicht; heute rührt man sie meist kurz in der heißen Masse mit (moderner Behelf). Mengen nennt der Text für keine Zutat.
+
+Gewürz statt Gewürzpulver. Außer den Nelken heißt es hier nur „gut wurcz gar genung“, gutes Gewürz in reichlicher Menge. Die Basler Handschrift und die verwandten Fassungen bei Meister Eberhard, im Salzburger, im Regensburger und im Erlanger Kochbuch haben an dieser Stelle gepulvertes Gewürz (stup). Welche Gewürze gemeint sind, bleibt in allen Fassungen offen.
+
+Ein Jahr. Diese Handschrift verspricht ein Jahr Haltbarkeit im Fässchen; die verwandten Fassungen sprechen von drei oder vier Jahren, die Basler Handschrift von einem Jahr oder vier. Nachgeprüft ist das nicht.
+
+Praxis. Ein Topf, eine gleichmäßige Glut, ein Tuch zum Durchstreichen und ein verschließbares Gefäß. Heiße, dicke Fruchtmasse spritzt beim Rühren und setzt leicht an. Statt im Fässchen füllt man heute heiß in saubere Gläser (moderner Behelf) und prüft vor dem Essen auf Schimmel und Gärung; eine Haltbarkeit von einem Jahr ist damit nicht zugesagt.
+
+Die Zubereitungszeit von etwa zwei Stunden ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#h2-067-orig" n="salssen" resp="#fyndling">Im Bairischen ist eine Salse ein eingekochter Fruchtsaft, dick wie ein Sirup oder Mus (Schmeller, Bayerisches Wörterbuch, s. v. Salse; Grimm, Deutsches Wörterbuch, s. v. Salse). Gemeint ist hier keine Tunke, sondern eingedicktes Weichselmark auf Vorrat.</note>
+        <note type="gloss" target="#h2-067-orig" n="weischeln" resp="#fyndling">Weichseln sind Sauerkirschen (Prunus cerasus), der im Bairischen übliche Name.</note>
+        <note type="interpretive_choice" target="#h2-067-orig" n="gut wurcz gar genung" resp="#fyndling" subtype="lexical">Gutes Gewürz, reichlich genug: wurcz ist Würze, Gewürz (Schmeller, Bayerisches Wörterbuch, s. v. Wurz; Lexer s. v. würze), im selben Buch durchgehend so aufgelöst (gut wurtz = gutes Gewürz). Ob ganz oder gestoßen, sagt der Text nicht.<list type="alternatives"><item>Gewürzpulver wie in den verwandten Fassungen (stup, gestup)<note type="rationale">Diese Handschrift schreibt an der Stelle wurcz, nicht stup. Die Parallelen erklären die Sache, ändern aber den Wortlaut nicht.</note></item></list></note>
+        <note type="interpretive_choice" target="#h2-067-orig" n="thu dar ein hong vnd geribens prot" resp="#fyndling" subtype="contextual">Honig, Brot und Gewürz kommen in die dick eingekochte Masse; ein weiteres Sieden nennt der Text nicht, danach folgt gleich das Fässchen.<list type="alternatives"><item>Nach der Zugabe noch kurz mitsieden<note type="rationale">Bindet Brot und Honig sicherer, steht aber in keiner Fassung; in der Praxis als heutiger Behelf genannt.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

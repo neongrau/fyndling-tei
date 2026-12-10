@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Latwerge aus frischen Weinbeeren</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-10">2026-12-10</date>
+        <idno type="url">https://fyndling.de/rezepte/h2-072/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/h2-072</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 551, fol. 186r-204r (Kochrezepte 1-103 in zwei Blöcken)</title>
+          <date notBefore="1471" notAfter="1475">I. 1471-1475 / II. um 1475 / III. 1450-1455</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.h2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">h2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.h2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="h2-072">
+        <head>Latwerge aus frischen Weinbeeren</head>
+        <div type="original" xml:id="h2-072-orig" xml:lang="de-x-fnhd" corresp="#h2-072-trans">
+          <p>∴ ein Latwergen von weinpern ∴
+
+So prich die per von den paumen vnd thu sy In einen kessell vnd secz sy auf einen drifusz vnd thu ein glut dar vnter vnd geuß nichcz dar an vnd wen sy siedent wirt so laß sy kalt werden vnd thu es wider In einen kessell vnd auf einen trifusz vnd laß es woll sieden vnd stup es woll mit gutem gewurcz vnd geuß sy den auf ein pret vnd laß sy den kalter sesch tag so schneidestu wie du willd etc.</p>
+        </div>
+        <div type="translation" xml:id="h2-072-trans" xml:lang="de" corresp="#h2-072-orig">
+          <p>So brich die Beeren von den Bäumen und tu sie in einen Kessel und setze sie auf einen Dreifuß und tu eine Glut darunter und gieß nichts daran. Und wenn sie zu sieden beginnen, so lass sie kalt werden.</p>
+          <p>Und tu es wieder in einen Kessel und auf einen Dreifuß und lass es gut sieden. Und bestäube es gut mit gutem Gewürz und gieß sie dann auf ein Brett und lass sie dann sechs Tage erkalten. So schneidest du sie, wie du willst, etc.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="raisin" orig="weinpern" commodity="wikidata:Q13186" source="#fyndling-ingredient-context">Weinbeeren (frische Weintrauben)</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="gutem gewurcz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz, als Pulver</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#h2-072-trans" resp="#fyndling">Was ist das? Eine schnittfeste Latwerge aus frischen Trauben ohne Honig, Zucker und Wasser: Die Beeren sieden zweimal im eigenen Saft, werden gut mit Gewürz bestäubt, auf ein Brett gegossen und nach sechs Tagen in Stücke geschnitten.
+
+Zweimal sieden. Beim ersten Mal kommen die Beeren nur bis zum Sieden („wen sy siedent wirt“), dann kühlt alles aus. Erst beim zweiten Mal heißt es „laß es woll sieden“. Wie lange und bis zu welcher Dicke, sagt der Text nicht; die Masse muss am Ende so fest sein, dass sie auf dem Brett schnittfest wird.
+
+Ohne Tuch. Die Basler Handschrift und die übrigen Fassungen dieses Rezepts haben nach dem ersten Erkalten einen Schritt mehr: „vnd streich es durch ein tuch“, so dass Häute und Kerne zurückbleiben. Diese Fassung lässt ihn aus. Ob die Masse hier mit Häuten und Kernen gemeint ist oder der Schritt nur fehlt, lässt der Text offen.
+
+Gewürz. „stup es woll mit gutem gewurcz“: Das Gewürz wird als Pulver aufgestäubt. Welche Gewürze, sagt der Text nicht.
+
+Sechs Tage. Auf dem Brett soll die Masse sechs Tage erkalten, erst dann wird geschnitten, „wie du willd“. Wie die Stücke danach aufbewahrt werden, sagt der Text nicht.
+
+Praxis. Heute wird man die Masse nach den Parallelen durch ein Sieb streichen; das ist ein heutiger Behelf, nicht diese Fassung. Der eindickende Fruchtbrei ist sehr heiß und spritzt beim Sieden. Eine Zubereitungszeit ist nicht angegeben, weil sich das Rezept mit dem Erkalten über sechs Tage zieht.</note>
+        <note type="gloss" target="#h2-072-orig" n="Latwergen" resp="#fyndling">Latwerge ist ein dick eingekochtes Mus aus Früchten. Diese hier wird ohne Honig und Zucker allein aus den Trauben gekocht, auf einem Brett fest und dann in Stücke geschnitten.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#latwergen"/></note>
+        <note type="gloss" target="#h2-072-orig" n="weinpern" resp="#fyndling">Weinbeeren. Gemeint sind hier frische Trauben: Sie werden gebrochen und ohne zugegossene Flüssigkeit gesotten, was mit Rosinen nicht ginge. In anderen Rezepten meint das Wort oft Rosinen.</note>
+        <note type="gloss" target="#h2-072-orig" n="stup" resp="#fyndling">stuppen heißt mit Pulver bestreuen, bestäuben; zum Substantiv stupp, das in dieser Handschrift das Gewürzpulver bezeichnet.</note>
+        <note type="interpretive_choice" target="#h2-072-orig" n="von den paumen" resp="#fyndling" subtype="contextual">Von den Bäumen, wörtlich wiedergegeben. Gemeint sind die Rebstöcke: Das Grimmsche Wörterbuch belegt weinbaum als hochgewachsenen Rebstock (weinpawm in einem Vokabular von 1300 nach Diefenbach). Die Basler Handschrift hat an derselben Stelle ebenso „von dem pawmen“.<list type="alternatives"><item>Von den Kämmen, also von den Stielen der Traube<note type="rationale">So haben es die übrigen Fassungen: „ab dem kammen“ (Rott am Inn), „ab dem klainen“ (Salzburg), „ab den cheinppen“ (Erlangen), „ab dem chempten“ (Mondsee). In dieser Handschrift steht aber deutlich „paumen“, und die Basler Handschrift stützt es; deshalb bleibt der Wortlaut.</note></item></list></note>
+        <note type="interpretive_choice" target="#h2-072-orig" n="laß sy den kalter sesch tag" resp="#fyndling" subtype="philological">Lass sie dann sechs Tage erkalten. In der Handschrift steht „kalt“ mit einem Kürzungszeichen; gelesen als Verb kalten 'kalt werden, erkalten' (Lexer, FWB, Grimm), wie die anderen Fassungen schreiben: „la sy kalten vj tag“ (Rott am Inn), „laz dan also kalten vi tag“ (Salzburg), „losz sie kalten sechs tag“ (Basel). „sesch“ ist im Bild deutlich und steht für sechs.<list type="alternatives"><item>Aufgelöst als „kalter“: lass sie dann kälter sechs Tage<note type="rationale">Ergibt keinen Satz; das Kürzungszeichen steht hier für die Endung des Verbs, wie die Parallelen zeigen.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

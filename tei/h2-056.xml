@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Großer Krapfen aus Eierteig</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/h2-056/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/h2-056</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 551, fol. 186r-204r (Kochrezepte 1-103 in zwei Blöcken)</title>
+          <date notBefore="1471" notAfter="1475">I. 1471-1475 / II. um 1475 / III. 1450-1455</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.h2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">h2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.h2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="h2-056">
+        <head>Großer Krapfen aus Eierteig</head>
+        <div type="original" xml:id="h2-056-orig" xml:lang="de-x-fnhd" corresp="#h2-056-trans">
+          <p>Ein krapffenn
+
+Item Wiltu machenn ein grossenn krapffenn so mach ein teig von eytel eÿren mit ein wenig wassers Vnd das dunn werd mit ein wenig melbs vnd geus denn taig mit dem plat in ein pfannenn do ein smaltz Innenn sej als ein haselnus vnd las es pachenn das es vntenn ros sej Vnd obenn feucht Vnd nym es danne her aus als ander krapffenn mit weinper Vnd wenne sie gemacht werdenn so pach sie In einemm fewr In einer pfannenn das wellig smaltz dorInnenn sej als ander krapfenn</p>
+        </div>
+        <div type="translation" xml:id="h2-056-trans" xml:lang="de" corresp="#h2-056-orig">
+          <p>Ein Krapfen.</p>
+          <p>Willst du einen großen Krapfen machen, so mach einen Teig aus lauter Eiern mit ein wenig Wasser. Und er soll dünn werden, mit ein wenig Mehl. Und gieß den Teig mit dem Blatt in eine Pfanne, in der so viel Schmalz ist wie eine Haselnuss, und lass es backen, bis es unten knusprig ist und oben feucht.</p>
+          <p>Und nimm es dann heraus … wie andere Krapfen mit Rosinen. Und wenn sie gemacht sind, so back sie auf einem Feuer in einer Pfanne, in der reichlich Schmalz ist, wie andere Krapfen.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="chicken egg" orig="eytel eÿren" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Eier</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="ein wenig wassers" commodity="wikidata:Q283" source="#corema-ingredient-index">Wasser</ingredient>
+            </item>
+            <item>
+              <ingredient en="flour" orig="ein wenig melbs" commodity="wikidata:Q36465" source="#fyndling-ingredient-registry">Mehl</ingredient>
+            </item>
+            <item>
+              <ingredient en="animal fat" orig="smaltz" commodity="wikidata:Q1423543" source="#fyndling-ingredient-context">Schmalz, für den Fladen so viel wie eine Haselnuss, zum Ausbacken reichlich</ingredient>
+            </item>
+            <item>
+              <ingredient en="raisin" orig="weinper" commodity="wikidata:Q13186" source="#fyndling-ingredient-context">Rosinen</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#h2-056-trans" resp="#fyndling">Was ist das? Ein Krapfen, dessen Hülle kein Mehlteig ist, sondern ein dünner Fladen aus Eiern mit ein wenig Wasser und Mehl. Er wird zuerst in sehr wenig Schmalz nur von unten angebacken, dann wie ein Krapfen weiterverarbeitet und in reichlich Schmalz ausgebacken.
+
+Der Fladen. Der Teig soll „dunn“ werden, Mehl kommt nur „ein wenig“ hinein. Ins Fett kommt „als ein haselnus“, gerade so viel, dass die Pfanne benetzt ist. Das Zeichen zum Herausnehmen nennt der Text: unten „ros“, also knusprig, oben noch feucht. Was mit dem „plat“ gemeint ist, mit dem der Teig in die Pfanne gegossen wird, sagt der Text nicht eindeutig: am ehesten das dünne Teigblatt selbst, möglich ist auch ein flaches Gerät.
+
+Die Lücke. Nach dem Herausnehmen geht der Text gleich zu „als ander krapffenn mit weinper“ über. Die Basler Handschrift hat hier „vnd full es als ander crapffen mit weinper“, also: und fülle ihn wie andere Krapfen mit Rosinen. Dasselbe haben die übrigen Fassungen; die Brixner Kochrezepte füllen mit Weinbeeren und Äpfeln. In dieser Handschrift fehlt das Füllen, die Rosinen ergeben sich nur aus dem Vergleich. Wie viel Füllung hineinkommt und wie der Krapfen geschlossen wird, sagt keine Fassung genauer als „als ander krapffenn“.
+
+Das Ausbacken. Die fertigen Krapfen kommen „In einemm fewr In einer pfannenn“, in der „wellig smaltz“ ist. Gemeint ist reichlich Schmalz: Die Basler Handschrift schreibt „villig“, die Brixner Kochrezepte „volligem smalcz“. Andere Fassungen haben dagegen „in einem wenigen smalcz“. Eine Backdauer nennt der Text nicht.
+
+Praxis. Ein reiner Eierfladen ist zart; eine kleine Pfanne und ein breiter Wender helfen heute beim Herausnehmen. Legt man die feuchte Oberseite nach innen, hält der Krapfen beim Schließen leichter, das sagt der Text aber nicht. Beim Ausbacken spritzt heißes Schmalz, wenn Füllung austritt, deshalb die Krapfen gut schließen und vorsichtig einlegen. Die Zubereitungszeit von etwa 30 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#h2-056-orig" n="krapffenn" resp="#fyndling">Ein gefülltes, in Fett ausgebackenes Gebäck. Hier ist die Hülle kein Mehlteig, sondern ein dünn angebackener Eierfladen.</note>
+        <note type="gloss" target="#h2-056-orig" n="weinper" resp="#fyndling">Weinbeeren, in der Küche dieser Zeit meist getrocknet, also Rosinen.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#weinper"/></note>
+        <note type="interpretive_choice" target="#h2-056-orig" n="wellig smaltz" resp="#fyndling" subtype="lexical">Reichlich Schmalz: wellig steht für völlig (w für v, e für ö). Die Basler Handschrift hat an derselben Stelle „villig smalcz“, die Brixner Kochrezepte „volligem smalcz“. Die Handschrift schreibt deutlich wellig, nicht wenig.<list type="alternatives"><item>Wenig Schmalz<note type="rationale">Andere Fassungen des Rezepts schreiben „in einem wenigen smalcz“. Diese Handschrift hat aber wellig, und ihre nächsten Verwandten lesen villig und volligem.</note></item><item>Wallendes, siedendes Schmalz<note type="rationale">Mittelhochdeutsch wellen heißt „wallen lassen, sieden“ (Lexer). Ein Adjektiv wellig in diesem Sinn führen die Wörterbücher aber nicht; das DWB kennt wellig nur als „rund“ und „gewellt“.</note></item></list></note>
+        <note type="interpretive_choice" target="#h2-056-orig" n="mit dem plat" resp="#fyndling" subtype="lexical" cert="unknown">Übersetzt wie geschrieben: „mit dem Blatt“. Am ehesten ist das dünne Teigblatt gemeint, als das der Teig in die Pfanne kommt: plat ist in dieser Handschrift sonst das Teig- oder Eierblatt („auf ein plat“ beim Fischfladen, „ein gelbes plat“ bei den Teigmorcheln), und die Brixner Kochrezepte schreiben „gewz ain pletel in ein phann“.<list type="alternatives"><item>Ein flaches Gerät, mit dem der Teig eingegossen wird<note type="rationale">„mit dem“ klingt nach einem Werkzeug, und andere Fassungen haben die Verkleinerung plätl oder plattel. Ein solches Küchengerät ist aber in keiner Fassung näher beschrieben.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#plat"/></note>
+      </div>
+    </back>
+  </text>
+</TEI>

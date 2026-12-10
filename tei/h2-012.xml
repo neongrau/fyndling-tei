@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Latwerge aus frischen Weinbeeren</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/h2-012/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/h2-012</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 551, fol. 186r-204r (Kochrezepte 1-103 in zwei Blöcken)</title>
+          <date notBefore="1471" notAfter="1475">I. 1471-1475 / II. um 1475 / III. 1450-1455</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.h2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">h2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.h2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="h2-012">
+        <head>Latwerge aus frischen Weinbeeren</head>
+        <div type="original" xml:id="h2-012-orig" xml:lang="de-x-fnhd" corresp="#h2-012-trans">
+          <p>Ein Latwerg von weinpern
+
+klawb die weinper ab In ein kessell setz sie auff einen drÿfusz Vnd laß sie sÿdenn Vnd Rur sie das sie nicht an prÿnn Vnd thue sie her auß vnd twing die per durch ein durchschlag ader enges sib das die kernn vnd pelg her= aussenn beleybenn Vnd thu das selb saff wider In kessell Vnd Rur es stets das nicht Anbrynne mit einem praÿten scheu= felein Vnd sewds als lang pÿs dick genugk seÿn Zu lat= wergen / Wiltu sie aber hert machenn zu kuchenn so lasz noch lenger siedenn Vnd so wirt sie dick vnd hert Vnd ist gut fur die stul Vnd kulet Im sumer gar vast Wiltu aber wurtz dar an thunn als an die weychszel latwergen Ader wiltu kuchenn darauf machenn als kuten latwergen darnach soltu sie wurtzen wenne aber keÿn wurtz dorInne ist so du sie anrichtest So thu tzÿmÿn ader Trÿsenet darauff vnd tzwir sie vor mit weÿn ab sie Zu dick ist ee du das Trÿsenet ader wurtz darauff thust Vnd ann wurtz hilff sie fur die stul vnd vertreibt denn durst ∴</p>
+        </div>
+        <div type="translation" xml:id="h2-012-trans" xml:lang="de" corresp="#h2-012-orig">
+          <p>Klaube die Weinbeeren ab in einen Kessel, setze sie auf einen Dreifuß und lass sie sieden, und rühre sie, dass sie nicht anbrennen. Dann nimm sie heraus und drücke die Beeren durch einen Durchschlag oder ein enges Sieb, dass die Kerne und Häute draußen bleiben. Und gib denselben Saft wieder in den Kessel und rühre ihn stets mit einem breiten Schäufelchen, dass er nicht anbrennt, und siede ihn so lange, bis er dick genug ist zu einer Latwerge.</p>
+          <p>Willst du sie aber hart machen zu Kuchen, so lass sie noch länger sieden, so wird sie dick und hart. Und sie ist gut für den Stuhlgang und kühlt im Sommer gar sehr.</p>
+          <p>Willst du aber Würze daran tun wie an die Weichsellatwerge, oder willst du Kuchen daraus machen wie bei der Quittenlatwerge, so sollst du sie entsprechend würzen. Ist aber keine Würze darin, wenn du sie anrichtest, so streue Zimt oder Trisenet darauf. Und ist sie zu dick, so rühre sie vorher mit Wein ab, ehe du das Trisenet oder die Würze darauf tust. Und ohne Würze hilft sie für den Stuhlgang und vertreibt den Durst.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="raisin" orig="weinper" commodity="wikidata:Q13186" source="#fyndling-ingredient-context">Weinbeeren (frische Weintrauben)</ingredient>
+            </item>
+            <item>
+              <ingredient en="cinnamon" orig="tzÿmÿn" commodity="wikidata:Q28165" source="#fyndling-ingredient-name">Zimt (zum Bestreuen, wenn ungewürzt)</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="wurtz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Würze (wahlweise, wie bei der Weichsel- oder Quittenlatwerge)</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="weÿn" commodity="wikidata:Q282" source="#fyndling-ingredient-registry">Wein (zum Abrühren, wenn sie zu dick ist)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#h2-012-trans" resp="#fyndling">Was ist das? Eine Latwerge aus frischen Weinbeeren ohne Honig und Zucker: Die Beeren sieden im eigenen Saft, werden durchgedrückt, und der Saft wird unter Rühren dick eingekocht. Wer sie länger sieden lässt, bekommt eine harte Masse für Kuchen.
+
+Frische Trauben. Dass frische Beeren gemeint sind und keine Rosinen, zeigt der Ablauf: Sie werden abgeklaubt und ohne Flüssigkeit gesotten, Kerne und Häute bleiben im Sieb, und „das selb saff“ geht zurück in den Kessel. Die zweite Fassung in derselben Handschrift sagt ausdrücklich „geuß nichcz dar an“. Frische Trauben gibt es nur zur Lese.
+
+Sieden, durchdrücken, einkochen. Das erste Sieden löst Saft und Fruchtfleisch, das Durchdrücken durch „ein durchschlag ader enges sib“ trennt sie von Kernen und Häuten. Zweimal verlangt der Text Rühren, damit nichts anbrennt, beim Einkochen „stets“ und „mit einem praÿten scheufelein“. Das Ende bestimmt allein die Dicke: „dick genugk ... Zu latwergen“, für Kuchen „dick vnd hert“. Wie lange das dauert und was mit der harten Masse danach geschieht, ob sie geformt, geschnitten oder getrocknet wird, sagt der Text nicht.
+
+Würzen oder bestreuen. Gewürzt wird sie nach dem Muster der Weichsel- oder der Quittenlatwerge kurz davor in derselben Handschrift; welche Würze, sagt dieses Rezept nicht. Ungewürzt wird sie beim Anrichten mit Zimt oder Trisenet bestreut und, wenn sie zu dick ist, vorher mit Wein abgerührt. In diesem Satz fehlt in der Handschrift das Bindewort vor „sie Zu dick ist“; der Sinn ist aus dem Zusammenhang klar.
+
+Die Wirkung. Die Handschrift sagt, die Latwerge sei „gut fur die stul“, kühle im Sommer und vertreibe den Durst, und zwar die ungewürzte. Das ist eine Aussage der Diätetik der Zeit, die Kühlendes gegen Sommerhitze und Durst setzt, keine Empfehlung. Ob sie den Stuhlgang stopfen oder lösen soll, lässt der Text offen.
+
+Die zweite Fassung. Die zweite Fassung in derselben Handschrift folgt der verbreiteten Form des Rezepts: Sie lässt die Beeren nach dem ersten Sieden kalt werden, kocht sie wieder, würzt sie „woll mit gutem gewurcz“, gießt die Masse auf ein Brett, lässt sie sechs Tage kalten und schneidet sie dann. Ein Durchdrücken, Kerne und Häute, Zimt, Trisenet und die Wirkungsaussagen fehlen dort.
+
+Praxis. Heute geht es mit einem Topf mit dickem Boden und einem Passiersieb als heutigem Behelf. Der eindickende Brei spritzt und hält die Hitze lange, beim Rühren Abstand halten. Die Zubereitungszeit von etwa zwei Stunden ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#h2-012-orig" n="Latwerge" resp="#fyndling">Dick eingekochtes Mus aus Früchten. Diese hier ist ohne Honig und Zucker allein aus dem Saft der Beeren gekocht; weich bleibt sie streichbar, länger gesotten wird sie hart und schnittfest.</note>
+        <note type="gloss" target="#h2-012-orig" n="weinper" resp="#fyndling">Weinbeeren. Gemeint sind hier frische Trauben: Sie werden im eigenen Saft gesotten, Kerne und Häute bleiben im Sieb, und der Saft kommt zurück in den Kessel. Die zweite Fassung in derselben Handschrift sagt ausdrücklich, man solle nichts dazugießen. In anderen Rezepten meint das Wort oft Rosinen.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#weinper"/></note>
+        <note type="gloss" target="#h2-012-orig" n="kuchenn" resp="#fyndling">Hier kein Gebäck, sondern die hart eingekochte Fruchtmasse, die man in Stücke formt oder schneidet.</note>
+        <note type="gloss" target="#h2-012-orig" n="weychszel latwergen, kuten latwergen" resp="#fyndling">Weichsel- und Quittenlatwerge stehen kurz vor diesem Rezept in derselben Handschrift. Die Weichsellatwerge wird mit Honig und Pfeffer gekocht, die Quittenlatwerge mit Pfeffer, Muskat, Nelken, Zimt und Ingwer gewürzt und zu Kuchen gemacht.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#latwergen"/></note>
+        <note type="gloss" target="#h2-012-orig" n="Trÿsenet" resp="#fyndling">Gewürzzuckerpulver. Das Rezept steht am Anfang dieses Kochteils: gestoßener Zucker mit Ingwer, Zimt, Muskatblüte und Muskatnuss, Nelken und Galgant.</note>
+        <note type="gloss" target="#h2-012-orig" n="tzwir sie vor mit weÿn ab" resp="#fyndling">„twiren“ heißt durcheinanderrühren, in einer Flüssigkeit anrühren: Die zu dick gewordene Latwerge wird mit Wein glattgerührt.</note>
+        <note type="interpretive_choice" target="#h2-012-orig" n="twing die per durch ein durchschlag" resp="#fyndling" subtype="philological">„twing die per“: drücke die Beeren durch. In der Handschrift steht eindeutig t mit dem b-förmigen w dieser Hand und „ing“. twingen heißt nach Lexer „drücken, zusammendrücken, pressen“, und das Ergebnis, dass Kerne und Häute draußen bleiben, passt dazu.<list type="alternatives"><item>„ting“ als eigenes Wort (tunken, tauchen)<note type="rationale">Vom Bild der Handschrift widerlegt; ein Eintauchen trennt Kerne und Häute auch nicht ab.</note></item></list></note>
+        <note type="interpretive_choice" target="#h2-012-orig" n="ab sie Zu dick ist" resp="#fyndling" subtype="philological">„ab“ gehört zum Verb (abrühren, wie „sewd In ab mit wein“ und „wurrtz es wol ab“ an anderer Stelle des Kochteils); das Bindewort „ob“ fehlt in der Handschrift. Der Sinn „wenn sie zu dick ist“ ergibt sich aus dem Satz; die Übersetzung gibt ihn als Bedingung ohne Zusatzwort wieder.<list type="alternatives"><item>„ab“ = „ob“ (wenn), also nichts ausgefallen<note type="rationale">Bairisch a für o wie in „ader“ für „oder“ wäre möglich; dieselbe Hand schreibt „ob“ aber sonst mit o („ob du wilt“, „ob es Zu dunne werd“). Der Sinn bleibt in beiden Fällen derselbe.</note></item></list></note>
+        <note type="interpretive_choice" target="#h2-012-orig" n="fur die stul" resp="#fyndling" subtype="lexical" cert="unknown">„gut für den Stuhlgang“, so offen wie in der Handschrift. „Stuhl“ meint schon mittelhochdeutsch auch den Stuhlgang (Etymologisches Wörterbuch des Deutschen); ob „für“ hier „gegen“ oder „zugunsten“ heißt, sagt der Text nicht.<list type="alternatives"><item>gegen Durchfall<note type="rationale">„für“ bei Beschwerden heißt oft „gegen“; von der Quittenlatwerge sagt dieselbe Handschrift, vor dem Essen genommen „verstopfft sie“.</note></item><item>den Stuhlgang fördernd<note type="rationale">„für“ kann auch „zugunsten“ heißen; bei keiner der Latwergen dieses Kochteils wird die Richtung ausdrücklich genannt.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

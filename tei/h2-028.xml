@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hühnermus aus Kalbfleisch</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/h2-028/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/h2-028</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 551, fol. 186r-204r (Kochrezepte 1-103 in zwei Blöcken)</title>
+          <date notBefore="1471" notAfter="1475">I. 1471-1475 / II. um 1475 / III. 1450-1455</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.h2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">h2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.h2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="h2-028">
+        <head>Hühnermus aus Kalbfleisch</head>
+        <div type="original" xml:id="h2-028-orig" xml:lang="de-x-fnhd" corresp="#h2-028-trans">
+          <p>Aber ein essenn von huner mus
+
+Item Wiltu machenn ein essenn von gestossemm huner mus als von einem kalpfleisch So nÿm ein kelbreins pretlein das nicht new geslagen sej das dennoch wol schmeckt vnd sewd das wol vnd stosz das In eim morszer Vnd ein wenig semel darvntter Vnd slah es dann durch mit wein Vnd mit der prw als ein ander mus vnd well es mit eÿeren vnd mit stupp ∴</p>
+        </div>
+        <div type="translation" xml:id="h2-028-trans" xml:lang="de" corresp="#h2-028-orig">
+          <p>Noch ein Gericht von Hühnermus.</p>
+          <p>Willst du ein Gericht von gestoßenem Hühnermus aus Kalbfleisch machen, so nimm ein Stück Kalbfleisch, das nicht frisch geschlachtet ist und das doch gut riecht, und siede es gut und stoße es in einem Mörser, und ein wenig Semmel darunter.</p>
+          <p>Und schlage es dann mit Wein und mit der Brühe durch wie ein anderes Mus, und lass es mit Eiern und mit Gewürzpulver aufwallen.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="veal" orig="ein kelbreins pretlein" commodity="wikidata:Q957434" source="#corema-ingredient-index">Kalbfleisch, ein Stück</ingredient>
+            </item>
+            <item>
+              <ingredient en="white bread" orig="ein wenig semel" commodity="wikidata:Q1501889" source="#corema-ingredient-index">Semmel, ein wenig</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wein" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="stock" orig="prw" commodity="wikidata:Q3075310" source="#fyndling-ingredient-context">Brühe</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="eÿeren" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Eier</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="stupp" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürzpulver</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#h2-028-trans" resp="#fyndling">Was ist das? Ein gestoßenes Hühnermus, das aus Kalbfleisch gemacht wird: Die Überschrift nennt das Hühnermus, der Text nimmt nur ein Stück Kalbfleisch. Huhn kommt nicht vor.
+
+Das Fleisch. Es soll „nicht new geslagen“ sein und „dennoch wol schmeckt“: abgehangen, aber mit gutem Geruch. Welches Stück und wie viel, sagt der Text nicht. Es wird „wol“ gesotten, also gut gar; worin, steht nicht da.
+
+Durchschlagen. Nach dem Stoßen kommt ein wenig Semmel dazu, dann wird die Masse mit Wein und „der prw“ durchgeschlagen „als ein ander mus“. Womit, ein Tuch oder ein Durchschlag, nennt der Text nicht; heute tut es ein feines Sieb. Welche Brühe gemeint ist, bleibt offen; die Siedebrühe des Fleisches liegt nahe, steht aber nicht da.
+
+Aufwallen. „well es mit eÿeren vnd mit stupp“: Eier und Gewürzpulver kommen in das Mus, und es wird aufgewallt; die Eier binden. Eiermenge, Gewürze und das Zeichen, wann es fertig ist, fehlen. Andere Fassungen desselben Rezepts, etwa die Brixner Kochrezepte, nehmen hier zusätzlich Safran („vnd mit saffran“); die Basler Handschrift hat wie diese keinen.
+
+Praxis. Das abgehangene Kalbfleisch bis zum Sieden kühl halten und gut durchsieden. Die Eier müssen in der heißen Masse gar werden. Gewürzpulver nach eigenem Vorrat, der Text nennt weder Gewürze noch Mengen. Die Zubereitungszeit von etwa 2 Stunden ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#h2-028-orig" n="das nicht new geslagen sej das dennoch wol schmeckt" resp="#fyndling">Das Fleisch soll nicht frisch geschlachtet sein, also eine Weile gehangen haben, und doch noch gut riechen: smecken heißt im Bairischen auch riechen, und am rohen Fleisch ist das die Frischeprobe.</note>
+        <note type="gloss" target="#h2-028-orig" n="stupp" resp="#fyndling">Gestoßenes Gewürz, ein Gewürzpulver. Welche Gewürze darin sind, sagt der Text nicht.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#stupp"/></note>
+        <note type="gloss" target="#h2-028-orig" n="well es" resp="#fyndling">Wellen heißt aufwallen lassen, zum Sieden bringen. Die Eier binden das Mus in der Hitze, das Gewürzpulver kommt im selben Arbeitsgang dazu.</note>
+        <note type="interpretive_choice" target="#h2-028-orig" n="als von einem kalpfleisch" resp="#fyndling" subtype="contextual">Hühnermus aus Kalbfleisch: Das Gericht heißt gestoßenes Hühnermus, gemacht wird es aus Kalbfleisch. Die einzige Fleischzutat ist „ein kelbreins pretlein“; die Fassungen in Wolfenbüttel (Cod. Guelf. 78.1 Aug. 8°) und Debrecen (R 605) schreiben „hunermüs von einem kalpfleisch“ ohne „als“.<list type="alternatives"><item>Hühnermus, das wie ein Kalbfleischmus bereitet wird<note type="rationale">Dann müsste Huhn im Rezept vorkommen; der Text und alle Parallelfassungen nehmen nur Kalbfleisch.</note></item></list></note>
+        <note type="interpretive_choice" target="#h2-028-orig" n="kelbreins pretlein" resp="#fyndling" subtype="lexical">Ein Stück Kalbfleisch: brât ist Fleisch, die Weichteile (Lexer), pretlein die Verkleinerungsform. Das Stück wird gesotten, nicht gebraten.<list type="alternatives"><item>kleiner Kalbsbraten, Bratenstück<note type="rationale">Brätlein heißt später auch ein Stück Bratenfleisch (Campe); die Zubereitung hier ist aber Sieden, und an der Zutat ändert sich nichts.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

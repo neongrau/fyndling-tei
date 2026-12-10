@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Latwerge aus Regelbirnen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/h2-071/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/h2-071</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 551, fol. 186r-204r (Kochrezepte 1-103 in zwei Blöcken)</title>
+          <date notBefore="1471" notAfter="1475">I. 1471-1475 / II. um 1475 / III. 1450-1455</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.h2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">h2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.h2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="h2-071">
+        <head>Latwerge aus Regelbirnen</head>
+        <div type="original" xml:id="h2-071-orig" xml:lang="de-x-fnhd" corresp="#h2-071-trans">
+          <p>∴ Ein Latwergen von regell pirn ∴
+
+So schell die pirn schun vnd schneid sy In vier teill vnd die kern dar ausz vnd thu dan die pirn In einen haffen vnd secz sy auf ein glut vnd geusz dar ein ein fiertell wassers vnd vermach den haffen das der thunst nicht dar auß kun gen wen sy sein genung haben so stoß sy klein vnd thu sy In einen kessell vnd secz sy auf einen drÿfusz vnd thu ein glut dar vnter vnd rur sy fur sich vnd Ie pey einem weillem so geuß ein wenig wassers dar ein honiges vnd wurcz sy ab mit einem guten gewurcz etc.</p>
+        </div>
+        <div type="translation" xml:id="h2-071-trans" xml:lang="de" corresp="#h2-071-orig">
+          <p>Schäle die Birnen sauber und schneide sie in vier Teile und die Kerne heraus. Dann tu die Birnen in einen Topf und setze sie auf eine Glut und gieß ein Viertel Wasser hinein und verschließ den Topf, damit der Dunst nicht herausgehen kann.</p>
+          <p>Wenn sie genug haben, so stoße sie klein und tu sie in einen Kessel und setze sie auf einen Dreifuß und tu eine Glut darunter und rühre sie in einem fort. Und immer nach einer Weile gieß ein wenig Wasser und Honig hinein und würze sie ab mit einem guten Gewürz etc.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="pear" orig="regell pirn" commodity="wikidata:Q13099586" source="#corema-ingredient-index">Regelbirnen</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="ein fiertell wassers" commodity="wikidata:Q283" source="#fyndling-ingredient-registry">Wasser (ein Viertel, später noch ein wenig)</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honiges" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="einem guten gewurcz" commodity="wikidata:Q42527" source="#corema-ingredient-index">Gewürz</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#h2-071-trans" resp="#fyndling">Was ist das? Eine Latwerge aus Regelbirnen: Die geschälten, geviertelten Birnen dünsten im verschlossenen Topf mit einem Viertel Wasser im eigenen Dunst, werden klein gestoßen und dann im Kessel auf dem Dreifuß unter ständigem Rühren mit Wasser und Honig eingekocht und am Ende abgewürzt.
+
+Dünsten im verschlossenen Topf. „vermach den haffen, das der thunst nicht dar auß kun gen“: Der Topf wird so verschlossen, dass der Dunst darin bleibt. Womit, sagt der Text nicht. Fertig sind die Birnen, „wen sy sein genung haben“; ein Kennzeichen nennt er nicht, sie müssen weich genug zum Stoßen sein.
+
+Einkochen. Im Kessel über der Glut wird der Birnenbrei „fur sich“, in einem fort, gerührt, damit er nicht ansetzt, und „Ie pey einem weillem“, immer nach einer Weile, kommen Wasser und Honig dazu. Wie viel Honig, wie lange und bis zu welcher Dicke eingekocht wird, sagt der Text nicht.
+
+Wasser und Honig. Die anderen Fassungen dieses Rezepts gehen an dieser Stelle auseinander: Die Basler Handschrift und die meisten übrigen gießen nur ein wenig Honig nach, das Mondseer Kochbuch nur Wasser, eine Berliner Handschrift Wasser mit Honig vermischt. Diese Handschrift nennt Wasser und Honig nebeneinander.
+
+Gewürz. „mit einem guten gewurcz“: Welche Gewürze, sagt der Text nicht; er bricht mit „etc.“ ab.
+
+Praxis. Der eindickende Brei aus Birnen und Honig ist sehr heiß und spritzt beim Rühren; ein langer Rührlöffel hält die Hand fern. Die Zubereitungszeit von etwa zwei Stunden ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#h2-071-orig" n="Latwergen" resp="#fyndling">Latwerge: ein dick eingekochtes Mus aus Früchten, hier aus Birnen mit Honig und Gewürz. Das Wort kommt vom lateinischen electuarium und bezeichnete auch eine Arznei in Breiform; dieses Rezept nennt keinen Heilzweck.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#latwergen"/></note>
+        <note type="gloss" target="#h2-071-orig" n="regell pirn" resp="#fyndling">Regelbirnen, eine benannte alte Birnensorte (bairisch pirn = Birnen). Das Frühneuhochdeutsche Wörterbuch nennt die Regelbirne „eine Birnensorte“, ein Wörterbuch von 1854 „eine herbe kegelförmige Birne“; bei Hans Sachs sind sie roh noch zu hart zum Essen. Welche heutige Sorte gemeint ist, bleibt offen.</note>
+        <note type="gloss" target="#h2-071-orig" n="fiertell wassers" resp="#fyndling">Ein Viertel ist ein altes Hohlmaß, dessen Größe von Ort zu Ort verschieden war. Wie viel hier gemeint ist, sagt der Text nicht; eine Birnenmenge nennt er auch nicht.</note>
+        <note type="interpretive_choice" target="#h2-071-orig" n="geuß ein wenig wassers dar ein honiges" resp="#fyndling" subtype="philological">Gieß ein wenig Wasser und Honig hinein: Die Handschrift nennt beide Wörter unverbunden nebeneinander, beide im Genitiv nach „ein wenig“. Das Bild zeigt beides deutlich; das i in „honiges“ hat der Schreiber über der Zeile nachgetragen.<list type="alternatives"><item>Nur Honig nachgießen; „wassers“ wäre aus dem „fiertell wassers“ des ersten Satzes eingedrungen.<note type="rationale">So haben es die Basler Handschrift, das Salzburger und das Erlanger Kochbuch („ein wenigs honikg dar an“). Das Mondseer Kochbuch gießt dagegen nur Wasser nach, das Kochbuch des Meisters Hans nennt gar nichts. Bei dieser geteilten Überlieferung trägt der Befund keinen Eingriff in den Text.</note></item><item>Honigwasser: ein wenig Wasser, mit Honig vermischt.<note type="rationale">Eine Berliner Handschrift (Ms. germ. qu. 15) hat an derselben Stelle „ein wenig waser mit honig gemist“. Die Übersetzung „Wasser und Honig“ lässt offen, ob getrennt oder gemischt nachgegossen wird.</note></item></list></note>
+        <note type="interpretive_choice" target="#h2-071-orig" n="rur sy fur sich" resp="#fyndling" subtype="lexical">Rühre sie in einem fort: fürsich heißt „vorwärts“, räumlich und zeitlich (Goetze, Fränkisches Wörterbuch), im Schweizerischen Idiotikon auch „unverzüglich, ohne Aufenthalt“. Das Kochbuch des Meisters Hans und das Erlanger Kochbuch haben an derselben Stelle „fur sich dar“, das Salzburger Kochbuch ein Wort für „immer“.<list type="alternatives"><item>Rühre sie von dir weg, nach vorn.<note type="rationale">Die räumliche Bedeutung ist belegt, beschreibt aber eine Rührrichtung, die beim Einkochen nichts trägt; die Salzburger Parallele mit „immer“ spricht für die zeitliche Lesart.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

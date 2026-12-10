@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Allerlei Latwerge aus Pflaumen, Schlehen und Pfirsichen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-09">2026-12-09</date>
+        <idno type="url">https://fyndling.de/rezepte/h2-013/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/h2-013</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 551, fol. 186r-204r (Kochrezepte 1-103 in zwei Blöcken)</title>
+          <date notBefore="1471" notAfter="1475">I. 1471-1475 / II. um 1475 / III. 1450-1455</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.h2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">h2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.h2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="h2-013">
+        <head>Allerlei Latwerge aus Pflaumen, Schlehen und Pfirsichen</head>
+        <div type="original" xml:id="h2-013-orig" xml:lang="de-x-fnhd" corresp="#h2-013-trans">
+          <p>Allerleÿ latwergenn Zu machen ∴
+
+Nÿm pfyesing Sawerr pflawmenn das sind maschen / slehen ploekriechenn / pflawmenn / Spÿling Ader der suessen maschen welches du wildt Igklichs besunder Zu machen das soltu also durch schlahen durch ein sib Vnd das siedenn mit ho= nig ader Zuckerr Wiltu sie hert habenn fur die stul so thu In ein pfunt Taÿgs eÿn halb seydel honigs ader ein halb libra Zuckerß Vnd kein wurtz Vnd sewd sie das dick wirt Zu kuchenn so ist sie gut fur die stul Vnd kulet vast Vnd die mit Zucker ist die allerrpest Vnd sunderlich die sawrenn maschen Vnd schlehenn latwergenn ist die pest vnd hilfft fur die stul vnd durst gar wol ¶ Wiltu sie aberr Zu protenn machen das dunne bleyb so magstu honig dar an thunn noch demm vnd das obs sueß ader sawer ist das magstu auch wurtzenn nach demm vnd dich gut dunckt Vnd laß sie wol sydenn so bleÿbt sie dester lenger Vnd wenne du sie an wildt richtenn so twÿr sie mit eÿnem weÿn Thue Zuckerr Roszet dorann ob du wildt vnd see Trÿsenet ader Zÿmÿn darr auff noch demm ob sie vorr gewurtzt aderr vngewurtzt ist dornoch soltu dich richtenn</p>
+        </div>
+        <div type="translation" xml:id="h2-013-trans" xml:lang="de" corresp="#h2-013-orig">
+          <p>Nimm Pfirsiche, saure Pflaumen, das sind Maschen, Schlehen, Blaukriechen, Pflaumen, Spillinge oder die süßen Maschen, welches du willst; jedes sollst du für sich machen. Das sollst du so durch ein Sieb schlagen und mit Honig oder Zucker sieden.</p>
+          <p>Die feste Latwerge: Willst du sie fest haben für den Stuhlgang, so tu in ein Pfund Mus ein halbes Seidel Honig oder ein halbes Pfund Zucker und kein Gewürz und siede sie, bis sie zu Kuchen dick wird. So ist sie gut für den Stuhlgang und kühlt sehr. Die mit Zucker ist die allerbeste, und besonders die Latwerge aus sauren Maschen und Schlehen ist die beste und hilft sehr gut für den Stuhlgang und gegen den Durst.</p>
+          <p>Die dünne Latwerge zu Braten: Willst du sie aber zu Braten machen, dass sie dünn bleibt, so magst du Honig daran tun, je nachdem das Obst süß oder sauer ist. Du magst sie auch würzen, je nachdem es dich gut dünkt. Und lass sie gut sieden, so hält sie sich desto länger.</p>
+          <p>Zum Anrichten: Und wenn du sie anrichten willst, so rühre sie mit einem Wein auf. Tu Rosenzucker daran, wenn du willst, und streue Trisenet oder Zimt darauf, je nachdem ob sie vorher gewürzt oder ungewürzt ist; danach sollst du dich richten.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="peach" orig="pfyesing" commodity="wikidata:Q13411121" source="#corema-ingredient-index">Pfirsiche</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Sawerr pflawmenn das sind maschen">Saure Maschen (eine Pflaumenart)</ingredient>
+            </item>
+            <item>
+              <ingredient en="sloe" orig="slehen" commodity="wikidata:Q12059685" source="#corema-ingredient-index">Schlehen</ingredient>
+            </item>
+            <item>
+              <ingredient en="damson" orig="ploekriechenn" commodity="wikidata:Q149195" source="#corema-ingredient-index">Blaukriechen (kleine blaue Pflaumen)</ingredient>
+            </item>
+            <item>
+              <ingredient en="plum" orig="pflawmenn" commodity="wikidata:Q12372598" source="#corema-ingredient-index">Pflaumen</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Spÿling">Spillinge (gelbe Pflaumen)</ingredient>
+            </item>
+            <item>
+              <ingredient orig="der suessen maschen">Süße Maschen (eine Pflaumenart)</ingredient>
+            </item>
+            <item><ingredient orig="eÿn halb seydel honigs">Honig, ein halbes Seidel auf ein Pfund Mus</ingredient> - 0.5</item>
+            <item><ingredient orig="ein halb libra Zuckerß">Zucker, statt des Honigs, auf ein Pfund Mus</ingredient> - 0.5 Pfund</item>
+            <item>
+              <ingredient orig="eÿnem weÿn">Wein, zum Aufrühren</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="Zuckerr Roszet" commodity="wikidata:Q57656231" source="#corema-ingredient-index">Rosenzucker (nach Wunsch)</ingredient>
+            </item>
+            <item>
+              <ingredient en="trysenet" orig="Trÿsenet" commodity="wikidata:Q107262077" source="#fyndling-ingredient-name">Trisenet (Gewürzzuckerpulver)</ingredient>
+            </item>
+            <item>
+              <ingredient en="cinnamon" orig="Zÿmÿn" commodity="wikidata:Q28165" source="#fyndling-ingredient-name">Zimt</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#h2-013-trans" resp="#fyndling">Was ist das? Die Grundvorschrift der Handschrift für Latwerge aus Steinobst: Pfirsiche, Pflaumen verschiedener Art und Schlehen werden durch ein Sieb geschlagen und mit Honig oder Zucker eingekocht, jede Sorte für sich. Der Eintrag kennt zwei Fassungen: fest eingekocht zu Kuchen, ohne Gewürz, und dünn gehalten als Beigabe zu Braten.
+
+Die Obstsorten. Maschen sind nach Schmellers Bayerischem Wörterbuch eine Art großer Pflaumen, Kriechen nach dem Frühneuhochdeutschen Wörterbuch kleine blaue Pflaumen, Spillinge gelbe Pflaumen. Welche genaue Sorte hinter den sauren und süßen Maschen steht, lässt sich nicht sagen.
+
+Roh oder gekocht durchs Sieb? Der Text sagt nur, das Obst durch ein Sieb zu schlagen und dann zu sieden. Ob es vorher weichgekocht oder entsteint wird, sagt er nicht; die Weinbeerlatwerge derselben Handschrift siedet die Beeren zuerst und streicht sie dann durch. Heute kocht man das Steinobst kurz auf, bevor man es durchstreicht.
+
+Fest oder dünn. Ein Verhältnis nennt der Text nur für die feste Latwerge: auf ein Pfund Mus ein halbes Seidel Honig oder ein halbes Pfund Zucker. Sie siedet, bis sie „zu kuchenn“ dick ist, also schnittfest; die Weinbeerlatwerge derselben Handschrift wird dafür „noch lenger“ gesotten. Für die dünne Latwerge zu Braten richtet sich der Honig nach der Süße des Obsts, das Gewürz nach Belieben; gut gesotten hält sie sich länger. Zum Anrichten wird sie mit Wein aufgerührt und mit Rosenzucker sowie Trisenet oder Zimt bestreut, je nachdem ob sie schon gewürzt war.
+
+Die Wirkungsaussagen. „Gut für den Stuhlgang“, „kühlt sehr“ und „gegen den Durst“ sind Aussagen der Diätetik der Zeit, keine heutige Wirkungsangabe. Ob „für die Stühle“ eine stopfende oder eine lösende Wirkung meint, sagt der Text nicht.
+
+Praxis. Am nächsten kommen heute dickes Pflaumenmus oder Powidl; die feste Fassung ähnelt einer Pflaumenpaste. Die heiße Masse spritzt beim Eindicken und brennt leicht an, darum rührt man sie heute stetig. Die Zubereitungszeit von etwa zwei Stunden ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#h2-013-orig" n="latwergenn" resp="#fyndling">Latwerge ist ein durch ein Sieb gestrichenes und mit Honig oder Zucker dick eingekochtes Fruchtmus. Die Zeit brauchte es als Süßspeise, als Beigabe zum Braten und als Arznei.</note>
+        <note type="gloss" target="#h2-013-orig" n="maschen" resp="#fyndling">Eine Pflaumenart. Schmellers Bayerisches Wörterbuch nennt die Maschen „eine Art großer Pflaumen“; Heydens Nomenclatura von 1533 gibt lateinisch Damascenum, die Damaszenerpflaume, mit mäschen wieder. Der Text kennt saure und süße Maschen.</note>
+        <note type="gloss" target="#h2-013-orig" n="ploekriechenn" resp="#fyndling">Blaue Kriechen. Kriechen sind nach dem Frühneuhochdeutschen Wörterbuch kleine blaue Pflaumen, auch Pflaumenschlehen genannt.</note>
+        <note type="gloss" target="#h2-013-orig" n="Spÿling" resp="#fyndling">Spillinge sind gelbe Pflaumen.</note>
+        <note type="gloss" target="#h2-013-orig" n="kulet vast" resp="#fyndling">„Kühlt sehr“ ist eine Aussage der Säftelehre über die Natur der Speise, nicht über ihre Temperatur. Dieselbe Formel steht bei der Latwergen-Salse und der Weinbeerlatwerge derselben Handschrift.</note>
+        <note type="gloss" target="#h2-013-orig" n="Zuckerr Roszet" resp="#fyndling">Rosenzucker, Zucker rosat: Zucker mit Rosenblüten. Dieselbe Zutat steht in der Latwergen-Salse derselben Handschrift; das Mittelniederdeutsche Wörterbuch übersetzt zuckerrôsât mit Rosenzucker.</note>
+        <note type="gloss" target="#h2-013-orig" n="Trÿsenet" resp="#fyndling">Trisenet ist ein gesüßtes Gewürzpulver; wie es gemacht wird, beschreibt der erste Eintrag der Handschrift.</note>
+        <note type="interpretive_choice" target="#h2-013-orig" n="das dunne bleyb" resp="#fyndling" subtype="philological">„dass sie dünn bleibe“: Das Wort ist gekürzt geschrieben; der Gegensatz zur festen Fassung („hert“) und der Zweck „zu protenn“, als Beigabe zu Braten, stützen dünn.<list type="alternatives"><item>eine andere Auflösung der Kürzung<note type="rationale">Die Kürzungsschleife ist für sich mehrdeutig, aber keine andere Auflösung ergibt im Satz einen Sinn.</note></item></list></note>
+        <note type="interpretive_choice" target="#h2-013-orig" n="fur die stul" resp="#fyndling" subtype="contextual">„gut für den Stuhlgang“, neutral übersetzt wie bei der Quittenlatwerge derselben Handschrift; die Richtung der Wirkung sagt der Text nicht.<list type="alternatives"><item>gegen Durchfall<note type="rationale">„für“ kann „gegen“ heißen, wie im selben Satz „fur ... durst“; die feste, herbe Schlehenlatwerge passt dazu.</note></item><item>lösend, abführend<note type="rationale">Walther Hermann Ryffs Latwergenbüchlein von 1562 nennt die Pflaumenlatwerge auch als Abführmittel der Apotheken; für diesen Text ist das nicht belegt.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

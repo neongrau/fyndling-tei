@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Gebratene Erbsen am Spieß</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-10">2026-12-10</date>
+        <idno type="url">https://fyndling.de/rezepte/h2-074/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/h2-074</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Heidelberg, Universitätsbibliothek, Cod. Pal. germ. 551, fol. 186r-204r (Kochrezepte 1-103 in zwei Blöcken)</title>
+          <date notBefore="1471" notAfter="1475">I. 1471-1475 / II. um 1475 / III. 1450-1455</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.h2/TEI_SOURCE</idno>
+          <idno type="corema-sigle">h2</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.h2</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (bairisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="h2-074">
+        <head>Gebratene Erbsen am Spieß</head>
+        <div type="original" xml:id="h2-074-orig" xml:lang="de-x-fnhd" corresp="#h2-074-trans">
+          <p>∴ Ein essen von geproten arbeisen ∴
+
+Willdu machen geproten erbes so seud sy vnd slach sy durch ein tuch oder syb vnd slach vill eir dar czu als vill der erbes sein vnd seud sy In putern vnd steck sy an einen spisch vnd prot sy woll vnd schlach sy woll mit eirn vnd mit kraut vnd versalcz es nicht etc.</p>
+        </div>
+        <div type="translation" xml:id="h2-074-trans" xml:lang="de" corresp="#h2-074-orig">
+          <p>Ein Gericht von gebratenen Erbsen. Willst du gebratene Erbsen machen, so siede sie und schlage sie durch ein Tuch oder ein Sieb. Und schlage viele Eier dazu, so viel, wie der Erbsen sind, und siede sie in Butter.</p>
+          <p>Und stecke sie an einen Spieß und brate sie gut. Und überziehe sie gut mit Eiern und mit Kräutern. Und versalze es nicht etc.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="garden pea" orig="erbes" commodity="wikidata:Q29472543" source="#corema-ingredient-index">Erbsen</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="eir" commodity="wikidata:Q15260613" source="#corema-ingredient-index">Eier, für die Masse und zum Überziehen</ingredient>
+            </item>
+            <item>
+              <ingredient en="butter" orig="putern" commodity="wikidata:Q34172" source="#corema-ingredient-index">Butter</ingredient>
+            </item>
+            <item>
+              <ingredient en="herb" orig="kraut" commodity="wikidata:Q207123" source="#fyndling-ingredient-name">Kräuter</ingredient>
+            </item>
+            <item>
+              <ingredient en="table salt" orig="versalcz" commodity="wikidata:Q11254" source="#corema-ingredient-index">Salz</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#h2-074-trans" resp="#fyndling">Was ist das? Ein Gericht aus Erbsen und Eiern, das die Überschrift „gebratene Erbsen“ nennt: Die Erbsen werden gesotten und durchgestrichen, mit viel Ei zu einer Masse geschlagen, in Butter gesotten, dann wie ein Braten am Spieß gebraten und mit Ei und Kräutern überzogen. Gewertet wird es nach der Hauptsache, Erbsen und Eier.
+
+So viel Ei wie Erbsen. als vill der erbes sein meint so viel Ei, wie Erbsenmasse da ist, also etwa gleiche Teile; eine Zahl nennt der Text nicht. Das Ei bindet: Es stockt beim Sieden in der heißen Butter, und erst dadurch wird die Masse fest genug für den Spieß. Ob frische oder getrocknete Erbsen gemeint sind, sagt der Text nicht.
+
+Was fehlt zwischen Butter und Spieß? Der Text springt vom Sieden in Butter direkt zum Spieß. Die Fassung im Buch von guter Speise lässt die Masse an dieser Stelle erkalten und schneidet sie in Stückchen (laz sie kueln, snit sie an mursel), auch das Mondseer Kochbuch, Meister Hans und Balthasar Staindl schneiden sie in Stücke. Eine heiße, weiche Masse hält kaum am Spieß; Abkühlen und Schneiden ist der naheliegende Zwischenschritt, steht hier aber nicht.
+
+Wann kommt der Überzug? schlach sy woll mit eirn vnd mit kraut folgt auf das Braten; die anderen Fassungen sagen an dieser Stelle beslach, überziehen. Ei stockt nur auf Hitze, historisch naheliegend ist deshalb, das Ei mit den Kräutern auf das Bratgut zu bringen, solange es noch am Spieß über dem Feuer ist. Heute kann man die Stücke auch vom Spieß nehmen und das Ei auf das noch heiße Bratgut streichen. Welche Kräuter, sagt der Text nicht.
+
+Die zweite Fassung. Die zweite Fassung dieses Rezepts in derselben Handschrift nimmt die Erbsen schon gesotten und streicht sie nur „durch ein sib“; sie schließt mit „Vnd gib sie hin“, die Anweisung zum Auftragen. Hier endet der Eintrag stattdessen mit „etc.“.
+
+Praxis. Die Erbsen weich sieden und durch ein Tuch oder Sieb streichen, mit Ei zu einer dicken Masse schlagen und in Butter garen, bis sie ganz gestockt ist; fest genug ist sie, wenn sie sich schneiden lässt. Vorsicht mit dem heißen Fett. Gut braten, dann mit Ei und gehackten Kräutern überziehen und das Ei ganz stocken lassen. Sparsam salzen, wie die Schlussformel verlangt. Die Zubereitungszeit von etwa einer Stunde ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#h2-074-orig" n="arbeisen" resp="#fyndling">Erbsen; der Text selbst schreibt erbes.</note>
+        <note type="gloss" target="#h2-074-orig" n="slach sy durch ein tuch oder syb" resp="#fyndling">Die gesottenen Erbsen werden durch ein Tuch oder Sieb gestrichen; so bleiben die Schalen zurück und es entsteht eine glatte Masse.</note>
+        <note type="interpretive_choice" target="#h2-074-orig" n="schlach sy woll mit eirn vnd mit kraut" resp="#fyndling" subtype="lexical">überziehe sie gut mit Eiern und Kräutern. Alle anderen Fassungen haben an dieser Stelle beslach oder bestreich (zweite Fassung in derselben Handschrift beslah sie mit eÿrenn vnd mit krawt, Meister Eberhard beslach sie mit eyernn vnd mit kraut, Buch von guter Speise beslahe sie mit eyern vnd mit krute); Lexer gibt für beslahen 'schlagend bedecken, beschütten', das Mittelniederdeutsche Wörterbuch 'bestreichen, überziehen'. Hier fehlt das be-, gemeint ist derselbe Arbeitsgang.<list type="alternatives"><item>schlage sie noch einmal mit Eiern und Kräutern, also einrühren<note type="rationale">slahen (hier schlach geschrieben) heißt im selben Eintrag auch Eier einschlagen. Die Stelle folgt aber auf das Braten am Spieß, eine gebratene Masse lässt sich nicht mehr verrühren.</note></item><item>Zeitpunkt: am Spieß über dem Feuer statt nach dem Abnehmen<note type="rationale">Der Text stellt das Überziehen nach 'brate sie gut'. Da Ei nur auf Hitze stockt, liegt nahe, dass der Überzug noch am Spieß aufgetragen wird; der Text sagt es nicht.</note></item></list></note>
+        <note type="interpretive_choice" target="#h2-074-orig" n="kraut" resp="#fyndling" subtype="lexical">Kräuter, wie in der zweiten Fassung derselben Handschrift und bei Meister Eberhard; das Frühneuhochdeutsche Wörterbuch nennt für kraut zuerst 'nicht holzige Pflanze, das Grüne an der Pflanze', und nur Kräuter haften in einem Ei-Überzug.<list type="alternatives"><item>Kohl oder Gemüse<note type="rationale">kraut kann auch 'Gemüsepflanze, besonders Kohl' heißen. Ein Kohl-Überzug auf einer Erbsenmasse am Spieß ist unwahrscheinlich.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
