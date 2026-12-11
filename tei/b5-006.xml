@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Rosenlatwerge und Nusslatwerge</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-11">2026-12-11</date>
+        <idno type="url">https://fyndling.de/rezepte/b5-006/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/b5-006</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Berlin, Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Ms. germ. oct. 477, Bl. 46v-47v (sechs Kochrezepte, b5-001 bis b5-006)</title>
+          <date notBefore="1424" notAfter="1427">1424-1427</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.b5/TEI_SOURCE</idno>
+          <idno type="corema-sigle">b5</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.b5</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (rheinfränkisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="b5-006">
+        <head>Rosenlatwerge und Nusslatwerge</head>
+        <div type="original" xml:id="b5-006-orig" xml:lang="de-x-fnhd" corresp="#b5-006-trans">
+          <p>nuß latbewerg
+
+Ad faciendum electuarium Rosarium ∴ Wollent er machen rosen latberge So niemy Rode rosen vnde laßent si gar wol dorren / vnde dar nach kley= ne stoßen alße peffer / vnd duont sy dan yn honig vnde laßent ez alse lange durch eyn ander rurn byß daz yß farbe gewynne vnde dunt dan gude wuricze dar yn / etc. Ad faciendum electuarium Nucum ∴ Wolt er machen / So laß dy nuße abe brechen e sy ziictig werden dy wyel der kern noch waßer ist / vnde nement dy nuße vnde stuppent sy vßwendig vnde legent sye dan in eyne rusen / ader in eynen sak vnde henkint ys in eyn fließende waßer / vnde laß sy dar ynne hangen .14. dage / vnde nement dan dy nuße vnde machent ey loch dar durch / vnde nuwent sy ynwendig vnde stußen dem dy nuße fol guder worcze / vnde legent sy dan yn eynen haffen der oberlasurtt sy / Vnde nement dan honig vnde laßent daz wol syden vnde schuamen vnde laß daz dan steyn byß das ys schyere kalt wirt / Vnde wan ys noch eyn wenig lae ysst So schodent das honig ober dy noße / vnde deckent sy dan wol schone / vnde laßent sy dan steyn eynen manynt So werdent sy gut ∴</p>
+        </div>
+        <div type="translation" xml:id="b5-006-trans" xml:lang="de" corresp="#b5-006-orig">
+          <p>Rosenlatwerge: Wollt ihr eine Rosenlatwerge machen, so nehmt rote Rosen und lasst sie ganz gut dörren und danach fein stoßen wie Pfeffer. Tut sie dann in Honig und lasst es so lange durcheinanderrühren, bis es Farbe gewinnt, und tut dann gute Würze hinein, und so weiter.</p>
+          <p>Nusslatwerge: Wollt ihr eine Nusslatwerge machen, so lasst die Nüsse abbrechen, bevor sie reif werden, solange der Kern noch Wasser ist. Nehmt die Nüsse, stecht sie außen an, legt sie dann in eine Reuse oder in einen Sack und hängt das in ein fließendes Wasser. Lasst sie 14 Tage darin hängen.</p>
+          <p>Nehmt dann die Nüsse, macht ein Loch hindurch, zerdrückt sie innen und stopft die Nüsse dann voll guter Würze. Legt sie dann in einen Topf, der glasiert ist.</p>
+          <p>Nehmt dann Honig, lasst ihn gut sieden und schäumt ihn ab, und lasst ihn dann stehen, bis er fast kalt wird. Wenn er noch ein wenig lau ist, so schüttet den Honig über die Nüsse und deckt sie dann gut und sorgfältig zu. Lasst sie dann einen Monat stehen, so werden sie gut.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="Rode rosen">Rote Rosen</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honig" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="gude wuricze" commodity="wikidata:Q42527" source="#fyndling-ingredient-name">Würze</ingredient>
+            </item>
+            <item>
+              <ingredient orig="nuße">Unreife Walnüsse</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="guder worcze" commodity="wikidata:Q42527" source="#fyndling-ingredient-name">Würze</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honig" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#b5-006-trans" resp="#fyndling">Was ist das? Zwei Latwergen, also Zubereitungen mit Honig, stehen hintereinander. Für die Rosenlatwerge werden rote Rosen gut gedörrt, fein wie Pfeffer gestoßen und in Honig gerührt, bis die Masse Farbe annimmt; dann kommt Würze dazu. Der Teil endet mit „etc.“, was danach geschieht, sagt der Text nicht. Für die Nusslatwerge werden unreife Nüsse angestochen, 14 Tage in fließendem Wasser gewässert, durchbohrt, innen bearbeitet, mit Würze gefüllt und im glasierten Topf mit lauem Honig übergossen. Nach einem Monat sind sie fertig: „So werdent sy gut“. Einen Heilzweck nennt keiner der beiden Teile.
+
+Die Rosen. Der Text sagt nur „Rode rosen“. Dass die Blütenblätter gemeint sind, liegt nahe, weil man sie dörren und stoßen kann, steht aber nicht da. Offen bleibt auch, ob der Honig warm oder kalt ist, wie viel Rosen auf wie viel Honig kommen und welche Würze gemeint ist. Das Zeichen für das Ende des Rührens ist die Farbe: „byß daz yß farbe gewynne“.
+
+Die Nüsse und das Wasser. Gepflückt wird, „e sy ziictig werden dy wyel der kern noch waßer ist“, also bevor sie reif sind und solange der Kern noch flüssig ist. „stuppent sy vßwendig“ heißt: außen anstechen. Womit, sagt der Text nicht; ein Rezept vom Mittelrhein sticht die Nüsse „mit einre sulen“ durch, mit einer Ahle. Reuse oder Sack halten die Nüsse im fließenden Wasser zusammen. Einen Grund für das Wässern nennt der Text nicht. Die verwandten Rezepte legen die Nüsse dagegen acht Tage in Salzwasser und sagen dazu „So czuhet isz yme die bitterkeit usz“; danach sieden sie die Nüsse in Wein und Honig und bestecken sie mit Gewürz. Hier gibt es weder Salz noch Wein, und die Nüsse werden nicht gekocht.
+
+Innen zerdrücken. Das Verb „nuwent“ ist nicht sicher zu deuten. Mittelhochdeutsch niuwen heißt stampfen, zerstoßen, zerdrücken; danach wird der noch weiche Kern durch das Loch zerdrückt, damit die Würze Platz hat. Denkbar ist auch, dass die Nüsse innen ausgeräumt werden sollen. In beiden Fällen geht es darum, die Nuss mit „guder worcze“ vollzustopfen. Welche Würze, sagt der Text nicht; das Rezept vom Mittelrhein nennt „muscaden kanel adir czymmenrynden“.
+
+Der Honig. Der Honig wird gut gesotten und abgeschäumt, dann lässt man ihn stehen, bis er „schyere kalt“ ist, und gießt ihn noch lau über die Nüsse. Danach wird gut zugedeckt. Der Topf ist glasiert, wie in den verwandten Rezepten das „glesen geschirre“. Wie lange die fertigen Nüsse halten, sagt der Text nicht.
+
+Praxis. Wer keinen Bach hat, kann die Nüsse in stehendem Wasser liegen lassen und es oft wechseln; das kennt der Text nicht. Der Saft unreifer Walnüsse färbt Haut und Holz dunkel, Handschuhe helfen. Siedender Honig verbrennt schwer, beim Abschäumen Abstand halten. Die Nüsse sollten ganz vom Honig bedeckt sein; die verwandten Rezepte achten darauf, „daz si nit schomlin“. Rosen nur aus unbehandeltem Anbau nehmen. Die Zubereitungszeit von etwa zwei Stunden ist eine Schätzung, der Text gibt keine Zeit an; Dörren, Wässern und der Monat im Honig kommen hinzu.</note>
+        <note type="gloss" target="#b5-006-orig" n="latberge" resp="#fyndling">Latwerge, eine Zubereitung mit Honig. Die lateinischen Randrubriken nennen beide Teile electuarium; „latberge“ und „latbewerg“ sind Schreibungen desselben Wortes. Mehr dazu: Latwerge.</note>
+        <note type="gloss" target="#b5-006-orig" n="stuppent" resp="#fyndling">Von stupfen, stechend stoßen, anstechen. Im Pfälzischen lebt das Wort als stuppe fort. Die Nüsse werden außen angestochen; verwandte Rezepte stechen sie mit einer Ahle durch.</note>
+        <note type="gloss" target="#b5-006-orig" n="rusen" resp="#fyndling">Reuse, ein geflochtener Fangkorb der Fischer. Darin oder in einem Sack hängen die Nüsse im fließenden Wasser.</note>
+        <note type="gloss" target="#b5-006-orig" n="oberlasurtt" resp="#fyndling">Überlasurt, also glasiert: ein Topf mit Glasur. Die verwandten Rezepte verlangen ebenso ein glasiertes Gefäß.</note>
+        <note type="interpretive_choice" target="#b5-006-orig" n="nuwent sy ynwendig" resp="#fyndling" subtype="lexical">Am Bild steht „nuwet“ mit einem Nasalstrich über der Endung, also „nuwent“, wie „nemet“ für „nement“ und „leget“ für „legent“ in denselben Zeilen. n und u bestehen in dieser Hand aus denselben zwei Schäften, man kann auch „nnwet“ sehen; nur der Sinn entscheidet für „nuwent“. Mittelhochdeutsch niuwen, nûwen heißt stampfen, zerstoßen, zerdrücken (Lexer, auch in Arzneibüchern: „senef genuwen mit honege“). Der noch weiche Kern würde durch das Loch zerdrückt, damit die Würze Platz hat.<list type="alternatives"><item>innen ausräumen (als „rumet“)<note type="rationale">Sachlich naheliegend, aber das Wort in der Handschrift beginnt mit den Schäften von n und u, gefolgt von einem w; ein „rumet“ ist dort nicht zu erkennen.</note></item><item>innen erneuern (zu niuwe, neu)<note type="rationale">Gleich geschrieben, ergibt bei einer durchbohrten Nuss aber keinen Arbeitsschritt.</note></item></list></note>
+        <note type="interpretive_choice" target="#b5-006-orig" n="stußen dan dy nuße" resp="#fyndling" subtype="philological">„stußen dan“, stopft dann: In der Handschrift steht deutlich „dan“, mit demselben Schriftbild wie „dan“ zwei Zeilen höher.<list type="alternatives"><item>„stußen dem dy nuße“<note type="rationale">Ergäbe „stoßt dem die Nüsse voll“ ohne Bezugswort; das Schriftbild zeigt kein m am Wortende.</note></item></list></note>
+        <note type="interpretive_choice" target="#b5-006-orig" n="nuße" resp="#fyndling" subtype="contextual">Walnüsse, unreif. Der Text sagt nur „nuße“; die verwandten Rezepte nehmen „bom nuß“ und „baumnusz“, Baumnüsse, und pflücken sie, solange die Schale noch nicht hart ist.<list type="alternatives"><item>Haselnüsse<note type="rationale">Die andere heimische Nuss; die verwandten Rezepte nennen aber ausdrücklich Baumnüsse, und eine unreife Haselnuss lässt sich kaum durchbohren und füllen.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schlehen-Kumpost mit Mispeln und Birnen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-11">2026-12-11</date>
+        <idno type="url">https://fyndling.de/rezepte/b5-002/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/b5-002</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Berlin, Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Ms. germ. oct. 477, Bl. 46v-47v (sechs Kochrezepte, b5-001 bis b5-006)</title>
+          <date notBefore="1424" notAfter="1427">1424-1427</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.b5/TEI_SOURCE</idno>
+          <idno type="corema-sigle">b5</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.b5</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (rheinfränkisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="b5-002">
+        <head>Schlehen-Kumpost mit Mispeln und Birnen</head>
+        <div type="original" xml:id="b5-002-orig" xml:lang="de-x-fnhd" corresp="#b5-002-trans">
+          <p>Schleen
+
+ad faciendum schleen kumpost ∴ kumpost macht man also / eyn virtel schle= en / vnde .200. nespeln vnde .50. regels bern ader me / vnde laß dy regels bern ober syeden / als das sy eynen guten wal tun / vnde wan das geschicht / so nement eyn kobel / vnd legent dan von erst eyn lege nespeln / vnde dan eyne lege schleen / vnde dan bern dar zwschen / vnd wan es gar geleyt wirt so neymdan honig vnde suße win / dar noch daz er vil muß sin / vnde sydent daz honig vnde den win vndereynander / vnde laßent dy bru ober nocht sten das sy wol kalt werde / vnd gaß dy brue dan dar ober / vnde deckent es zuo / des honiges vnde dez wyns salglich vil sin / Dy meßpeln solkent harte sin Dy schleyn sal der ryffe gebißen han / ∴</p>
+        </div>
+        <div type="translation" xml:id="b5-002-trans" xml:lang="de" corresp="#b5-002-orig">
+          <p>Schlehenkumpost macht man so: Nehmt ein Viertel Schlehen und 200 Mispeln und 50 Regelbirnen oder mehr. Lasst die Regelbirnen aufsieden, sodass sie einmal gut aufwallen.</p>
+          <p>Wenn das geschehen ist, nehmt einen Kübel und legt zuerst eine Lage Mispeln hinein, dann eine Lage Schlehen und dann Birnen dazwischen. Wenn alles hineingelegt ist, nehmt Honig und süßen Wein, so viel, wie davon nötig ist, und siedet den Honig und den Wein miteinander. Lasst die Brühe über Nacht stehen, damit sie gut kalt wird, gießt die Brühe dann darüber und deckt es zu.</p>
+          <p>Vom Honig und vom Wein soll gleich viel sein. Die Mispeln sollen hart sein. Die Schlehen soll der Reif gebissen haben.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item><ingredient orig="eyn virtel schleen">Schlehen, vom Reif gebissen</ingredient> - 1</item>
+            <item><ingredient orig=".200. nespeln">Mispeln, hart</ingredient> - 200</item>
+            <item><ingredient en="pear" orig=".50. regels bern ader me" commodity="wikidata:Q13099586" source="#fyndling-ingredient-name">Regelbirnen</ingredient> - 50</item>
+            <item>
+              <ingredient en="honey" orig="honig" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient orig="suße win">Süßer Wein</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#b5-002-trans" resp="#fyndling">Was ist das? Ein Kumpost, also Eingemachtes: rohe Schlehen und Mispeln und kurz aufgesottene Birnen, lagenweise in einen Kübel gelegt und mit einer gesottenen, über Nacht abgekühlten Brühe aus Honig und süßem Wein übergossen. Gewürze nennt der Text keine, die Brühe besteht nur aus Honig und Wein zu gleichen Teilen.
+
+Die Birnen. Gesotten werden nur die Regelbirnen, und nur so lange, bis sie „eynen guten wal tun“, also einmal gut aufwallen. Worin sie sieden, sagt der Text nicht; heute nimmt man dafür Wasser. Ob sie ganz oder zerteilt zwischen die Lagen kommen, sagt er ebenfalls nicht. Ein Rezept des Meisters Hans lässt die Regelbirnen ebenso nur „ein wenig erwallen“ und schneidet sie danach in kleine Schnitze.
+
+Die Brühe. Honig und süßer Wein, gleich viel von beidem, werden miteinander gesotten; die Gesamtmenge richtet sich danach, wie viel der gefüllte Kübel braucht. Die Brühe kommt erst auf das Obst, wenn sie über Nacht gut kalt geworden ist. Ein Rezept vom Mittelrhein lässt Wein und Honig aufwallen, schäumt gut ab und spickt Mispeln und Birnen mit Gewürz; von Abschäumen und Gewürz steht hier nichts.
+
+Hart und vom Reif gebissen. Die Mispeln sollen hart sein, die Schlehen nach dem ersten Frost gepflückt. Einen Grund nennt der Text nicht. Die Steine von Schlehen und Mispeln enthalten wie andere Obstkerne bittere, blausäurebildende Stoffe; die Früchte kommen ganz in den Kübel, die Steine isst man nicht mit.
+
+Wie lange? Der Text nennt keine Standzeit und keine Haltbarkeit. Rohes Obst unter Honig und Wein kann bei Wärme gären oder schimmeln; heute stellt man den zugedeckten Kübel kühl und sorgt dafür, dass die Brühe das Obst bedeckt. Vorsicht beim Umgang mit dem siedenden Honig-Wein.
+
+Praxis. Der Ansatz ist groß: ein Viertel Schlehen, 200 Mispeln, 50 Birnen. Wer kleiner ansetzt, teilt die Stückzahlen; wie groß das Viertel war, gibt der Text nicht an. Die Brühe am Vortag sieden und über Nacht kalt werden lassen, am nächsten Tag schichten und übergießen. Die Zubereitungszeit von etwa einer Stunde ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#b5-002-orig" n="kumpost" resp="#fyndling">Mittelhochdeutsch kumpost, aus lateinisch compositum, heißt Eingemachtes überhaupt, besonders Sauerkraut (Lexer). Hier sind es Früchte in einer Brühe aus Honig und süßem Wein, ohne Essig. Das Wort bleibt deshalb stehen und wird nicht zu „Kompott“.</note>
+        <note type="gloss" target="#b5-002-orig" n="nespeln / meßpeln" resp="#fyndling">Mispeln (Mespilus germanica). Ihre Früchte werden nach Frost oder längerem Lagern weich und teigig. Dieser Eintrag verlangt sie ausdrücklich hart.</note>
+        <note type="gloss" target="#b5-002-orig" n="regels bern" resp="#fyndling">Regelbirnen, eine alte benannte Birnensorte („eine Birnensorte“, Frühneuhochdeutsches Wörterbuch; „birnenart“, Grimm). bern heißt hier Birnen, nicht Beeren. Welcher heutigen Sorte sie entspricht, ist nicht gesichert.</note>
+        <note type="interpretive_choice" target="#b5-002-orig" n="dar noch daz er vil muß sin" resp="#fyndling" subtype="contextual">„So viel, wie davon nötig ist“: er als ir (davon), bezogen auf Honig und Wein. Die Menge der Brühe richtet sich nach dem Obst im Kübel; fest steht nur das Verhältnis, gleich viel Honig wie Wein.<list type="alternatives"><item>„Je nachdem, wie groß er sein muss“: er bezogen auf den Kübel.<note type="rationale">Grammatisch möglich, weil kobel männlich ist. Praktisch läuft es auf dasselbe hinaus: so viel Brühe, wie der gefüllte Kübel braucht.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

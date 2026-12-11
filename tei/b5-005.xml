@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mangold-Kumpost mit Honig, Senf und Safran</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-11">2026-12-11</date>
+        <idno type="url">https://fyndling.de/rezepte/b5-005/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/b5-005</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Berlin, Staatsbibliothek zu Berlin - Preußischer Kulturbesitz, Ms. germ. oct. 477, Bl. 46v-47v (sechs Kochrezepte, b5-001 bis b5-006)</title>
+          <date notBefore="1424" notAfter="1427">1424-1427</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.b5/TEI_SOURCE</idno>
+          <idno type="corema-sigle">b5</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.b5</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (rheinfränkisch) mit lateinischen Passagen</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="b5-005">
+        <head>Mangold-Kumpost mit Honig, Senf und Safran</head>
+        <div type="original" xml:id="b5-005-orig" xml:lang="de-x-fnhd" corresp="#b5-005-trans">
+          <p>Ad preperandum manegut kumpost ∴ Wollent er machin manegult kumpost off dri ader .4. tage So nemit manegolt mit worzeln / Vnde laßent das aber syden alse daz ez nit virside vnde daz eß nit zü wech werde / vnde laz ez kalt werden vnde nement dan sußen win honig senff eßig salcz vnde saffram so wirt ez geyl vnd ruyr das durch eyn ander / vnde gyßent ez dan ober den mangolt ∴</p>
+        </div>
+        <div type="translation" xml:id="b5-005-trans" xml:lang="de" corresp="#b5-005-orig">
+          <p>Wollt ihr einen Mangold-Kumpost auf drei oder vier Tage machen, so nehmt Mangold mit den Wurzeln und lasst ihn sieden, aber so, dass er nicht zerkocht und nicht zu weich wird. Und lasst ihn kalt werden.</p>
+          <p>Dann nehmt süßen Wein, Honig, Senf, Essig, Salz und Safran, so wird es gelb, und rührt das durcheinander. Und gießt es dann über den Mangold.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="manegolt mit worzeln">Mangold mit Wurzeln</ingredient>
+            </item>
+            <item>
+              <ingredient orig="sußen win">Süßer Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honig" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="mustard seed" orig="senff" commodity="wikidata:Q1937700" source="#corema-ingredient-index">Senf</ingredient>
+            </item>
+            <item>
+              <ingredient en="vinegar" orig="eßig" commodity="wikidata:Q41354" source="#corema-ingredient-index">Essig</ingredient>
+            </item>
+            <item>
+              <ingredient en="table salt" orig="salcz" commodity="wikidata:Q11254" source="#corema-ingredient-index">Salz</ingredient>
+            </item>
+            <item>
+              <ingredient en="saffron" orig="saffram" commodity="wikidata:Q25434" source="#fyndling-ingredient-registry">Safran</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#b5-005-trans" resp="#fyndling">Was ist das? Ein Kumpost ist Gemüse oder Obst, das in einer Brühe eingelegt wird. Hier wird Mangold samt Wurzeln gesotten, kalt gestellt und mit einer kalt gerührten Brühe aus süßem Wein, Honig, Senf, Essig, Salz und Safran übergossen. Der Text nennt ihn einen Kumpost „off dri ader .4. tage“, auf drei oder vier Tage. Das kann heißen, dass er für drei oder vier Tage reicht, oder dass er so lange stehen soll, bevor man ihn isst; der Text entscheidet das nicht. Eine längere Haltbarkeit verspricht er nicht.
+
+Sieden, ohne zu zerkochen. Das einzige Garzeichen ist die Warnung, dass der Mangold nicht zerkochen und nicht zu weich werden soll. Worin er siedet, sagt der Text nicht. Ein fast gleichlautendes Rezept vom Mittelrhein gräbt den Mangold mit den Wurzeln aus, wäscht ihn, siedet ihn in gesalzenem Wasser, legt ihn auf einem Brett auseinander, lässt ihn auskühlen und zieht ihm die äußere Haut ab. Hier fehlen das Salzwasser und das Abziehen; das Salz kommt erst in die Brühe, dazu der süße Wein.
+
+Die Wurzeln. „mit worzeln“ meint die Wurzel des Mangolds selbst. Andere Mangold-Rezepte der Zeit schaben sie vor dem Sieden ab. Ob sie mitgegessen wird, sagt der Text nicht.
+
+Gelb. „so wirt ez geyl“ folgt unmittelbar auf den Safran und meint die Farbe: Die Brühe wird gelb.
+
+Praxis. In der heutigen Küche den Mangold samt Wurzeln gründlich waschen, die Wurzeln schaben und den Mangold ganz in Wasser sieden, bis er gar, aber noch nicht weich ist. Abtropfen und kalt werden lassen. Süßen Wein, Honig, Senf, Essig, Salz und Safran kalt verrühren und über den Mangold gießen. Mengen nennt der Text keine, Süße, Säure und Schärfe stimmt man nach Geschmack ab. Wer den Kumpost einige Tage stehen lässt, bewahrt ihn heute kühl auf. Die Zubereitungszeit von etwa 30 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#b5-005-orig" n="virside" resp="#fyndling">Von versieden: durch zu langes Sieden zerkochen, zu Brei werden.</note>
+        <note type="interpretive_choice" target="#b5-005-orig" n="geyl" resp="#fyndling" subtype="lexical">gelb. Das Wort steht unmittelbar nach dem Safran, in derselben Wendung, die ein anderes Rezept als „Saffrann daz czuo so wirt es gell“ kennt; eine Brühe aus Honig, Senf und Safran heißt in einem weiteren Rezept „die gelbenn Prwe“. Der Schreiber setzt ey auch sonst für langes e („steyn“ für stehen, „schleyn“ neben „schleen“), und rheinfränkisch heißt gelb gēl.<list type="alternatives"><item>kräftig, üppig (mhd. geil)<note type="rationale">Lexer und Benecke/Müller/Zarncke belegen geil als kräftig, üppig; für Speisen kommt „geill vnd faist“ vor. Grammatisch möglich, passt aber nicht zur Stellung direkt nach dem Safran.</note></item></list></note>
+        <note type="interpretive_choice" target="#b5-005-orig" n="off dri ader .4. tage" resp="#fyndling" subtype="contextual">auf drei oder vier Tage: ein Kumpost, der für drei oder vier Tage gedacht ist, also ein kurzlebiges Gemüse und kein Jahresvorrat - wie der „behende“, schnelle Mangold-Kappes vom Mittelrhein.<list type="alternatives"><item>ein Kumpost, der drei oder vier Tage stehen soll, bevor man ihn isst<note type="rationale">Möglich, aber der Text nennt nach dem Übergießen keine Ruhezeit.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
