@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Hirsch aus Mandelmasse</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-12">2026-12-12</date>
+        <idno type="url">https://fyndling.de/rezepte/m4128-068/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/m4128-068</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Ein sehr köstlich Küchenbuch darinnen herrliche, gar gute Speisen, gebackne Kuchen, Pasteten, Fische und viele guter Essen nach der Meißnischen Art begriffen (Handschrift, München, Bayerische Staatsbibliothek, Cgm 4128)</title>
+          <date when="1571">1571</date>
+          <idno type="URI">https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb00050561/manifest</idno>
+          <note>Transkription: fyndling.de, am Digitalisat der Bayerischen Staatsbibliothek</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch, ostmitteldeutsch (Küche „nach der Meisnischen Art“ laut Titelblatt; Schreibsprache am Text noch nicht bestimmt), 1571, Kurrent; Hauptkochbuch Bl. 2r-42r Hand A, Nachträge Bl. 42v-59v Hände B-E</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="m4128-068">
+        <head>Hirsch aus Mandelmasse</head>
+        <div type="original" xml:id="m4128-068-orig" xml:lang="de-x-fnhd" corresp="#m4128-068-trans">
+          <p><pb n="23r" facs="https://fyndling.de/assets/books/m4128/m4128-scan-048.jpg"/><lb/>Ein mandelhirsch,
+<lb/>Nim Manndeln, so viel dü willt Reibe sie
+<lb/>kleine, lass Jnn der Apotecken holen Gümmi
+<lb/>Tragantüm dann weiche inn Rosenwasser
+<lb/>wann die Manndeln gerieben sein so nim des
+<lb/>geweichten Gümmi wassers 2. 3. od(er) 4 Löffel
+<lb/>voll, darnach der Hirsch gross sein soll Reib
+<lb/>die manndeln darmit thü zücker drein ein
+<lb/>gütt theill vnnd drück die manndeln, alls
+<lb/>dann inn die Hirschform mitt einem Löffel
+<lb/>inn beÿde theil binde züsammen, lass eine
+<lb/>güete weile drinnen bleiben, wann dü willt
+<lb/>vf den Tisch geben, so nim jn gantz heraüss,
+<pb n="23v" facs="https://fyndling.de/assets/books/m4128/m4128-scan-049.jpg"/><lb/>lege ihn in eine schüssell, mache Jm
+<lb/>vonn Rosmarien hörnner vnnd vonn
+<lb/>Negeln aügen, darnach dann schnee
+<lb/>drüber hin,</p>
+        </div>
+        <div type="translation" xml:id="m4128-068-trans" xml:lang="de" corresp="#m4128-068-orig">
+          <p>Nimm Mandeln, so viele du willst, und reibe sie fein. Lass in der Apotheke Gummi Tragant holen und weiche ihn in Rosenwasser ein.</p>
+          <p>Wenn die Mandeln gerieben sind, nimm von dem Wasser mit dem geweichten Gummi 2, 3 oder 4 Löffel voll, je nachdem, wie groß der Hirsch werden soll. Reibe die Mandeln damit, gib einen guten Teil Zucker dazu und drücke die Mandeln dann mit einem Löffel in die Hirschform, in beide Teile. Binde sie zusammen und lass es eine gute Weile darin bleiben.</p>
+          <p>Wenn du ihn auf den Tisch geben willst, nimm ihn ganz heraus und lege ihn in eine Schüssel. Mache ihm aus Rosmarin Hörner und aus Nelken Augen. Danach gib Schnee darüber.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="almond" orig="Manndeln, so viel dü willt" commodity="wikidata:Q184357" source="#fyndling-ingredient-registry">Mandeln</ingredient>
+            </item>
+            <item>
+              <ingredient orig="Tragantüm">Tragant (Gummi Tragant)</ingredient>
+            </item>
+            <item>
+              <ingredient en="rose water" orig="Rosenwasser" commodity="wikidata:Q900450" source="#corema-ingredient-index">Rosenwasser</ingredient>
+            </item>
+            <item>
+              <ingredient en="unrefined cane sugar" orig="zücker" commodity="wikidata:Q57656231" source="#corema-ingredient-index">Zucker</ingredient>
+            </item>
+            <item>
+              <ingredient en="rosemary" orig="Rosmarien" commodity="wikidata:Q122679" source="#fyndling-ingredient-name">Rosmarin</ingredient>
+            </item>
+            <item>
+              <ingredient en="clove" orig="Negeln" commodity="wikidata:Q15622897" source="#corema-ingredient-index">Gewürznelken</ingredient>
+            </item>
+            <item>
+              <ingredient orig="schnee">Schnee (Rahmschnee)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#m4128-068-trans" resp="#fyndling">Was ist das? Ein Täuschgericht: ein Hirsch aus gezuckerter Mandelmasse, in einer Form gedrückt und mit einem Geweih aus Rosmarin und Augen aus Nelken angerichtet. Gekocht oder gebacken wird nichts.
+
+Die Masse. Was die geriebenen Mandeln zusammenhält, ist der Tragant, ein Gummiharz aus der Apotheke, das in Rosenwasser geweicht wird. Von diesem Gummiwasser nimmt man 2, 3 oder 4 Löffel, je nach Größe des Hirschs; dazu einen guten Teil Zucker. Mehr Mengen nennt der Text nicht, auch nicht, wie viele Mandeln.
+
+Die Form. Die Mandeln werden mit einem Löffel in beide Teile der Hirschform gedrückt, die Teile zusammengebunden; es ist also eine Form aus zwei Hälften. Woraus sie ist, sagt der Text nicht. Die Masse bleibt eine gute Weile darin, bevor der Hirsch ganz herausgenommen wird; eine Zeit nennt der Text nicht.
+
+Der Schnee. Was mit dem Schnee gemeint ist, erklärt das Buch im unmittelbar folgenden Eintrag: dicker Rahm mit Eiweiß und Zucker gequirlt, der Schaum abgeschöpft und in einem Haarsieb abgetropft. Dort steht aber auch, den Hirsch dürfe man damit nicht bedecken, sondern müsse den Schnee um ihn legen. Hier heißt es dagegen, der Schnee komme darüber. Welche Anweisung gilt, bleibt offen. Wer die Figur sichtbar halten will, folgt dem Schnee-Rezept und legt den Schnee rundherum.
+
+Praxis. Die Mandeln müssen sehr fein gerieben sein, damit die Masse die Form annimmt. Eine Hirschform aus zwei Hälften ist heute ein Spezialstück; ein zweiteiliger Model in Tiergestalt tut denselben Dienst. Der Schnee enthält rohes Eiweiß und Rahm und gehört erst zum Anrichten auf den Tisch. Die Zubereitungszeit von etwa 45 Minuten ist eine Schätzung, der Text gibt keine Zeit an; das Weichen des Tragants und die Ruhe in der Form sind nicht mitgerechnet.</note>
+        <note type="gloss" target="#m4128-068-orig" n="Gümmi Tragantüm" resp="#fyndling">Tragant, ein Gummiharz aus Sträuchern der Gattung Astragalus, im 16. Jahrhundert in der Apotheke als Gummi und Heilmittel geführt. In Rosenwasser geweicht, bindet es hier die geriebenen Mandeln zu einer formbaren Masse.</note>
+        <note type="gloss" target="#m4128-068-orig" n="schnee" resp="#fyndling">Kein Eischnee im heutigen Sinn: Der folgende Eintrag des Buches macht den Schnee aus dickem Rahm, Eiweiß und Zucker, gequirlt, bis es schäumt; der Schaum wird abgeschöpft und im Haarsieb abgetropft.</note>
+        <note type="interpretive_choice" target="#m4128-068-orig" n="schnee drüber hin" resp="#fyndling" subtype="contextual">Wörtlich: Schnee über den Hirsch. Die Übersetzung bleibt beim Wortlaut dieses Eintrags.<list type="alternatives"><item>Schnee rund um den Hirsch legen<note type="rationale">So verlangt es der unmittelbar folgende Schnee-Eintrag ausdrücklich für den Hirsch; ob er diesen Satz berichtigt oder eine andere Art des Anrichtens meint, sagt das Buch nicht.</note></item></list></note>
+        <note type="interpretive_choice" target="#m4128-068-orig" n="inn beÿde theil binde züsammen" resp="#fyndling" subtype="contextual">Eine Form aus zwei Hälften: Beide werden mit Mandelmasse gefüllt und dann zusammengebunden.<list type="alternatives"><item>Eine einteilige Form, in die die Masse gedrückt und die dann verschnürt wird<note type="rationale">in beÿde theil setzt zwei Teile voraus; dafür spricht nichts</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
