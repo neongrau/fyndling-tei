@@ -5,8 +5,8 @@ Mittelalterliche Kochrezepte in TEI-P5, aus dem Bestand von
 Übersetzung, Anmerkungen zu Lesarten und erschlossene Zutaten mit
 Wikidata-Bezug.
 
-**11646 Rezepte** aus **90 Rezeptsammlungen**, dazu
-90 Dateien auf Sammlungsebene mit den Quellenangaben.
+**11649 Rezepte** aus **91 Rezeptsammlungen**, dazu
+91 Dateien auf Sammlungsebene mit den Quellenangaben.
 
 Die Sammlungen sind überwiegend handschriftlich überliefert; einige der
 späteren sind Drucke. „Buch" wäre für die Handschriften falsch: gedruckt
@@ -126,19 +126,20 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Glauber: Reicher Schatz- und Sammelkasten, Zweite Centuria (Gefrierkonzentration) | 1660 | 6 |  |
 | Hohberg: Georgica Curiosa (Vom Met-Sieden) | 1682 | 5 |  |
 | Wirsung: Arzneibuch (Met und Honiggetränke) | 1568 | 5 |  |
-| Wellcome MS.4054: Receipt book (Met, Metheglin, Braggot) | um 1690–1710 | 4 |  |
-| Arzneibuch Wellcome MS.MSL.136 (Met und Honiggetränke) | Mitte 15. Jh. | 4 |  |
 | Münchner Kochbuchhandschriften (Cgm 811) | 2. Viertel 15. Jh. | 4 | [M7](https://gams.uni-graz.at/o:corema.m7) |
+| Arzneibuch Wellcome MS.MSL.136 (Met und Honiggetränke) | Mitte 15. Jh. | 4 |  |
+| Wellcome MS.4054: Receipt book (Met, Metheglin, Braggot) | um 1690–1710 | 4 |  |
 | Münchner Kochbuchhandschriften (Cgm 349) | 16. Jh. (Nachtrag) | 4 | [M1](https://gams.uni-graz.at/o:corema.m1) |
 | Hausbuch aus Dietramszell (Cgm 467) | um 1477 | 3 | [M4](https://gams.uni-graz.at/o:corema.m4) |
 | Wellcome MS.4683: Rezeptbuch der Frances Springatt (drei Metrezepte) | ab 1686 | 3 |  |
 | Bourgeois: Sammlung von Geheimnissen (Hydromel) | 1653 | 3 |  |
 | München, Bayerische Staatsbibliothek, Cgm 4206 | Mitte 15. Jh. | 3 | [M8](https://gams.uni-graz.at/o:corema.m8) |
+| Penot: Tractatus varii (Hydromel) | 1594 | 3 |  |
 | Englischer Sammelband mit dem Tractatus de Magnete (Met und Kräutermet) | 14. Jh. | 2 |  |
-| Haus- und Arzneibuch im Codex Donaueschingen 792 | um 1450/1452 (Hoffmann/Sturm 2025) | 2 |  |
-| Concordie pharmacopolarum Barcinonensium (Honigwasser nach Pseudo-Mesue) | 1535 | 2 |  |
 | Hermann: Der livländische Landmann (Met) | 1695 | 2 |  |
+| Haus- und Arzneibuch im Codex Donaueschingen 792 | um 1450/1452 (Hoffmann/Sturm 2025) | 2 |  |
 | Sterzinger Miszellaneen-Handschrift | 1. Viertel 15. Jh. | 2 | [Ste1](https://gams.uni-graz.at/o:corema.ste1) |
+| Concordie pharmacopolarum Barcinonensium (Honigwasser nach Pseudo-Mesue) | 1535 | 2 |  |
 | Catchmay: Arzneibuch (Kräuter-Metheglin) | um 1625 | 1 |  |
 | Weigel: Die Haupt-Stände (Met der Lebküchner) | 1698 | 1 |  |
 
@@ -151,7 +152,7 @@ Der Weg eines Rezepts:
 
 1. **Transkription** - bei 57 Sammlungen (7402 Rezepte) aus einer
    Edition oder einem Editionsprojekt übernommen (siehe LICENSE), bei
-   33 Sammlungen (4244 Rezepte) von uns selbst am Digitalisat
+   34 Sammlungen (4247 Rezepte) von uns selbst am Digitalisat
    erstellt, durch Texterkennung oder Lesung am Bild. Welches von beiden,
    steht pro Datei im `teiHeader` (`sourceDesc/bibl/note`).
 2. **Übersetzung** - durch ein Sprachmodell, gegen historische Wörterbücher
