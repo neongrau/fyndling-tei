@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mirth, Gewürzmet aus Honigresten und Waben</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="restricted">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-17">2026-12-17</date>
+        <idno type="url">https://fyndling.de/rezepte/cro-002/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/cro-002</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Kochbuch der L. (Leticia?) Cromwell, Folger Shakespeare Library MS V.a.8</title>
+          <date notBefore="1600" notAfter="1699">17. Jh.</date>
+          <idno type="URI">https://folgerpedia.folger.edu/images/2/25/V.a.8.docx</idno>
+          <note>Text: Folger Shakespeare Library, MS V.a.8 (Transkription EMROC, am Digitalisat berichtigt)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="und">Frühneuenglisch, englische Haushaltshandschrift (17. Jh.); L. Cromwell, laut Folger wohl Leticia Cromwell</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="cro-002">
+        <head>Mirth, Gewürzmet aus Honigresten und Waben</head>
+        <div type="original" xml:id="cro-002-orig" xml:lang="und" corresp="#cro-002-trans">
+          <p>To make mirth
+Take 2 or 3 Gallons of Water to the leavings of the
+Honey &amp; breake &amp; straine the Comes with it &amp; boile it in
+water an howre &amp; straine it ^ put to it a sprig of rose[mary] &amp; some bay=
+leaves with it, then put in Cloves sinamon &amp; ginger &amp;
+some littell Nutmegs &amp; boile it with these &amp; when it is
+Cold put it into a randlet &amp; a littell new barme at top</p>
+        </div>
+        <div type="translation" xml:id="cro-002-trans" xml:lang="de" corresp="#cro-002-orig">
+          <p>Mirth zu machen.</p>
+          <p>Nimm etwa 8 oder 12 l (zwei oder drei Gallonen) Wasser zu den Resten vom Honig. Zerbrich die Waben und seihe sie damit durch, koche es eine Stunde in Wasser und seihe es ab.</p>
+          <p>Gib einen Zweig Rosmarin und einige Lorbeerblätter dazu. Gib dann Nelken, Zimt und Ingwer und einige kleine Muskatnüsse hinein und koche es mit diesen.</p>
+          <p>Wenn es kalt ist, fülle es in ein Fässchen und gib obenauf ein wenig frische Hefe.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item><ingredient en="water" orig="2 or 3 Gallons of Water" commodity="wikidata:Q283" source="#fyndling-ingredient-registry">Wasser</ingredient> - 8 l</item>
+            <item>
+              <ingredient orig="the leavings of the Honey">Honigreste</ingredient>
+            </item>
+            <item>
+              <ingredient orig="the Comes">Honigwaben, zerbrochen</ingredient>
+            </item>
+            <item><ingredient en="rosemary" orig="a sprig of rose" commodity="wikidata:Q122679" source="#fyndling-ingredient-name">Rosmarin</ingredient> - 1 Zweig</item>
+            <item>
+              <ingredient en="bay leaf" orig="some bay= leaves" commodity="wikidata:Q2370943" source="#fyndling-ingredient-name">Lorbeerblätter</ingredient>
+            </item>
+            <item>
+              <ingredient en="clove" orig="Cloves" commodity="wikidata:Q15622897" source="#fyndling-ingredient-name">Nelken</ingredient>
+            </item>
+            <item>
+              <ingredient en="cinnamon" orig="sinamon" commodity="wikidata:Q28165" source="#fyndling-ingredient-name">Zimt</ingredient>
+            </item>
+            <item>
+              <ingredient en="ginger" orig="ginger" commodity="wikidata:Q15046077" source="#fyndling-ingredient-registry">Ingwer</ingredient>
+            </item>
+            <item>
+              <ingredient orig="some littell Nutmegs">Muskatnüsse, kleine</ingredient>
+            </item>
+            <item>
+              <ingredient orig="a littell new barme">frische Hefe</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#cro-002-trans" resp="#fyndling">Was ist das? Ein gewürzter Met aus dem, was nach der Honigernte übrig ist. Wasser löst den Honig aus den Resten und den zerbrochenen Waben, dann wird zweimal gekocht, einmal ohne und einmal mit Kräutern und Gewürzen. Die Hefe kommt im Fässchen obenauf.
+
+Waben auswaschen. Die Waben werden zerbrochen und mit dem Wasser durchgeseiht. Das öffnet die Zellen und bringt den Honig, der noch daran haftet, ins Wasser. Nach einer Stunde Kochen wird ein zweites Mal geseiht; so bleibt zurück, was sich beim Kochen noch aus den Resten löst. Vom Abschäumen spricht der Eintrag nicht.
+
+Wie stark? Die Stärke hängt allein daran, wie viel Honig in den Resten und Waben steckt. Der Eintrag nennt keine Honigmenge und keine Eiprobe und gibt auch keinen Honig nach. Zwei verwandte Rezepte bessern genau hier nach: MS.144 und Digby geben Honig ins Wabenwasser, bis es ein Ei trägt. Mirth lässt sich deshalb nicht berechnen. Der Vergleich mit einem Nachbier liegt nahe, also dem zweiten Aufguss auf schon genutztes Malz; ob das Getränk leicht ausfiel, weiß man damit nicht.
+
+Der zweite Kochgang. Rosmarin und Lorbeer kommen in das abgeseihte Honigwasser, danach die vier Gewürze, und alles kocht noch einmal. Wie lange, steht nicht da, ebenso wenig, ob die Gewürze ganz oder zerstoßen hineingehen und ob vor dem Füllen noch einmal geseiht wird. Nur der Rosmarin hat eine Menge: ein Zweig. Wie viele Muskatnüsse gemeint sind, zeigt allenfalls der Vergleich mit Digby: Er kocht zwei große auf etwa 32 l (acht Gallonen) Wasser mit (dig-048), drei auf etwa 16 l (vier Gallonen) (dig-095) und in einem dritten Met zwei auf jede Gallone, also auf etwa 4 l (dig-057). Auf die zwei oder drei Gallonen hier umgerechnet, reicht das von einer halben bis zu sechs Nüssen.
+
+Hefe obenauf. Der Most ist kalt, wenn er ins Fässchen kommt. Erst dann folgt ein wenig frische Bierhefe, obenauf; vom Unterrühren ist keine Rede. Wie lange es gärt, wann das Fässchen verschlossen wird und wann man trinkt, sagt der Eintrag nicht.
+
+Praxis. Man braucht Waben oder Wabenreste mit anhaftendem Honig. Heute misst man die Stärke des Mosts vor dem Anstellen mit einer Spindel, seiht Kräuter und Gewürze vor dem Füllen ab und nimmt meist eine Reinzuchthefe für Met oder Wein (modern). Das Fässchen verschließt man erst fest, wenn die Gärung zu Ende ist, sonst baut sich Druck auf (modern).</note>
+        <note type="gloss" target="#cro-002-orig" n="mirth" resp="#fyndling">Frohsinn, Heiterkeit; Ludwig (1706) übersetzt „die fröhlichkeit, freudigkeit, freude“. Hier heißt das Getränk so. Ob das ein fester Name war oder ein Scherz, sagt die Handschrift nicht. Auch ein verschriebenes meath ist denkbar, wie Digby für Met oft schreibt, aber nicht zu belegen: Auf der Seite steht deutlich mirth.</note>
+        <note type="gloss" target="#cro-002-orig" n="leavings of the Honey" resp="#fyndling">Was übrig bleibt, wenn der Honig genommen ist; Ludwig (1706) erklärt leavings als übriggelassene Stücke einer Speise. Die Waben gehören nach dem nächsten Satz dazu. Ob sie nur abgetropft oder schon ausgepresst sind, steht nicht da.</note>
+        <note type="gloss" target="#cro-002-orig" n="Gallons" resp="#fyndling">Die Handschrift sagt nicht, welche Gallone sie meint: Die Weingallone fasste rund 3,8 Liter, die Ale-Gallone rund 4,6 Liter.</note>
+        <note type="gloss" target="#cro-002-orig" n="randlet" resp="#fyndling">Nebenform von rundlet, einem kleinen Fass (Ludwig 1706: „ein fäßlein, ein kleines fäßgen“). Ludwig kennt das Wort auch als Maß von achtzehneinhalb Gallonen; bei zwei oder drei Gallonen Wasser ist hier einfach ein kleines Fass gemeint.</note>
+        <note type="gloss" target="#cro-002-orig" n="barme" resp="#fyndling">Bierhefe. Phillips (1658) erklärt barm als Hefe, die oben auf dem Bier steht („the flowring, or over-decking of Beer“). new barme ist frische.</note>
+        <note type="interpretive_choice" target="#cro-002-orig" n="some littell Nutmegs" resp="#fyndling" subtype="lexical">Einige kleine Muskatnüsse. Das Wort steht in der Mehrzahl, und wo dieselbe Hand „ein wenig“ meint, schreibt sie in der letzten Zeile „a littell new barme“. Die Größe der Nüsse nennen auch andere Met-Rezepte, so Digby mit „two large Nutmegs“ (dig-048).<list type="alternatives"><item>Ein wenig Muskatnuss<note type="rationale">„some little“ kann auch eine kleine Menge bezeichnen. Dann stünde aber eher die Einzahl, wie bei Zimt und Ingwer davor.</note></item></list></note>
+        <note type="interpretive_choice" target="#cro-002-orig" n="boile it in water an howre" resp="#fyndling" subtype="contextual">Das Honigwasser selbst kocht eine Stunde. Das Wasser ist schon im ersten Satz zu den Honigresten gekommen, und von neuem Wasser ist keine Rede; „in water“ wiederholt nur, worin gekocht wird.<list type="alternatives"><item>Das Durchgeseihte kommt in frisches Wasser und kocht darin eine Stunde<note type="rationale">„in water“ ohne Rückverweis ließe das zu. Dann wäre der Ansatz größer als die genannten zwei oder drei Gallonen, und eine zweite Wassermenge fehlt.</note></item></list></note>
+        <note type="interpretive_choice" target="#cro-002-orig" n="boile it with these &amp; when it is Cold put it into a randlet" resp="#fyndling" subtype="contextual">Ob Kräuter und Gewürze vor dem Fass herauskommen, bleibt offen. Der Text seiht zweimal, beide Male vor dem Würzen; nach dem zweiten Kochen nennt er nur noch das Abkühlen und das Füllen.<list type="alternatives"><item>Alles geht mit ins Fässchen und zieht dort weiter<note type="rationale">So steht es wörtlich da, wenn „it“ den ganzen Ansatz meint. Gewürze im Fass kennen auch die verwandten Rezepte, dort aber im Beutel (ms144-002).</note></item><item>Vor dem Füllen wird noch einmal abgeseiht, ohne dass es gesagt wird<note type="rationale">Das liegt praktisch nahe, steht aber nicht im Text.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
