@@ -342,7 +342,7 @@ steht pro Datei im `teiHeader`.
 
 **Achtung, drei Lizenzen.** 22 Rezepte aus Haus- und Arzneibuch (792) und Rheinfränkisches Kochbuch
 stehen unter CC BY-**NC**-SA 4.0, sind also nicht kommerziell nutzbar.
-3099 Rezepte aus Dresdner Kochbuch, Meißnisches Küchenbuch und Rontzier (eigene Transkription) stehen ganz unter
+3622 Rezepte aus Churer Kochbuch, Dresdner Kochbuch, Meißnisches Küchenbuch und Rontzier (eigene Transkription) stehen ganz unter
 **CC BY 4.0**: Transkription, Übersetzung und Anmerkungen. Alle übrigen stehen unter CC BY-SA 4.0. Sie sind trotzdem alle enthalten - was
 für welche Datei gilt, steht in der Datei selbst und ist maschinenlesbar:
 
