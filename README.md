@@ -374,6 +374,13 @@ Er handelt die Repraesentation aus: `Accept: text/html` fuehrt zur Seite,
 Wo die Handschrift im CoReMA-Korpus erfasst ist, löst auch deren Kennung
 auf: `https://fyndling.de/o:corema.<sigle>.<nr>`
 
+Einzelne ganze Bücher liegen zusätzlich als eigener Datensatz mit DOI auf
+Zenodo (CC BY 4.0, TEI-Datei, Klartext, Schema). Zum Zitieren des ganzen
+Buchs diese DOI nehmen, sie führt immer zur neuesten Fassung:
+
+- Dresdner Kochbuch, SLUB Mscr.Dresd.B.204: [doi:10.5281/zenodo.25392782](https://doi.org/10.5281/zenodo.25392782) (`tei/books/dresden_b204.xml`)
+- Meißnisches Küchenbuch, BSB Cgm 4128 (1571): [doi:10.5281/zenodo.25394363](https://doi.org/10.5281/zenodo.25394363) (`tei/books/muenchner_cgm4128.xml`)
+
 ## Erzeugung
 
 Dieses Repositorium wird generiert, nicht von Hand gepflegt. Änderungen am
