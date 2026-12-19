@@ -5,8 +5,8 @@ Mittelalterliche Kochrezepte in TEI-P5, aus dem Bestand von
 Übersetzung, Anmerkungen zu Lesarten und erschlossene Zutaten mit
 Wikidata-Bezug.
 
-**12011 Rezepte** aus **98 Rezeptsammlungen**, dazu
-98 Dateien auf Sammlungsebene mit den Quellenangaben.
+**12014 Rezepte** aus **99 Rezeptsammlungen**, dazu
+99 Dateien auf Sammlungsebene mit den Quellenangaben.
 
 Die Sammlungen sind überwiegend handschriftlich überliefert; einige der
 späteren sind Drucke. „Buch" wäre für die Handschriften falsch: gedruckt
@@ -110,12 +110,12 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Woolley: Das königliche Kabinett (Getränke) | 1670 | 17 |  |
 | Sala: Saccharologia (Zucker- und Honigtränke) | 1637 | 16 |  |
 | Nürnberg, Germanisches Nationalmuseum, Hs 3227a | um 1389 | 15 | [N2](https://gams.uni-graz.at/o:corema.n2) |
-| Plat: Delightes for Ladies (Destillierkünste, Bier und Wein) | 1602 | 14 |  |
-| Mleczko-Konvolut: Met, Branntwein und Bier (Litauen) | um 1630 | 14 |  |
 | Wellcome MS.550: medizinische Sammelhandschrift, Abschnitt „de potibus“ (Getränke) | frühes 15. Jh. | 14 |  |
-| Olaus Magnus: Geschichte der Völker des Nordens (Buch XIII: Nahrung) | 1555 | 13 |  |
+| Mleczko-Konvolut: Met, Branntwein und Bier (Litauen) | um 1630 | 14 |  |
+| Plat: Delightes for Ladies (Destillierkünste, Bier und Wein) | 1602 | 14 |  |
 | Serres: Schauplatz des Ackerbaus (Getränke) | 1605 | 13 |  |
 | Salzburg, Cod. M III 3 („Speyerer Kompendium“): Lautertränke und Bierbrauen | um 1460 | 13 |  |
+| Olaus Magnus: Geschichte der Völker des Nordens (Buch XIII: Nahrung) | 1555 | 13 |  |
 | Münchner Kochbuchhandschriften (Cgm 725) | spätes 15. Jh. | 13 | [M5](https://gams.uni-graz.at/o:corema.m5) |
 | Michaelbeurer Kochbuch (Man. cart. 81) | 15. Jh. (Sammelhandschrift, datierte Teile 1444 und 1451) | 12 | [Mi1](https://gams.uni-graz.at/o:corema.mi1) |
 | Domostroi: Hausordnung (Met, Kwas, Bier) | 17. Jh. (Ed. 1867) | 10 |  |
@@ -127,26 +127,27 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Wellcome MS.144: Rezeptbuch (sechs Metrezepte) | um 1650 bis 1731 | 6 |  |
 | Arzneibuch des Johannes Offenbach (Berlin, Ms. germ. oct. 477), Kochrezepte | 1424-1427 | 6 | [B5](https://gams.uni-graz.at/o:corema.b5) |
 | Glauber: Reicher Schatz- und Sammelkasten, Zweite Centuria (Gefrierkonzentration) | 1660 | 6 |  |
-| Wirsung: Arzneibuch (Met und Honiggetränke) | 1568 | 5 |  |
 | Hohberg: Georgica Curiosa (Vom Met-Sieden) | 1682 | 5 |  |
+| Wirsung: Arzneibuch (Met und Honiggetränke) | 1568 | 5 |  |
 | Kochbuch der L. (Leticia?) Cromwell (Met) | 17. Jh. | 5 |  |
 | Wellcome MS.4054: Receipt book (Met, Metheglin, Braggot) | um 1690–1710 | 4 |  |
+| Du Chesne: Pharmacopoea dogmaticorum restituta (Hydromel) | 1607 | 4 |  |
 | Münchner Kochbuchhandschriften (Cgm 811) | 2. Viertel 15. Jh. | 4 | [M7](https://gams.uni-graz.at/o:corema.m7) |
 | Münchner Kochbuchhandschriften (Cgm 349) | 16. Jh. (Nachtrag) | 4 | [M1](https://gams.uni-graz.at/o:corema.m1) |
 | Arzneibuch Wellcome MS.MSL.136 (Met und Honiggetränke) | Mitte 15. Jh. | 4 |  |
-| Du Chesne: Pharmacopoea dogmaticorum restituta (Hydromel) | 1607 | 4 |  |
+| München, Bayerische Staatsbibliothek, Cgm 4206 | Mitte 15. Jh. | 3 | [M8](https://gams.uni-graz.at/o:corema.m8) |
+| Hausbuch aus Dietramszell (Cgm 467) | um 1477 | 3 | [M4](https://gams.uni-graz.at/o:corema.m4) |
+| Penot: Tractatus varii (Hydromel) | 1594 | 3 |  |
+| Bourgeois: Sammlung von Geheimnissen (Hydromel) | 1653 | 3 |  |
+| Olearius: Newe Orientalische Reise (Moskauer Met, Kaviar und Katerspeise) | 1647 | 3 |  |
 | Tryon: Neue Braukunst (Bier und Fruchtweine) | 1691 | 3 |  |
 | Wellcome MS.4683: Rezeptbuch der Frances Springatt (drei Metrezepte) | ab 1686 | 3 |  |
-| Bourgeois: Sammlung von Geheimnissen (Hydromel) | 1653 | 3 |  |
-| Hausbuch aus Dietramszell (Cgm 467) | um 1477 | 3 | [M4](https://gams.uni-graz.at/o:corema.m4) |
-| München, Bayerische Staatsbibliothek, Cgm 4206 | Mitte 15. Jh. | 3 | [M8](https://gams.uni-graz.at/o:corema.m8) |
-| Olearius: Newe Orientalische Reise (Moskauer Met, Kaviar und Katerspeise) | 1647 | 3 |  |
-| Penot: Tractatus varii (Hydromel) | 1594 | 3 |  |
+| Hartlib: Das reformierte Gemeinwesen der Bienen (Met) | 1655 | 3 |  |
 | Haus- und Arzneibuch im Codex Donaueschingen 792 | um 1450/1452 (Hoffmann/Sturm 2025) | 2 |  |
 | Englischer Sammelband mit dem Tractatus de Magnete (Met und Kräutermet) | 14. Jh. | 2 |  |
 | Hermann: Der livländische Landmann (Met) | 1695 | 2 |  |
-| Sterzinger Miszellaneen-Handschrift | 1. Viertel 15. Jh. | 2 | [Ste1](https://gams.uni-graz.at/o:corema.ste1) |
 | Concordie pharmacopolarum Barcinonensium (Honigwasser nach Pseudo-Mesue) | 1535 | 2 |  |
+| Sterzinger Miszellaneen-Handschrift | 1. Viertel 15. Jh. | 2 | [Ste1](https://gams.uni-graz.at/o:corema.ste1) |
 | Catchmay: Arzneibuch (Kräuter-Metheglin) | um 1625 | 1 |  |
 | Weigel: Die Haupt-Stände (Met der Lebküchner) | 1698 | 1 |  |
 
@@ -159,7 +160,7 @@ Der Weg eines Rezepts:
 
 1. **Transkription** - bei 59 Sammlungen (7415 Rezepte) aus einer
    Edition oder einem Editionsprojekt übernommen (siehe LICENSE), bei
-   39 Sammlungen (4596 Rezepte) von uns selbst am Digitalisat
+   40 Sammlungen (4599 Rezepte) von uns selbst am Digitalisat
    erstellt, durch Texterkennung oder Lesung am Bild. Welches von beiden,
    steht pro Datei im `teiHeader` (`sourceDesc/bibl/note`).
 2. **Übersetzung** - durch ein Sprachmodell, gegen historische Wörterbücher
