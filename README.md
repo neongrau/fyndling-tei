@@ -380,6 +380,8 @@ Buchs diese DOI nehmen, sie führt immer zur neuesten Fassung:
 
 - Dresdner Kochbuch, SLUB Mscr.Dresd.B.204: [doi:10.5281/zenodo.25392782](https://doi.org/10.5281/zenodo.25392782) (`tei/books/dresden_b204.xml`)
 - Meißnisches Küchenbuch, BSB Cgm 4128 (1571): [doi:10.5281/zenodo.25394363](https://doi.org/10.5281/zenodo.25394363) (`tei/books/muenchner_cgm4128.xml`)
+- Churer Kochbuch, Staatsarchiv Graubünden NH.2 (1559 ff.): [doi:10.5281/zenodo.25409324](https://doi.org/10.5281/zenodo.25409324) (`tei/books/churer_kochbuch.xml`)
+- Frantz de Rontzier, Kunstbuch von mancherley Essen (Wolfenbüttel 1598): [doi:10.5281/zenodo.25409315](https://doi.org/10.5281/zenodo.25409315) (`tei/books/rontzier.xml`)
 
 ## Erzeugung
 
