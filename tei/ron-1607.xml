@@ -28,7 +28,7 @@
         <bibl>
           <title>Kunstbuch Von mancherley Essen, Gesotten, Gebraten, Posteten, von Hirschen, Vogelen, Wildtprat, vnd andern Schawessen, so auff Fürstlichen, vnd andern Pancketen zuzurichten gehörich</title>
           <date when="1598">1598</date>
-          <idno type="URI">https://iiif.onb.ac.at/presentation/ABO/Z180803003/resource/NNNNNNNN.txt</idno>
+          <idno type="URI">http://data.onb.ac.at/ABO/+Z180803003</idno>
           <note>Eigene Transkription nach den Seitenscans der Österreichischen Nationalbibliothek (Alt Prunk *44.S.114), an den Scans korrigiert</note>
         </bibl>
       </sourceDesc>
@@ -40,6 +40,12 @@
         <interpretation>
           <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
         </interpretation>
+        <normalization>
+          <p>Eigene Transkription des Drucks Wolfenbüttel 1598 nach den Seitenbildern des Exemplars der Österreichischen Nationalbibliothek (Alt Prunk *44.S.114); die Seiten 531, 532, 535 und 536 fehlen dort und sind nach dem Faksimile von Manfred Lemmer (Leipzig 1979) gelesen. Zeichen wie im Druck: langes ſ, überschriebenes e als U+0364 (uͤ, oͤ, aͤ), Nasalstrich (vñ, ẽ), u/v, i/j, Groß- und Kleinschreibung und die Virgel (/) wie gedruckt; der Leerraum um die Virgel ist nicht diplomatisch erfasst. Das Pronomen steht wie gedruckt mit j (jhn, jn, jhm). In der großen Anfangsschrift nach einer Zierinitiale sieht das ie oft wie te aus; transkribiert ist ſie. Abkürzungen sind nicht aufgelöst. Zierinitialen stehen als normaler Buchstabe; wo die Zierinitiale M bei der Texterkennung verloren ging, ist „Man“ ergänzt. Kolumnentitel, Kustoden, Bogensignaturen, Seitenzahlen und die gedruckte Rezeptnummer stehen nicht im Rezepttext; Antiqua und Rotdruck sind dort nicht ausgezeichnet. &lt;pb n&gt; nennt die gedruckte Seitenzahl. Im Buch-TEI stehen auch Titelblatt, Wappenseite und Vorrede (in &lt;front&gt;) sowie Register und Kolophon (in &lt;back&gt;); sie sind mit dem Seitenapparat transkribiert: Kolumnentitel, Kustode und Bogensignatur als &lt;fw&gt;, Antiqua als &lt;hi rend="antiqua"&gt;, Rotdruck als &lt;hi rend="red"&gt;, Holzschnitte als &lt;figure&gt;. [sic] markiert einen Druckfehler, [?] eine unsichere Lesung; beide stehen als Text.</p>
+        </normalization>
+        <hyphenation eol="hard">
+          <p>Im Rezepttext sind die Trennstriche am Zeilenende aufgelöst; die Druckzeile beginnt mit &lt;lb break="no"/&gt;, wo der Druck ein Wort trennt. In Titelblatt, Vorrede und Kolophon steht der Trennstrich wie gedruckt als „⸗“ am Zeilenende. Im Register sind mehrzeilige Einträge zu einer Tabellenzeile zusammengezogen.</p>
+        </hyphenation>
       </editorialDecl>
       <listPrefixDef>
         <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
@@ -81,7 +87,7 @@
       <div type="recipe" xml:id="ron-1607">
         <head>Schnecken- und Froschwürste im Darm oder Netz</head>
         <div type="original" xml:id="ron-1607-orig" xml:lang="de-x-fnhd" corresp="#ron-1607-trans">
-          <p><pb n="349" facs="https://fyndling.de/assets/books/ron/ron-page-363.jpg"/><lb/>Man hackt ſte mit Speck oder ande<lb break="no"/>rem Feiſte / fuͤllets in Schweinderme vnnd <lb/>macht Wuͤrſte dauon / oder man ſchlegt ſie in <lb/>ein Hamelſnetz / kan ſie darnach kochen oder braten.</p>
+          <p><pb n="349" facs="https://fyndling.de/assets/books/ron/ron-page-363.jpg"/><lb/>Man hackt ſie mit Speck oder ande<lb break="no"/>rem Feiſte / fuͤllets in Schweinderme vnnd <lb/>macht Wuͤrſte dauon / oder man ſchlegt ſie in <lb/>ein Hamelſnetz / kan ſie darnach kochen oder braten.</p>
         </div>
         <div type="translation" xml:id="ron-1607-trans" xml:lang="de" corresp="#ron-1607-orig">
           <p>Schnecken und Frösche mit Speck oder anderem Fett hacken, in Schweinedärme füllen und Würste daraus machen. Oder die Masse in ein Hammelnetz einschlagen. Danach kann man sie kochen oder braten.</p>
@@ -115,7 +121,7 @@ Speck und Hülle. Schnecken- und Froschfleisch sind mager; der mitgehackte Speck
 
 Praxis. Gewürze und Salz nennt Rontzier hier nicht. Zum Kochen die Würste in schwach siedendem Wasser oder Brühe garen, damit Darm und Netz nicht aufreißen; zum Braten bei mäßiger Hitze, damit das Netz nicht verbrennt. Die Zubereitungszeit von etwa einer Stunde ist eine Schätzung, der Text gibt keine Zeit an.</note>
         <note type="gloss" target="#ron-1607-orig" n="Hamelſnetz" resp="#fyndling">Das Bauchnetz vom Hammel, eine dünne, fettdurchzogene Haut. Es hält die gehackte Masse zusammen und dient hier statt eines Darms als Hülle.</note>
-        <note type="interpretive_choice" target="#ron-1607-orig" n="ſte" resp="#fyndling" subtype="contextual">Schnecken und Frösche, wie die Überschrift der Reihe beide nennt; der Text sagt nicht, ob gemischt wird, und auch nicht, wie die Tiere vorbereitet sind. Rontzier setzt die Vorbereitung aus den Reiheneingängen voraus: Schnecken aufgesotten, aus dem Haus gezogen und mit Salz gewaschen (Schnecken in Häuschen), von den Fröschen nur das gehäutete Hinterviertel (Frösche in Butter gebacken).<list type="alternatives"><item>Schnecken oder Frösche, je eine Tierart für sich<note type="rationale">Ebenso möglich: die Reihe behandelt beide Tiere, das Pronomen lässt offen, ob sie zusammen oder getrennt gehackt werden. Für die Praxis ändert es nur das Mengenverhältnis.</note></item><item>heute küchenfertige, vorgegarte Schnecken und ausgelöste Froschschenkel<note type="rationale">Moderne Entsprechung der vorausgesetzten Vorbereitung, kein Wortlaut des Rezepts.</note></item></list></note>
+        <note type="interpretive_choice" target="#ron-1607-orig" n="ſie" resp="#fyndling" subtype="contextual">Schnecken und Frösche, wie die Überschrift der Reihe beide nennt; der Text sagt nicht, ob gemischt wird, und auch nicht, wie die Tiere vorbereitet sind. Rontzier setzt die Vorbereitung aus den Reiheneingängen voraus: Schnecken aufgesotten, aus dem Haus gezogen und mit Salz gewaschen (Schnecken in Häuschen), von den Fröschen nur das gehäutete Hinterviertel (Frösche in Butter gebacken).<list type="alternatives"><item>Schnecken oder Frösche, je eine Tierart für sich<note type="rationale">Ebenso möglich: die Reihe behandelt beide Tiere, das Pronomen lässt offen, ob sie zusammen oder getrennt gehackt werden. Für die Praxis ändert es nur das Mengenverhältnis.</note></item><item>heute küchenfertige, vorgegarte Schnecken und ausgelöste Froschschenkel<note type="rationale">Moderne Entsprechung der vorausgesetzten Vorbereitung, kein Wortlaut des Rezepts.</note></item></list></note>
       </div>
     </back>
   </text>
