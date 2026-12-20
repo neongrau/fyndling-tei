@@ -5,8 +5,8 @@ Mittelalterliche Kochrezepte in TEI-P5, aus dem Bestand von
 Übersetzung, Anmerkungen zu Lesarten und erschlossene Zutaten mit
 Wikidata-Bezug.
 
-**12032 Rezepte** aus **100 Rezeptsammlungen**, dazu
-100 Dateien auf Sammlungsebene mit den Quellenangaben.
+**12036 Rezepte** aus **101 Rezeptsammlungen**, dazu
+101 Dateien auf Sammlungsebene mit den Quellenangaben.
 
 Die Sammlungen sind überwiegend handschriftlich überliefert; einige der
 späteren sind Drucke. „Buch" wäre für die Handschriften falsch: gedruckt
@@ -59,8 +59,8 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Das Kochbuch des Balthasar Staindl | 1545 | 294 |  |
 | Kochbuch des Meisters Hans | 1460 | 289 | [BS1](https://gams.uni-graz.at/o:corema.bs1) |
 | Ménagier de Paris | ~1393 | 289 |  |
-| Berlin, Staatsbibliothek zu Berlin – Preußischer Kulturbesitz –, Handschriftenabteilung; Ms. germ. qu. 1187 | Mitte 15. Jh. | 269 | [B4](https://gams.uni-graz.at/o:corema.b4) |
 | Wien, Österr. Nationalbibl., Cod. 2897 | Mitte 15. Jh. (Teil I) | 269 | [W1](https://gams.uni-graz.at/o:corema.w1) |
+| Berlin, Staatsbibliothek zu Berlin – Preußischer Kulturbesitz –, Handschriftenabteilung; Ms. germ. qu. 1187 | Mitte 15. Jh. | 269 | [B4](https://gams.uni-graz.at/o:corema.b4) |
 | Mondseer Kochbuch | 2. Hälfte 15. Jh. | 268 | [Gr1](https://gams.uni-graz.at/o:corema.gr1) |
 | Das Kochbuch der Philippine Welser | 1543-44 | 242 |  |
 | Libro de Arte Coquinaria | ~1465 | 225 |  |
@@ -77,8 +77,8 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Wolfenbüttel, Herzog-August-Bibliothek, Cod. Guelf. 42.3-5. Aug. 4° | 1543 | 116 | [Wo10](https://gams.uni-graz.at/o:corema.wo10) |
 | Koch und Kellermeisterei | 1574 | 110 |  |
 | Das geöffnete Kabinett des Sir Kenelm Digby | 1669 | 105 |  |
-| Regensburger Kochbuch (Cgm 5919) | um 1500 | 104 | [M9](https://gams.uni-graz.at/o:corema.m9) |
 | Reichenauer Kochbuch | 15. Jh. | 104 | [Ka1](https://gams.uni-graz.at/o:corema.ka1) |
+| Regensburger Kochbuch (Cgm 5919) | um 1500 | 104 | [M9](https://gams.uni-graz.at/o:corema.m9) |
 | Heidelberger Kochbuch (Cod. Pal. germ. 551) | I. 1471-1475 / II. um 1475 / III. 1450-1455 | 103 | [H2](https://gams.uni-graz.at/o:corema.h2) |
 | Das Buch von guter Speise | ~1350 | 101 | [M11](https://gams.uni-graz.at/o:corema.m11) |
 | Münchner Kochbuchhandschriften (Cgm 384) | 2. Hälfte 15. Jh. | 83 | [M2](https://gams.uni-graz.at/o:corema.m2) |
@@ -111,46 +111,47 @@ Wo die Lesart nicht entschieden ist, stehen mehrere Kandidaten und
 | Sala: Saccharologia (Zucker- und Honigtränke) | 1637 | 16 |  |
 | Nürnberg, Germanisches Nationalmuseum, Hs 3227a | um 1389 | 15 | [N2](https://gams.uni-graz.at/o:corema.n2) |
 | Plat: Delightes for Ladies (Destillierkünste, Bier und Wein) | 1602 | 14 |  |
-| Mleczko-Konvolut: Met, Branntwein und Bier (Litauen) | um 1630 | 14 |  |
 | Wellcome MS.550: medizinische Sammelhandschrift, Abschnitt „de potibus“ (Getränke) | frühes 15. Jh. | 14 |  |
+| Mleczko-Konvolut: Met, Branntwein und Bier (Litauen) | um 1630 | 14 |  |
+| Olaus Magnus: Geschichte der Völker des Nordens (Buch XIII: Nahrung) | 1555 | 13 |  |
+| Münchner Kochbuchhandschriften (Cgm 725) | spätes 15. Jh. | 13 | [M5](https://gams.uni-graz.at/o:corema.m5) |
 | Salzburg, Cod. M III 3 („Speyerer Kompendium“): Lautertränke und Bierbrauen | um 1460 | 13 |  |
 | Serres: Schauplatz des Ackerbaus (Getränke) | 1605 | 13 |  |
-| Münchner Kochbuchhandschriften (Cgm 725) | spätes 15. Jh. | 13 | [M5](https://gams.uni-graz.at/o:corema.m5) |
-| Olaus Magnus: Geschichte der Völker des Nordens (Buch XIII: Nahrung) | 1555 | 13 |  |
 | Michaelbeurer Kochbuch (Man. cart. 81) | 15. Jh. (Sammelhandschrift, datierte Teile 1444 und 1451) | 12 | [Mi1](https://gams.uni-graz.at/o:corema.mi1) |
-| Domostroi: Hausordnung (Met, Kwas, Bier) | 17. Jh. (Ed. 1867) | 10 |  |
 | Moufet: Insectorum theatrum (Honigtränke und Honigweine) | 1634 | 10 |  |
-| Plat: Das Schmuckhaus der Kunst und Natur (Getränke und Kellerpraxis) | 1594 | 9 |  |
+| Domostroi: Hausordnung (Met, Kwas, Bier) | 17. Jh. (Ed. 1867) | 10 |  |
 | Schwedischer Met und Reisenotizen um 1500 (Aschaneus-Handschrift) | um 1500 | 9 |  |
+| Plat: Das Schmuckhaus der Kunst und Natur (Getränke und Kellerpraxis) | 1594 | 9 |  |
 | W. M.: Der vollkommene Koch (Getränke und Possets) | 1658 | 8 |  |
 | Elsholtz: Diaeteticon (Met) | 1682 | 7 |  |
 | Salzburger Arztbuch (M I 89) | Ende 14./Anfang 15. Jh. | 7 | [Sb1](https://gams.uni-graz.at/o:corema.sb1) |
-| Arzneibuch des Johannes Offenbach (Berlin, Ms. germ. oct. 477), Kochrezepte | 1424-1427 | 6 | [B5](https://gams.uni-graz.at/o:corema.b5) |
-| Glauber: Reicher Schatz- und Sammelkasten, Zweite Centuria (Gefrierkonzentration) | 1660 | 6 |  |
 | Wellcome MS.144: Rezeptbuch (sechs Metrezepte) | um 1650 bis 1731 | 6 |  |
-| Kochbuch der L. (Leticia?) Cromwell (Met) | 17. Jh. | 5 |  |
+| Glauber: Reicher Schatz- und Sammelkasten, Zweite Centuria (Gefrierkonzentration) | 1660 | 6 |  |
+| Arzneibuch des Johannes Offenbach (Berlin, Ms. germ. oct. 477), Kochrezepte | 1424-1427 | 6 | [B5](https://gams.uni-graz.at/o:corema.b5) |
 | Hohberg: Georgica Curiosa (Vom Met-Sieden) | 1682 | 5 |  |
+| Kochbuch der L. (Leticia?) Cromwell (Met) | 17. Jh. | 5 |  |
 | Wirsung: Arzneibuch (Met und Honiggetränke) | 1568 | 5 |  |
-| Wellcome MS.4054: Receipt book (Met, Metheglin, Braggot) | um 1690–1710 | 4 |  |
-| Münchner Kochbuchhandschriften (Cgm 349) | 16. Jh. (Nachtrag) | 4 | [M1](https://gams.uni-graz.at/o:corema.m1) |
-| Münchner Kochbuchhandschriften (Cgm 811) | 2. Viertel 15. Jh. | 4 | [M7](https://gams.uni-graz.at/o:corema.m7) |
 | Du Chesne: Pharmacopoea dogmaticorum restituta (Hydromel) | 1607 | 4 |  |
+| Zincke: Allgemeines Oeconomisches Lexicon (Met) | 1731 | 4 |  |
+| Münchner Kochbuchhandschriften (Cgm 349) | 16. Jh. (Nachtrag) | 4 | [M1](https://gams.uni-graz.at/o:corema.m1) |
 | Arzneibuch Wellcome MS.MSL.136 (Met und Honiggetränke) | Mitte 15. Jh. | 4 |  |
-| Bourgeois: Sammlung von Geheimnissen (Hydromel) | 1653 | 3 |  |
-| Tryon: Neue Braukunst (Bier und Fruchtweine) | 1691 | 3 |  |
+| Münchner Kochbuchhandschriften (Cgm 811) | 2. Viertel 15. Jh. | 4 | [M7](https://gams.uni-graz.at/o:corema.m7) |
+| Wellcome MS.4054: Receipt book (Met, Metheglin, Braggot) | um 1690–1710 | 4 |  |
+| Olearius: Newe Orientalische Reise (Moskauer Met, Kaviar und Katerspeise) | 1647 | 3 |  |
+| Penot: Tractatus varii (Hydromel) | 1594 | 3 |  |
 | Hartlib: Das reformierte Gemeinwesen der Bienen (Met) | 1655 | 3 |  |
-| Wellcome MS.4683: Rezeptbuch der Frances Springatt (drei Metrezepte) | ab 1686 | 3 |  |
+| Tryon: Neue Braukunst (Bier und Fruchtweine) | 1691 | 3 |  |
 | Hausbuch aus Dietramszell (Cgm 467) | um 1477 | 3 | [M4](https://gams.uni-graz.at/o:corema.m4) |
 | München, Bayerische Staatsbibliothek, Cgm 4206 | Mitte 15. Jh. | 3 | [M8](https://gams.uni-graz.at/o:corema.m8) |
-| Penot: Tractatus varii (Hydromel) | 1594 | 3 |  |
-| Olearius: Newe Orientalische Reise (Moskauer Met, Kaviar und Katerspeise) | 1647 | 3 |  |
-| Englischer Sammelband mit dem Tractatus de Magnete (Met und Kräutermet) | 14. Jh. | 2 |  |
+| Bourgeois: Sammlung von Geheimnissen (Hydromel) | 1653 | 3 |  |
+| Wellcome MS.4683: Rezeptbuch der Frances Springatt (drei Metrezepte) | ab 1686 | 3 |  |
+| Concordie pharmacopolarum Barcinonensium (Honigwasser nach Pseudo-Mesue) | 1535 | 2 |  |
 | Haus- und Arzneibuch im Codex Donaueschingen 792 | um 1450/1452 (Hoffmann/Sturm 2025) | 2 |  |
+| Englischer Sammelband mit dem Tractatus de Magnete (Met und Kräutermet) | 14. Jh. | 2 |  |
 | Sterzinger Miszellaneen-Handschrift | 1. Viertel 15. Jh. | 2 | [Ste1](https://gams.uni-graz.at/o:corema.ste1) |
 | Hermann: Der livländische Landmann (Met) | 1695 | 2 |  |
-| Concordie pharmacopolarum Barcinonensium (Honigwasser nach Pseudo-Mesue) | 1535 | 2 |  |
-| Catchmay: Arzneibuch (Kräuter-Metheglin) | um 1625 | 1 |  |
 | Weigel: Die Haupt-Stände (Met der Lebküchner) | 1698 | 1 |  |
+| Catchmay: Arzneibuch (Kräuter-Metheglin) | um 1625 | 1 |  |
 
 ## Wie das Material entsteht - und was das bedeutet
 
@@ -161,7 +162,7 @@ Der Weg eines Rezepts:
 
 1. **Transkription** - bei 59 Sammlungen (7415 Rezepte) aus einer
    Edition oder einem Editionsprojekt übernommen (siehe LICENSE), bei
-   41 Sammlungen (4617 Rezepte) von uns selbst am Digitalisat
+   42 Sammlungen (4621 Rezepte) von uns selbst am Digitalisat
    erstellt, durch Texterkennung oder Lesung am Bild. Welches von beiden,
    steht pro Datei im `teiHeader` (`sourceDesc/bibl/note`).
 2. **Übersetzung** - durch ein Sprachmodell, gegen historische Wörterbücher
@@ -233,8 +234,8 @@ auch an die Editionsprojekte zurückgemeldet, aus denen sie stammen.
 Womit die Prüfinstanzen nachschlagen, in vier Gruppen: Wörterbücher und
 Glossare im Volltext, Sachquellen im Volltext, Online-Wörterbücher und
 Korpora mit Normdaten. **Lokal liegen rund 260
-Wörterbücher und Glossare (701 Dateien) und Sachquellen in
-488 Dateien** (Stand 2026-12-19).
+Wörterbücher und Glossare (704 Dateien) und Sachquellen in
+488 Dateien** (Stand 2026-12-20).
 
 Zeichen in den Tabellen: ⬇ = von uns neu gelesen oder in der OCR repariert
 und auf [fyndling.de/woerterbuecher.html](https://fyndling.de/woerterbuecher.html)
@@ -258,7 +259,7 @@ Entstehungszeit der Vorlage in Klammern.
 | Mundarten: Alemannisch und Schwäbisch | Schmid, Versuch eines schwäbischen Idiotikon ([1795]) ⬇; Stalder, Schweizerisches Idiotikon (1806/12) ⬇; Schmid, Schwäbisches Wörterbuch (1831, 1844); Tobler, Appenzellischer Sprachschatz (1837) ⬇; Kuen, Oberschwäbisches Wörterbuch der Bauernsprache (1844) ⬇; Schmidt/Tobler, Idioticon Bernense (1855-57) ⬇; Birlinger, Wörterbüchlein zum Volksthümlichen aus Schwaben (1862) ⬇; Birlinger, Schwäbisch-Augsburgisches Wörterbuch (1864); Birlinger, So sprechen die Schwaben (1868) ⬇; Birlinger, Zum alemannischen Sprachschaze (1875) ⬇; Hunziker, Aargauer Wörterbuch (1877) ⬇; Seiler, Basler Mundart (1879); Schweizerisches Idiotikon (1881 ff., Bd. 1-13, Bd. 12-13 *intern*); Spreng, Idioticon Rauracum (1887) ⬇; Martin/Lienhart, Elsässisches Wörterbuch (1899-1907) ⬇; Fischer, Schwäbisches Wörterbuch (1904-36, Bd. 3-6 ⬇) |
 | Mundarten: Mitteldeutsch und Fränkisch | [Häßlein], Nürnbergische Provinzialwörter (1781) ⬇; Rüdiger, Obersächsisches Idiotikon (1783) ⬇; Reinwald, Hennebergisch (1793/1801) ⬇; Schmidt, Westerwäldisches Idiotikon (1800) ⬇; Müller/Weitz, Aachener Mundart (1836) ⬇; Weinhold, Schlesisch (1855) ⬇; Braun/Grossmann/Weiss/Frommann, Mundartproben Franken und Niederbayern (1855–1859) ⬇; Schmitz, Eifler Volk mit Idiotikon (1856) ⬇; Sartorius, Mundart der Stadt Würzburg (1862) ⬇; Haupt, Mundart der drei Franken (1865) ⬇; Dornick, Supplemente Oberlausitz (1867) ⬇; Vilmar, Kurhessen (1868) ⬇; Wegeler, Coblenzer Mundart (1869) ⬇; Schultze, Nordthüringisches Idioticon (1874) ⬇; Spieß, Hennebergisches Idiotikon (1881) ⬇; Albrecht, Leipziger Mundart (1881) ⬇; Pfister, Nachträge zu Vilmars Idiotikon von Hessen (1886) ⬇; Knothe, Schlesisch in Nordböhmen (1888) ⬇; Jecht, Mansfelder Mundart (1888) ⬇; Kehrein, Nassau (1891) ⬇; Hertel, Thüringer Sprachschatz (1895) ⬇; Crecelius, Oberhessisch (1897/99) ⬇; Autenrieth, Pfälzisches Idiotikon (1899) ⬇; Göpfert, Wortschatz eines erzgebirgischen Chronisten (1900) ⬇; Ruckert, Unterfränkische Mundart (1901/02) ⬇; Philipp, Zwickauer Mundart (1904–1905) ⬇; Mone/Heilig, Bruhrainisches Idiotikon (1904/05) ⬇; Meisinger, Rappenauer Mundart (1906) ⬇; Müller-Fraureuth, Obersächsisch (1911/14) ⬇; Schön, Saarbrücker Land (1922) ⬇; Maas, Das Willsche Idiotikon (Nürnberg, 1959, *intern*) |
 | Mundarten: Sprachinseln, Baltikum, Preußen | Bock, Idioticon Prussicum (1759) ⬇; Hennig, Preußisches Wörterbuch (1785) ⬇; Hupel, Lief- und Ehstland (1795) ⬇; Bernd, Deutsche Sprache in Posen (1820) ⬇; Schmeller, Cimbrisches Wörterbuch (1855) ⬇; Schröer, Ungrisches Bergland (1858) ⬇; Zingerle, Lusernisches Wörterbuch (1869) ⬇; Schröer, Mundart von Gottschee (1870) ⬇; Frischbier, Preußisch (1882/83) |
-| Niederdeutsch und Niederländisch | Murmellius, Pappa (1517) ⬇; Clutius, Van de Byen (1597) ⬇; Kiliaan, Etymologicum (1599); Chytraeus, Nomenclator Latinosaxonicus (1601) ⬇; Schonevelde, Ichthyologia (1624) ⬇; Richey, Idioticon Hamburgense (1755) ⬇; Strodtmann, Idioticon Osnabrugense (1756) ⬇; Bremisch-niedersächsisches Wörterbuch (1767-71, 1869) ⬇; Dähnert, Pommersch-rügisch (1781) ⬇; Schütze, Holsteinisches Idiotikon (1800-1806) ⬇; Stürenburg, Ostfriesisches Wörterbuch (1857) ⬇; Schambach, Göttingen-Grubenhagen (1858) ⬇; Danneil, Altmärkisch (1859); Gilow, Die planten (Bd. 1, 1872); Schiller/Lübben, Mittelniederdeutsches Wörterbuch (1875-81) ⬇; Berghaus, Sprachschatz der Sassen (Bd. I–II, 1880–1883) ⬇; Woeste, Westfälisch (1882) ⬇; Verwijs/Verdam, Middelnederlandsch Woordenboek (1885-1941, mit Beekmans Aanvullingen) ⬇; Beck, Idiotikon von Nordsteimke (1898–1899) ⬇; Block, Idiotikon von Eilsdorf (1908, 1910) ⬇; Heukels, Volksnamen van planten (1907); Verdam, Handwoordenboek (1911) mit Supplement (1983, *intern*); Damköhler, Nordharzer Wörterbuch (1927) ⬇; Braekman, Botanisch glossarium (1965), Geneeskundige recepten (1970) und Medische en technische recepten (1975), alle *intern*; Vandewalle, Oude maten (1984, *intern*); Köbler, Mittelniederdeutsches Wörterbuch |
+| Niederdeutsch und Niederländisch | Murmellius, Pappa (1517) ⬇; Clutius, Van de Byen (1597) ⬇; Kiliaan, Etymologicum (1599); Chytraeus, Nomenclator Latinosaxonicus (1601) ⬇; Schonevelde, Ichthyologia (1624) ⬇; Richey, Idioticon Hamburgense (1755) ⬇; Strodtmann, Idioticon Osnabrugense (1756) ⬇; Bremisch-niedersächsisches Wörterbuch (1767-71, 1869) ⬇; Dähnert, Pommersch-rügisch (1781) ⬇; Schütze, Holsteinisches Idiotikon (1800-1806) ⬇; Stürenburg, Ostfriesisches Wörterbuch (1857) ⬇; Schambach, Göttingen-Grubenhagen (1858) ⬇; Danneil, Altmärkisch (1859); Gilow, Die planten (Bd. 1, 1872); Schiller/Lübben, Mittelniederdeutsches Wörterbuch (1875-81) ⬇; Doornkaat Koolman, Wörterbuch der ostfriesischen Sprache (1879–1884) ⬇; Berghaus, Sprachschatz der Sassen (Bd. I–II, 1880–1883) ⬇; Woeste, Westfälisch (1882) ⬇; Verwijs/Verdam, Middelnederlandsch Woordenboek (1885-1941, mit Beekmans Aanvullingen) ⬇; Beck, Idiotikon von Nordsteimke (1898–1899) ⬇; Block, Idiotikon von Eilsdorf (1908, 1910) ⬇; Heukels, Volksnamen van planten (1907); Verdam, Handwoordenboek (1911) mit Supplement (1983, *intern*); Damköhler, Nordharzer Wörterbuch (1927) ⬇; Braekman, Botanisch glossarium (1965), Geneeskundige recepten (1970) und Medische en technische recepten (1975), alle *intern*; Vandewalle, Oude maten (1984, *intern*); Köbler, Mittelniederdeutsches Wörterbuch |
 | Latein und Mittellatein | Brunfels, Onomastikon medicinae (1534) ⬇; Lonitzer, Naturalis historiae tomus II (1555) ⬇; Olaus Magnus, Historia de gentibus septentrionalibus (1555) ⬇; Dorn, Dictionarium Paracelsi (1584) ⬇; Ruland, Lexicon alchemiae (1612); Bauhin, Pinax (1623) ⬇; Sommerhoff, Lexicon pharmaceutico-chymicum (1701); Diefenbach, lateinisch-deutsch-böhmisches Wörterbuch (1846) ⬇, Glossarium latino-germanicum (1857) ⬇ und Novum Glossarium (1867) ⬇; Du Cange, Glossarium mediae et infimae latinitatis (ed. Favre 1883-87) ⬇; Köbler, Mittellateinisches Wörterbuch |
 | Englisch | Baret, Alvearie (1574); Butler, Feminine Monarchie (1623) ⬇; Gerard/Johnson, Herball (1633); Blount, Glossographia (1656); Phillips, New World of English Words (1658); Blankaart, Physical Dictionary (1684); Holme, Academy of Armory (1688, Auszug); Ludwig, English-German-French (1706) ⬇; Nemnich, Universal European Dictionary of Merchandise (1799) ⬇; Promptorium parvulorum (um 1440, ed. Way 1843-65) ⬇; Halliwell, Archaic and Provincial Words (1846/47); Earle, English Plant Names (1880) ⬇; Catholicon Anglicum (1483, ed. Herrtage 1881) ⬇; Mowat, Sinonoma Bartholomei (1882) ⬇ und Alphita (1887) ⬇; Britten/Holland, English Plant-Names (1886); Nares, Glossary (1888) ⬇; Stratmann/Bradley, Middle-English Dictionary (1891); Macdonell, Glossar zu Digby (1910) |
 | Französisch | Nicot, Thresor (1606) ⬇; Cotgrave, French and English (1611) ⬇; Furetière, Dictionnaire universel (1690) ⬇; Corneille, Arts et sciences (1694) ⬇; Lémery, Drogues simples (1698); Chomel, Dictionnaire oeconomique (1709) ⬇; Doursther, Poids et mesures (1840); Leroy, Pomologie (1867-79); Godefroy, Ancienne langue française (1880-1902); Huguet, Langue française du seizième siècle (1925-67) |
