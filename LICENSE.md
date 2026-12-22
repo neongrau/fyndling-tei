@@ -19,7 +19,7 @@ Diese historischen Texte stammen nicht von uns. Je nach Buch:
 Die genaue Quelle steht pro Datei als `<note>` im `sourceDesc`. Wer diese
 Texte weiterverwendet, muss die dort genannte Herkunft nennen.
 
-**Eigene Lesung (43 Sammlungen, 4624 Rezepte) - von Fyndling.de.** Bei
+**Eigene Lesung (44 Sammlungen, 5419 Rezepte) - von Fyndling.de.** Bei
 diesen Sammlungen haben wir den Text selbst am Digitalisat erstellt
 (Texterkennung oder Lesung am Bild). Die Vorlage ist
 gemeinfrei; die Transkription steht unter derselben Lizenz wie unsere
@@ -29,7 +29,7 @@ gemeinfrei; die Transkription steht unter derselben Lizenz wie unsere
 ## 0. Kurzfassung
 
 Der Bestand ist **gemischt lizenziert**. Für 8395 Rezepte gilt CC BY-SA 4.0,
-für 3622 Rezepte aus Churer Kochbuch, Dresdner Kochbuch, Meißnisches Küchenbuch und Rontzier gilt CC BY 4.0 (siehe Abschnitt 3),
+für 4417 Rezepte aus Churer Kochbuch, Cpg 555, Dresdner Kochbuch, Meißnisches Küchenbuch und Rontzier gilt CC BY 4.0 (siehe Abschnitt 3),
 für 22 Rezepte aus Haus- und Arzneibuch (792) und Rheinfränkisches Kochbuch gilt CC BY-**NC**-SA 4.0 -
 diese sind nicht kommerziell nutzbar.
 
@@ -54,7 +54,7 @@ Namensnennung: **Fyndling.de**, mit Link auf https://fyndling.de/rezepte/
 
 ## 3. Ganze Bücher unter CC BY 4.0
 
-Für Churer Kochbuch, Dresdner Kochbuch, Meißnisches Küchenbuch und Rontzier (3622 Rezepte) stammt die Transkription
+Für Churer Kochbuch, Cpg 555, Dresdner Kochbuch, Meißnisches Küchenbuch und Rontzier (4417 Rezepte) stammt die Transkription
 von uns, und das ganze Buch steht unter
 [Creative Commons Namensnennung 4.0](https://creativecommons.org/licenses/by/4.0/deed.de):
 Transkription, Übersetzung, Anmerkungen und Zutatenerschließung, ohne die
