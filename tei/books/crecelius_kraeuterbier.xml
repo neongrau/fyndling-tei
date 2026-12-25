@@ -1,0 +1,591 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Mittelniederdeutsche Kräuterbier-Rezepte (Crecelius) (Recepte für bereitung von kräuterbier (hg. von Wilhelm Crecelius nach einer Handschrift des 15. Jahrhunderts, in: Jahrbuch des Vereins für niederdeutsche Sprachforschung 4, 1878, S. 89-90))</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Transkription, Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <idno type="url">https://fyndling.de/rezepte/quellen/crecelius_kraeuterbier/</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Recepte für bereitung von kräuterbier (hg. von Wilhelm Crecelius nach einer Handschrift des 15. Jahrhunderts, in: Jahrbuch des Vereins für niederdeutsche Sprachforschung 4, 1878, S. 89-90)</title>
+          <date notBefore="1400" notAfter="1499">15. Jahrhundert</date>
+          <idno type="URI">https://archive.org/details/JahrbuchDesVereinsFurNiederdeutsche1878</idno>
+          <note>Transkription: fyndling.de, am Digitalisat des Drucks; Herausgeber der Handschrift: Wilhelm Crecelius</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="und">Mittelniederdeutsch, 15. Jahrhundert; Schreibort unbekannt</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="ckb-001">
+        <head>Spanbier mit Tannenholzspänen</head>
+        <div type="original" xml:id="ckb-001-orig" xml:lang="und" corresp="#ckb-001-trans">
+          <p>Wede wyl oltbeer wol waren dat dar het ſponbeer de ſchal
+nemen vnde houelen ſpone van drogen dennen holte vnd do de in enen
+ketel vnd ſeden de al wol vnd leggen ſe darna vp ene bonen vnde
+laten ſe al dor droge werden ſunder niht in der ſunnen. Dar na ſchal
+me ſe bynden in bundeken vnd don ſe denne in dat beer. Ok myt
+den ſponen maket me alle beer mede ſchyr vnde klar.</p>
+        </div>
+        <div type="translation" xml:id="ckb-001-trans" xml:lang="de" corresp="#ckb-001-orig">
+          <p>Wer Altbier, also gelagertes Bier, das man Spanbier nennt, gut bewahren will, der soll trockenes Tannenholz nehmen und Späne davon hobeln. Er soll sie in einen Kessel tun und recht gut sieden. Danach soll er sie auf einen Dachboden legen und durch und durch trocken werden lassen, aber nicht in der Sonne.</p>
+          <p>Danach soll man sie zu kleinen Bündeln binden und dann in das Bier tun.</p>
+          <p>Auch macht man mit diesen Spänen alle Biere klar und rein.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="oltbeer">Altbier, also gelagertes Bier</ingredient>
+            </item>
+            <item>
+              <ingredient orig="ſpone van drogen dennen holte">Hobelspäne aus trockenem Tannenholz</ingredient>
+            </item>
+            <item>
+              <ingredient orig="(implied)">Wasser zum Sieden der Späne (im Text nicht genannt)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="ckb-002">
+        <head>Kräuterbier mit Dost, Klomer und Waldmeister</head>
+        <div type="original" xml:id="ckb-002-orig" xml:lang="und" corresp="#ckb-002-trans">
+          <p>Vultu hebben krutbeer ſo nym duſt klomer vnde woltmeſter
+vnd duſſer dryerleye Crud ok in bundeken vnde do in dat beer.</p>
+        </div>
+        <div type="translation" xml:id="ckb-002-trans" xml:lang="de" corresp="#ckb-002-orig">
+          <p>Willst du Kräuterbier haben, so nimm Dost, Klomer und Waldmeister. Binde auch diese dreierlei Kräuter in kleine Bündel und gib sie in das Bier.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="duſt">Dost</ingredient>
+            </item>
+            <item>
+              <ingredient orig="klomer">Klomer, ungeklärtes Kraut</ingredient>
+            </item>
+            <item>
+              <ingredient orig="woltmeſter">Waldmeister</ingredient>
+            </item>
+            <item>
+              <ingredient en="beer" orig="beer" commodity="wikidata:Q44" source="#fyndling-ingredient-name">Bier</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="ckb-003">
+        <head>Salbei-, Ysop- oder Lavendelbier mit Kräutern im Beutel</head>
+        <div type="original" xml:id="ckb-003-orig" xml:lang="und" corresp="#ckb-003-trans">
+          <p>Wultu maken ſalueyenbeer Iſepenbeer Lauendelenbeer
+ſo ſchaltu vp nemen duſſe krude twyſken vnſer leuen fruwen dage
+aſſumpcionis marie vnd Natiuitatis Marie vnd drogen denne duſſe
+vorgeſcr. krude al droge vp ener boͤnen nicht in der ſunnen ſunder
+doch in der lucht. Wen ſe denne droge ſynt ſo ſchaltu ſe wryuen
+vnd don ſe in klene budele vnd hengen tho myt wegen in dat beer,
+dar na du wult dat beer ſtark hebben dar na henk der budele dar
+in. Wanner du ouerſt wult de budele vor veerſken ſo nym ſe vth
+vnd lat ſe drogen in der lucht vnd nicht in der ſunnen vnd hengh
+nye andere budele in dat beer ſo makeſtu dat beer dar mede veerſk
+vnd ſo kanſtu alle tyd dat beer by macht holden effte hebben.</p>
+        </div>
+        <div type="translation" xml:id="ckb-003-trans" xml:lang="de" corresp="#ckb-003-orig">
+          <p>Willst du Salbeibier, Ysopbier oder Lavendelbier machen, so sollst du diese Kräuter zwischen den Tagen Unserer Lieben Frau, Mariä Himmelfahrt und Mariä Geburt, ernten. Trockne dann die genannten Kräuter ganz auf einem Dachboden, nicht in der Sonne, aber doch an der Luft.</p>
+          <p>Wenn sie trocken sind, sollst du sie zerreiben, in kleine Beutel tun und mitten in das Bier hängen. Je nachdem, wie kräftig du das Bier haben willst, hänge entsprechend viele Beutel hinein.</p>
+          <p>Willst du aber die Beutel auffrischen, so nimm sie heraus und lass sie an der Luft und nicht in der Sonne trocknen, und hänge neue, andere Beutel in das Bier. So machst du das Bier damit frisch, und so kannst du es allezeit bei Kraft halten oder haben.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="common sage" orig="ſalueyen" commodity="wikidata:Q1111359" source="#corema-ingredient-index">Salbei, getrocknet (für Salbeibier)</ingredient>
+            </item>
+            <item>
+              <ingredient en="hyssop" orig="Iſepen" commodity="wikidata:Q137931">Ysop, getrocknet (für Ysopbier)</ingredient>
+            </item>
+            <item>
+              <ingredient en="common lavender" orig="Lauendelen" commodity="wikidata:Q42081">Lavendel, getrocknet (für Lavendelbier)</ingredient>
+            </item>
+            <item>
+              <ingredient en="beer" orig="beer" commodity="wikidata:Q44" source="#fyndling-ingredient-name">Bier</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="ckb-004">
+        <head>Kirschbier mit Kernen im Beutel</head>
+        <div type="original" xml:id="ckb-004-orig" xml:lang="und" corresp="#ckb-004-trans">
+          <p>Wultu maken kerſebern beer ſo lat de karſeberen alripe
+vnd ſwart werden vnd nym ſe denne vnd ſla ſe halff in enen touer
+beers edder twe dar na du des wult vele maken vnd laten dat denne
+de nacht dar vpſtan, ſo ſchaltu denne dar na de kerſeberen wryuen in
+dem thouer ſo dat de ſtene dar vt komen vnd dat dat vleeſk der
+kerſeberen klene werde vnd nemen denne een klene laken vnd ſygen
+dat dar dor in de kopen effte tunnen dar id in ſchal, dat ghyfft dem bere
+de varue, vnd nym denne dar na de kerne vnd lat ſe drogen in der
+lucht, ſunder wryff ſe erſt alſeer twyſken den handen. Wen ſe denne
+droge ſynt ſo nym ſe vnd ſtot ſe en twey in enen moſer [so auch
+unten] vnd bynt ſe in budelken vnd hank [hs. hant] ſe denne in dat
+beer tho mytwege, dar na du wult dat beer ſtark hebben dar na hank
+der budel dar vele in, wente de kerne gheuet de macht dem beer, vnd
+voruerſket dat beer vaken ſo blyfft yd bi macht, ſunder du moſt dat
+beer alle yar vornigen [urspr. vorniggen, ein g durchstrichen].</p>
+        </div>
+        <div type="translation" xml:id="ckb-004-trans" xml:lang="de" corresp="#ckb-004-orig">
+          <p>Willst du Kirschbier machen, so lass die Kirschen ganz reif und schwarz werden. Nimm sie dann und schlage sie halb in einen Zuber Bier oder in zwei, je nachdem, wie viel du davon machen willst, und lass das dann über Nacht darauf stehen.</p>
+          <p>Danach sollst du die Kirschen im Zuber zerreiben, sodass die Steine herauskommen und das Fruchtfleisch der Kirschen klein wird. Nimm dann ein feines Tuch und seihe es da hindurch in die Kufen oder Tonnen, in die es kommen soll. Das gibt dem Bier die Farbe.</p>
+          <p>Nimm danach die Kerne und lass sie an der Luft trocknen, reibe sie aber zuerst recht sehr zwischen den Händen. Wenn sie dann trocken sind, so nimm sie, stoße sie in einem Mörser entzwei, binde sie in kleine Beutel und hänge sie mitten in das Bier. Je nachdem, wie kräftig du das Bier haben willst, hänge entsprechend viele Beutel hinein, denn die Kerne geben dem Bier die Kraft.</p>
+          <p>Und frische das Bier oft auf, so bleibt es bei Kraft. Aber du musst das Bier jedes Jahr erneuern.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="cherry" orig="karſeberen alripe" commodity="wikidata:Q196">Kirschen, ganz reif und schwarz</ingredient>
+            </item>
+            <item>
+              <ingredient en="beer" orig="beers" commodity="wikidata:Q44" source="#fyndling-ingredient-name">Bier</ingredient>
+            </item>
+            <item>
+              <ingredient orig="de kerne">Kirschkerne</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="ckb-005">
+        <head>Ährenbier mit gelbreifem Weizen</head>
+        <div type="original" xml:id="ckb-005-orig" xml:lang="und" corresp="#ckb-005-trans">
+          <p>Wultu maken aer beer ſo ſchaltu vp nemen den wethe wen he
+in der gheelripe ſteyt vnd bynden en ok in klene bunde ſo grot alſe
+in dat ſpunt gan mach vnd lat dat dar ynne liggen eyn yar lank
+vmme vnd vornye dat denne echter wedder.</p>
+        </div>
+        <div type="translation" xml:id="ckb-005-trans" xml:lang="de" corresp="#ckb-005-orig">
+          <p>Willst du Ährenbier machen, so ernte den Weizen, wenn er in der Gelbreife steht. Binde ihn auch in kleine Bündel, so groß, dass sie durch das Spundloch gehen.</p>
+          <p>Lass das ein Jahr hindurch im Bier liegen und erneuere es dann wieder.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="wheat" orig="wethe" commodity="wikidata:Q15645384">Weizen in der Gelbreife</ingredient>
+            </item>
+            <item>
+              <ingredient en="beer" orig="beer" commodity="wikidata:Q44">Bier, fertig im Fass</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="ckb-006">
+        <head>Schlehenbier mit gestoßenen Schlehen</head>
+        <div type="original" xml:id="ckb-006-orig" xml:lang="und" corresp="#ckb-006-trans">
+          <p>Wultu maken ſleen beer ſo nym denne de ſleenen na michaelis
+dage, wen ſe nicht alto ripe ſyn, vnd ſchullen holtſlenen weſen, ſo
+ſchaltu nemen twe verndel vathe vnd do ſe in enen moſer vnd ſtot ſe
+vnd do ſe denne ſo wek alſe ſe ſyn myt den ſluen [so am rande;
+im text stand, wie es scheint, zuerst sleenen, dann slunen] in
+enen budel ſunder doch erſt geſolten vnd do ſe in dat beer.
+Ouer wultu maken eyn ganß vat beerß ſo nym dre himpten ſleen
+vnd do ſe dar alle in.</p>
+        </div>
+        <div type="translation" xml:id="ckb-006-trans" xml:lang="de" corresp="#ckb-006-orig">
+          <p>Willst du Schlehenbier machen, so nimm die Schlehen nach Michaelis, wenn sie nicht allzu reif sind. Es sollen Schlehen aus dem Gehölz sein.</p>
+          <p>Davon sollst du zwei Viertelfass nehmen, in einen Mörser geben und stoßen. Gib sie dann, so weich wie sie sind, mit den Schalen in einen Beutel, jedoch zuvor gesalzen, und gib sie in das Bier.</p>
+          <p>Willst du aber ein ganzes Fass Bier machen, so nimm drei Himten Schlehen (etwa 100 l) und gib sie alle hinein.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="sloe" orig="holtſlenen" commodity="wikidata:Q12059685">Schlehen aus dem Gehölz, nicht allzu reif</ingredient>
+            </item>
+            <item>
+              <ingredient en="table salt" orig="geſolten" commodity="wikidata:Q11254" source="#fyndling-ingredient-registry">Salz</ingredient>
+            </item>
+            <item>
+              <ingredient en="beer" orig="dat beer" commodity="wikidata:Q44">Bier, fertig</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="ckb-007">
+        <head>Spikenardenbier mit indischer Narde im Beutel</head>
+        <div type="original" xml:id="ckb-007-orig" xml:lang="und" corresp="#ckb-007-trans">
+          <p>Wultu maken gud ſpikernardus bere ſo droch du ½ punt gudes
+ſpikernardes vnd ſtik in enen budel vnd do in dat beer, den ſchaltu
+dre weken dar ynne liggen laten, denne ſo nym ene dar vth vnd lat
+ene drogen in der lucht in de drydden weken vnd do ene denne wedder
+in dat beer alſe vmme de drydden weken.</p>
+        </div>
+        <div type="translation" xml:id="ckb-007-trans" xml:lang="de" corresp="#ckb-007-orig">
+          <p>Willst du gutes Spikenardenbier machen, so trockne ein halbes Pfund (etwa 240 g) gute indische Narde, stecke sie in einen Beutel und gib ihn in das Bier. Den sollst du drei Wochen darin liegen lassen.</p>
+          <p>Dann nimm ihn heraus und lass ihn an der Luft trocknen, bis in die dritte Woche. Danach gib ihn wieder in das Bier, etwa alle drei Wochen.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item><ingredient en="spikenard" orig="gudes ſpikernardes" commodity="wikidata:Q24853263">Indische Narde, getrocknet</ingredient> - 240 g</item>
+            <item>
+              <ingredient en="beer" orig="dat beer" commodity="wikidata:Q44">Bier, fertig gebraut</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="ckb-008">
+        <head>Zäh gewordenes Bier mit frischer Hefe und Besen behandeln</head>
+        <div type="original" xml:id="ckb-008-orig" xml:lang="und" corresp="#ckb-008-trans">
+          <p>Wen ok etlik oltbeer lank worde ſo tappe dat aff in eyn reyne vat
+van dē bodem vnd mak den eyn reyne vath vledich vnd do dat beer dar
+wedder in vp enen verſchen barm vnd nym enen klenen beſſem dede renlik
+ſy vnde ſla dat beer dar mede ſo lange dat dy dunket dat yd kort ſy vnd
+des ghenoch hebbe.</p>
+        </div>
+        <div type="translation" xml:id="ckb-008-trans" xml:lang="de" corresp="#ckb-008-orig">
+          <p>Wenn auch einmal ein Altbier zäh wird, so zapfe es vom Bodensatz ab in ein reines Fass. Mach dann ein reines Fass sauber und gib das Bier wieder hinein, auf frische Hefe.</p>
+          <p>Nimm einen kleinen Besen, der sauber ist, und schlage das Bier damit so lange, bis dich dünkt, dass es nicht mehr zäh ist und genug davon hat.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="oltbeer">Altbier (gelagertes Bier), zäh geworden</ingredient>
+            </item>
+            <item>
+              <ingredient en="beer yeast" orig="verſchen barm" commodity="wikidata:Q12045459">Bierhefe, frisch</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="ckb-009">
+        <head>Alantbier mit Wurzeln im Beutel</head>
+        <div type="original" xml:id="ckb-009-orig" xml:lang="und" corresp="#ckb-009-trans">
+          <p>Wultu maken Alandes beer ſo ſchaltu grauen de wortelen van
+alande twyſken aſſumpcionis vnd natiuitatis marie vnd ſchalt de reyne
+maken vnd don de alle tyd in enen budel vnd dar na dat dat beer ſchal
+ſtark ſyn dar na do der wortelen dar in, vnd dat de wortelen yo droge
+vnd reyne ſyn vnd nicht ghedroget in der ſunnen, ſunder vp der bone
+effte vp ener kameren dar de lucht nicht in gha effte dorch.</p>
+        </div>
+        <div type="translation" xml:id="ckb-009-trans" xml:lang="de" corresp="#ckb-009-orig">
+          <p>Willst du Alantbier machen, so sollst du die Wurzeln des Alants zwischen Mariä Himmelfahrt und Mariä Geburt graben. Du sollst sie säubern und immer in einen Beutel tun. Je nachdem, wie kräftig das Bier sein soll, gib entsprechend viele Wurzeln hinein.</p>
+          <p>Die Wurzeln sollen unbedingt trocken und sauber sein und nicht in der Sonne getrocknet, sondern auf dem Dachboden oder in einer Kammer, wo die Luft weder hinein- noch hindurchgeht.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="elecampane" orig="wortelen van alande" commodity="wikidata:Q697416">Alantwurzel (Echter Alant), getrocknet</ingredient>
+            </item>
+            <item>
+              <ingredient en="beer" orig="beer" commodity="wikidata:Q44" source="#fyndling-ingredient-name">Bier</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="ckb-010">
+        <head>Beifußbier mit wildem Beifuß</head>
+        <div type="original" xml:id="ckb-010-orig" xml:lang="und" corresp="#ckb-010-trans">
+          <p>Wultu maken biboten beer ſo nym wylten bibot vnde make den ok
+al droge buten der ſunnen vp ener bonen dar lucht ſy offte ingha vnd bynde
+de in bundeken effte do de in bundeke vnd do en dar in.</p>
+        </div>
+        <div type="translation" xml:id="ckb-010-trans" xml:lang="de" corresp="#ckb-010-orig">
+          <p>Willst du Beifußbier machen, so nimm wilden Beifuß und mach auch diesen ganz trocken, außerhalb der Sonne auf einem Dachboden, wo Luft ist oder hineinkommt.</p>
+          <p>Binde ihn in kleine Bündel oder tu ihn in ein kleines Bündel, und tu ihn in das Bier.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="wylten bibot">Beifuß, wild, getrocknet</ingredient>
+            </item>
+            <item>
+              <ingredient en="beer" orig="beer" commodity="wikidata:Q44" source="#fyndling-ingredient-name">Bier</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="ckb-011">
+        <head>Wermutbier mit getrockneten Wermutbündeln</head>
+        <div type="original" xml:id="ckb-011-orig" xml:lang="und" corresp="#ckb-011-trans">
+          <p>Ok des gheliken warmeten beer to makende de ſchal ok vp-
+ghenomen ſyn twiſken den beyden vnſer leuen vrowen feſten vorgeſcr.
+vnd ok yo droge ſyn tho vorn buten der ſunnen ghedroget vnd in bundeken
+ghebunden vnd leggen ſe in dat beer vnd laten ſe dar ynne liggen ½
+yar effte 1 heel yar vnd ſeen dar vaken na dat ſe nicht beſchymmelt
+en ſy vnd so voruerſke ok vaken dat beer myt anderer warmeten.</p>
+        </div>
+        <div type="translation" xml:id="ckb-011-trans" xml:lang="de" corresp="#ckb-011-orig">
+          <p>Ebenso ist auch Wermutbier zu machen. Der Wermut soll ebenfalls zwischen den beiden genannten Festen Unserer Lieben Frau, Mariä Himmelfahrt und Mariä Geburt, geerntet werden. Er soll auch unbedingt trocken sein, zuvor außerhalb der Sonne getrocknet und in kleine Bündel gebunden.</p>
+          <p>Lege sie in das Bier und lass sie ein halbes Jahr oder ein ganzes Jahr darin liegen. Sieh oft danach, dass sie nicht verschimmelt sind, und frische so auch das Bier oft mit anderem Wermut auf.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="wormwood" orig="warmeten" commodity="wikidata:Q25686">Wermut, getrocknet</ingredient>
+            </item>
+            <item>
+              <ingredient en="beer" orig="beer" commodity="wikidata:Q44" source="#fyndling-ingredient-name">Bier</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="ckb-012">
+        <head>Alle Biere jeden Abend auffüllen</head>
+        <div type="original" xml:id="ckb-012-orig" xml:lang="und" corresp="#ckb-012-trans">
+          <p>Item Alle duſſe vorgeſcr. beer ſchaltu alle auent vp fullen vnd
+dat fullebeer nicht wlome ſy ſunder ſchyr vnd war dat ok dat yd
+nicht to verſch en ſy ſo makeſtu wol vnd heſt gude beer vnd blyffſt
+wol eyn gud ſlurr effte gaſtmeſter.</p>
+        </div>
+        <div type="translation" xml:id="ckb-012-trans" xml:lang="de" corresp="#ckb-012-orig">
+          <p>Ferner: Alle diese zuvor beschriebenen Biere sollst du jeden Abend auffüllen, und das Füllbier soll nicht trüb sein, sondern klar. Achte auch darauf, dass es nicht zu frisch ist.</p>
+          <p>So machst du es recht, hast gute Biere und bleibst wohl ein guter „slurr“ oder Gastmeister.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="duſſe vorgeſcr. beer">Die zuvor beschriebenen Biere</ingredient>
+            </item>
+            <item>
+              <ingredient orig="fullebeer">Füllbier, klar und nicht zu frisch</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="ckb-013">
+        <head>Trübes Bier mit Buchenspänen klären</head>
+        <div type="original" xml:id="ckb-013-orig" xml:lang="und" corresp="#ckb-013-trans">
+          <p>Wultu wlome beer ſchyr maken ſo nym droge bokenholt dar de
+borke ane ys vnd droge dat in der lucht vp ener bonen effte kameren
+vnd nicht in der ſunden vnd ſnyd dar van dunne ſpone ſo du dunneſt
+kanſt vnd bynd ſe in bundeken vnd legge in dat beer ſo wart yd
+clar vnd ſchyr.</p>
+        </div>
+        <div type="translation" xml:id="ckb-013-trans" xml:lang="de" corresp="#ckb-013-orig">
+          <p>Willst du trübes Bier klar machen, so nimm trockenes Buchenholz, an dem die Rinde noch sitzt. Trockne es an der Luft, auf einem Dachboden oder in einer Kammer, und nicht in der Sonne.</p>
+          <p>Schneide davon dünne Späne, so dünn du kannst. Binde sie zu kleinen Bündeln und lege sie in das Bier. So wird es klar und rein.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="beer" orig="wlome beer" commodity="wikidata:Q44">Trübes Bier</ingredient>
+            </item>
+            <item>
+              <ingredient orig="droge bokenholt">Trockenes Buchenholz mit Rinde</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#ckb-001-trans" resp="#fyndling">Was ist das? Gelagertes Bier, das mit Bündeln aus gesottenen und wieder getrockneten Tannenspänen gepflegt wird. Der Text nennt zwei Zwecke: Altbier gut bewahren und alle Biere klar machen.
+
+Warum sieden und trocknen? Der Text begründet beides nicht. Das Sieden nimmt dem Holz wohl Harz und Geschmack: Worlidge kocht 1676 seine Buchenspäne für den Wein, um ihren strengen Geruch zu mildern (Wein klären mit Buchenspänen). Auch die Späne für Raschs Spanwein werden gesotten und getrocknet. Klar wird das Bier, nach heutigem Verständnis, wohl dadurch, dass sich Trub auf dem Holz absetzt.
+
+Was offen bleibt. Der Text nennt weder die Menge der Späne noch die Flüssigkeit im Kessel, auch nicht, wie lange sie sieden und wie lange die Bündel im Bier bleiben. Die Buchenspäne für trübes Bier werden nicht gesotten.
+
+Praxis. Für einen heutigen Versuch unbehandelte Tannenspäne in Wasser auskochen, abseits der Sonne ganz trocknen, bündeln und in ein verschließbares Gefäß mit trübem Bier geben. Zwischendurch probieren: Das Bier kann nach Holz schmecken.</note>
+        <note type="gloss" target="#ckb-001-orig" n="ſponbeer" resp="#fyndling">Spanbier: Bier, besonders Altbier, das durch hineingehängte Bündel von Tannen- oder Buchenspänen klar gehalten wird (Mittelniederdeutsches Handwörterbuch, s. v. spônbêr).</note>
+        <note type="gloss" target="#ckb-001-orig" n="oltbeer" resp="#fyndling">Altbier (Lübben/Walther, s. v. olt-bêr), hier gelagertes Bier. Die heutige Biersorte dieses Namens ist nicht gemeint.</note>
+        <note type="gloss" target="#ckb-001-orig" n="bonen" resp="#fyndling">Keine Bohnen, sondern ein Boden im Haus: Dachboden oder Kornboden (Mittelniederdeutsches Handwörterbuch, s. v. bȫne).<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#bonen"/></note>
+        <note type="preparation_tip" target="#ckb-002-trans" resp="#fyndling">Was ist das? Fertiges Bier, das mit drei Kräutern gewürzt wird. Lübben/Walther 1888 erklären „krûtbêr“ als Gewürzbier. Die Kräuter kommen gebündelt hinein, wie die Späne im Rezept davor, daher das „auch“. Ob sie frisch oder getrocknet sein sollen, wie viel man nimmt und wie lange sie im Bier bleiben, sagt der Text nicht.
+
+Welches Kraut ist Klomer?
+
+Für A: ein eigener Kräutername. Das Wort steht zwischen zwei bekannten Kräutern, und der Text zählt dreierlei Kräuter. Lübben/Walther 1888, s. v. klomer, führen es als Kraut, das Mittelniederdeutsche Handwörterbuch als aromatische Pflanze.
+
+Für B: ein fehlerhaftes Wort. Das Handwörterbuch fragt das selbst, und Wiswe/Hepp 1970, S. 58, setzen ein Fragezeichen.
+
+Offen bleibt damit die Pflanze. Die Wörterbücher stützen sich auf genau dieses Rezept, und kein anderes Rezept unserer Sammlung kennt das Wort.
+
+Praxis. Für einen heutigen Versuch: ein Sträußchen Dost und Waldmeister in ein kleines Gefäß mit gekauftem Bier hängen und zwischendurch kosten. Waldmeister enthält Cumarin, deshalb sparsam verwenden.</note>
+        <note type="gloss" target="#ckb-002-orig" n="duſt" resp="#fyndling">Dost (Origanum vulgare), der wilde Majoran, dieselbe Art wie der Oregano. So Lübben/Walther 1888, s. v. dust.</note>
+        <note type="interpretive_choice" target="#ckb-002-orig" n="klomer" resp="#fyndling" subtype="lexical" cert="unknown">Name eines Krauts, dessen Art unbekannt ist, deshalb unübersetzt. Das Wort steht zwischen Dost und Waldmeister, und der Text zählt alle drei als „dryerleye Crud“. Lübben/Walther 1888, s. v. klomer: ein Kraut für das Kräuterbier.<list type="alternatives"><item>Ein fehlerhaft geschriebener oder gelesener Pflanzenname.<note type="rationale">Das Mittelniederdeutsche Handwörterbuch, s. v. klomer, zieht das mit Fragezeichen in Betracht, und auch Wiswe/Hepp 1970, S. 58, setzen hinter das Wort ein Fragezeichen. Welcher Name dann gemeint wäre, sagt keiner von ihnen.</note></item></list></note>
+        <note type="preparation_tip" target="#ckb-003-trans" resp="#fyndling">Was ist das? Drei Biere nach einem Verfahren: Salbei, Ysop oder Lavendel kommt getrocknet und zerrieben in kleinen Beuteln in fertiges Bier. Das Kraut zieht kalt aus, dem Ablauf nach ähnlich wie heute bei der Kalthopfung.
+
+Wie kräftig? Dosiert wird über die Zahl der Beutel. Eine Kräutermenge oder eine Ziehzeit nennt der Text nicht.
+
+Was wird aus den alten Beuteln? Sie werden herausgenommen und getrocknet, ins Bier kommen neue. Ob die alten später noch einmal hineingehängt werden, bleibt ungesagt. Bei Kellner (1690, S. 88) ist es so: Kräuter herausnehmen, abspülen, trocknen und wieder hineinhängen, solange sie noch kräftig sind, sonst frische nehmen.
+
+Praxis. Heute lässt sich das im Kleinen mit gekauftem Bier versuchen: ein Säckchen mit wenig getrocknetem Kraut in einen verschließbaren Krug hängen, kalt stellen und zwischendurch kosten. Echter Salbei enthält Thujon, deshalb sparsam verwenden.</note>
+        <note type="gloss" target="#ckb-003-orig" n="vnſer leuen fruwen dage" resp="#fyndling">Marienfeste. Gemeint sind Mariä Himmelfahrt (15. August) und Mariä Geburt (8. September).</note>
+        <note type="interpretive_choice" target="#ckb-003-orig" n="lat ſe drogen" resp="#fyndling" subtype="contextual">Die alten Beutel kommen heraus und werden getrocknet, neue ersetzen sie im Bier. So steht es da: „nye andere budele“.<list type="alternatives"><item>Die getrockneten alten Beutel werden später wieder eingehängt.<note type="rationale">Das würde erklären, warum sie überhaupt so sorgfältig getrocknet werden. Vom Zurückhängen sagt der Text aber nichts.</note></item></list></note>
+        <note type="preparation_tip" target="#ckb-004-trans" resp="#fyndling">Was ist das? Ein Fruchtbier: Fertiges Bier zieht über Nacht mit reifen Kirschen und bekommt danach Beutel mit zerstoßenen Kirschkernen. Der Text trennt die Aufgaben. Saft und klein geriebenes Fruchtfleisch geben die Farbe, die Kerne geben die Kraft. Was mit Kraft gemeint ist, erklärt er nicht; heute würde man zuerst an den Geschmack nach Bittermandel denken.
+
+Nicht nachmachen: die Kerne. Zerstoßene Kirschkerne setzen Blausäure frei. Die Kernbeutel gehören zum alten Verfahren, heute bleiben die Kerne ganz weg.
+
+Was heißt „halb in einen Zuber“?
+
+Für die halbe Menge: Das Mittelniederdeutsche Handwörterbuch erklärt „half“ als „halb, zur Hälfte“ und kennt „slân in“ auch als bloßes Hineingeben. Dann käme die Hälfte der Kirschen in das Bier.
+
+Für halb zerschlagene Kirschen: Von einer zweiten Hälfte ist keine Rede. Angeschlagene Früchte gäben über Nacht schon Saft ab und würden am nächsten Tag fertig zerrieben. Offen bleibt es trotzdem.
+
+Praxis. Die Kerne werden erst zwischen den Händen gerieben und dann getrocknet, wohl damit kein Fruchtfleisch daran bleibt. Digbys Morellenwein verfährt ähnlich mit Wein: Der Saft kommt hinein, Fruchtfleisch und zerbrochene Steine hängen im Beutel am Spundloch.
+
+Für heute (moderner Vorschlag): Reife dunkle Kirschen entsteinen, über Nacht kühl in gekauftem Bier ziehen lassen, zerdrücken und durch ein feines Tuch seihen. Nicht dicht verschließen und bald trinken, denn der Fruchtzucker kann nachgären.</note>
+        <note type="gloss" target="#ckb-004-orig" n="karſeberen" resp="#fyndling">Kirschen. Das Wort steht im Mittelniederdeutschen für die Sauerkirsche wie für die Süßkirsche (Mittelniederdeutsches Handwörterbuch, s. v. kersebēre). Der Text verlangt nur, dass sie ganz reif und schwarz sind.</note>
+        <note type="interpretive_choice" target="#ckb-004-orig" n="ſla ſe halff in enen touer beers edder twe" resp="#fyndling" subtype="lexical" cert="unknown">Die Kirschen zur Hälfte in den Zuber Bier geben, oder in zwei Zuber. „half“ heißt „halb, zur Hälfte“, und „slân in“ kann einfach „hineingeben“ bedeuten, etwa „in Wasser legen“ (Mittelniederdeutsches Handwörterbuch, s. v. half und slân). Entschieden ist das nicht, deshalb behält die Übersetzung das doppeldeutige „halb“.<list type="alternatives"><item>Die Kirschen halb zerschlagen in den Zuber geben.<note type="rationale">Dafür spricht der Ablauf: Erst am nächsten Tag werden die Kirschen ganz zerrieben, und von einer zweiten Hälfte ist nirgends die Rede. Dagegen spricht, dass „zerschlagen“ sonst „entwey slân“ heißt (Mittelniederdeutsches Handwörterbuch, s. v. slân).</note></item></list></note>
+        <note type="preparation_tip" target="#ckb-005-trans" resp="#fyndling">Was ist das? Weizen, in der Gelbreife geerntet und gebündelt, liegt ein Jahr lang in fertigem Bier. Danach kommt neuer hinein. Das Spundloch, die Einfüllöffnung des Fasses, begrenzt die Dicke der Bündel. Wie viele es sind und wie viel Halm daran bleibt, sagt der Text nicht. Auch den Zweck nennt er nicht.
+
+Ein verwandtes Verfahren. Rasch und Rumpolt hängen Hafer, geschnitten „in der gilb“, in kleinen Büscheln ins Bier: Sauer gewordenes Bier mit Haferbüscheln auffrischen und Haferbüschel ins Bier hängen. Beide Texte sind fast gleich und zählen als ein Zeuge. Dort soll das Bier davon wieder aufstoßen wie junges Bier. Von saurem Bier oder einer solchen Wirkung steht beim Ährenbier nichts.
+
+Praxis. Heute lässt sich das im Kleinen versuchen: ein schmales Bündel sauberer Ähren in ein Gefäß mit gekauftem Bier hängen und früh probieren, statt ein Jahr zu warten. Rohes Getreide kann Keime und Schimmel ins Bier bringen, und in einem Jahr kann das Bier sauer werden oder verderben. Was schimmelt oder faulig riecht, wird weggeschüttet.</note>
+        <note type="gloss" target="#ckb-005-orig" n="gheelripe" resp="#fyndling">Die Gelbreife des Getreides (Mittelniederdeutsches Handwörterbuch, s. v. gēlrîpe), die Stufe vor der Vollreife: Der Halm ist gelb, das Korn noch nicht ganz hart.</note>
+        <note type="interpretive_choice" target="#ckb-005-orig" n="aer beer" resp="#fyndling" subtype="lexical">Ährenbier. So deutet das Mittelniederdeutsche Handwörterbuch s. v. ârbêr („Ährenbier“, besonders eine Art Weizenbier), und im Rezept liegt gebündelter Weizen im Bier.<list type="alternatives"><item>Erntebier<note type="rationale">Lübben/Walther fragt s. v. âr-bêr: „Ähren- oder Erntebier?“ Der Weizen wird hier tatsächlich frisch geerntet. Für das Erntebier führt das Handwörterbuch aber ein eigenes Wort, ērnebêr oder ārnebêr. Ganz entschieden ist die Frage nicht.</note></item></list></note>
+        <note type="interpretive_choice" target="#ckb-005-orig" n="vornye dat denne echter wedder" resp="#fyndling" subtype="contextual">Nach einem Jahr wird der Weizen erneuert: „dat“ nimmt das „dat“ aus „lat dat dar ynne liggen“ auf, also das, was im Bier liegt.<list type="alternatives"><item>Das Bier wird erneuert<note type="rationale">Beim Kirschbier heißt es ausdrücklich, man müsse „dat beer alle yar vornigen“. Hier ist das Bier in diesem Satz nicht genannt, deshalb liegt der Weizen näher.</note></item></list></note>
+        <note type="preparation_tip" target="#ckb-006-trans" resp="#fyndling">Was ist das? Ein Fruchtbier aus fertigem Bier. Die Schlehen werden im Mörser weich gestoßen, gesalzen und samt den Schalen in einem Beutel ins Bier gegeben. Wie lange er darin bleibt, steht nicht da.
+
+Welche Schlehen? „holtſlenen“ sind dem Wortsinn nach Schlehen aus dem Gehölz; die mittelniederdeutschen Wörterbücher führen das Wort nicht. „ſluen“ sind die Schalen (Mittelniederdeutsches Handwörterbuch, s. v. slô).
+
+Wie viel sind „twe verndel vathe“? Die Menge scheint für weniger als ein ganzes Fass Bier zu gelten, denn dieses folgt erst danach.
+
+Für A: Zwei Viertelfass als eigenes Gemäß. Lübben/Walther (s. v. vêrendêl) kennen ein „vêrendel-vat“, ohne Größe.
+
+Für B: Zwei Viertel des Trockenmaßes Vat. In Hamburg hatte es 1630 zwei Himten (Schiller/Lübben, Bd. 4, s. v. spint); das wäre hier ein Himten.
+
+Offen bleibt, welches Maß der Schreiber meinte.
+
+Praxis. Beim Stoßen können Kerne zerbrechen, und zerstoßene Schlehenkerne setzen Blausäure frei: heute die Früchte vorher entsteinen. Als moderner Versuch im Kleinen kommt das gesalzene Fruchtfleisch mit den Schalen in einem sauberen Säckchen in gekauftes Bier. Eine Salzmenge gibt der Text nicht vor.</note>
+        <note type="gloss" target="#ckb-006-orig" n="na michaelis dage" resp="#fyndling">Nach Michaelis, dem 29. September.</note>
+        <note type="gloss" target="#ckb-006-orig" n="geſolten" resp="#fyndling">Gesalzen, zu solten, einsalzen oder mit Salz würzen (Mittelniederdeutsches Handwörterbuch, s. v. solten). Wie viel Salz und wozu, sagt der Text nicht.</note>
+        <note type="gloss" target="#ckb-006-orig" n="himpten" resp="#fyndling">Der Himten ist ein Trockenmaß, sonst vor allem für Getreide und Salz, von etwa einem Drittel Hektoliter und örtlich verschieden (Mittelniederdeutsches Handwörterbuch, s. v. himte).</note>
+        <note type="interpretive_choice" target="#ckb-006-orig" n="twe verndel vathe" resp="#fyndling" subtype="lexical" cert="unknown">Zwei Viertelfass, also zweimal ein Gemäß dieses Namens. Lübben/Walther (s. v. vêrendêl) kennen das „vêrendel-vat“ als bestimmtes Gemäß, nennen aber keine Größe.<list type="alternatives"><item>Zwei Viertel eines Vats, also ein halbes Vat, mit dem Vat als Trockenmaß.<note type="rationale">Für Hamburg ist 1630 belegt: 1 Vat = 2 Himten (Schiller/Lübben, Bd. 4, s. v. spint). Das wäre zusammen ein Himten, gegen drei Himten für das ganze Fass Bier. Der Beleg stammt aber aus anderer Zeit, und der Ort der Handschrift ist unbekannt.</note></item></list></note>
+        <note type="preparation_tip" target="#ckb-007-trans" resp="#fyndling">Was ist das? Ein fertiges Bier, das seinen Geschmack von einer Duftwurzel bekommt. Die Narde wird getrocknet, in einen Beutel gesteckt und drei Wochen ins Bier gelegt. Dann kommt der Beutel heraus, trocknet an der Luft und wird wieder eingelegt. Den Grund für das Trocknen nennt der Text nicht. Aus heutiger Sicht würde ein nass weggelegter Beutel wohl schimmeln.
+
+Einmal oder immer wieder? Der Schluss „alſe vmme de drydden weken“ lässt zwei Lesarten zu.
+
+Für A: Der Beutel kommt etwa alle drei Wochen wieder ins Bier. So steht „ümme“ mit Ordnungszahl im Mittelniederdeutschen Handwörterbuch (s. v. ümme und s. v. ander), und so braut man in einem Beleg bei Schiller/Lübben (Bd. 1, s. v. bruwen) „umme den anderen dach“, also jeden zweiten Tag.
+
+Für B: Der Beutel kommt nur einmal zurück, ungefähr in der dritten Woche des Trocknens. Auch ungefähre Zeitpunkte stehen mit „ümme“ (Mittelniederdeutsches Handwörterbuch, s. v. ümme).
+
+Offen bleibt, wie oft sich der Wechsel wiederholt. Beim Salbei-, Ysop- oder Lavendelbier mit Kräutern im Beutel werden die Beutel ebenfalls an der Luft getrocknet, dort kommen danach andere ins Bier.
+
+Praxis. Für heute: gekauftes Bier in ein kleines, verschließbares Gefäß füllen, wenig Narde im Stoffbeutel hineinhängen und zwischendurch kosten.</note>
+        <note type="gloss" target="#ckb-007-orig" n="ſpikernardus" resp="#fyndling">Indische Narde (Nardostachys jatamansi), eine stark duftende Wurzel. Das Mittelniederdeutsche Handwörterbuch (s. v. spîkenārdi) erklärt „spica nardi“ als Wurzel der indischen Narde, Lübben/Walther (s. v. spikenardi) setzt „nardus Indica“ dazu.</note>
+        <note type="interpretive_choice" target="#ckb-007-orig" n="alſe vmme de drydden weken" resp="#fyndling" subtype="contextual" cert="unknown">„Etwa alle drei Wochen“: Der Beutel kommt im Wechsel ins Bier und wieder heraus. Das Mittelniederdeutsche Handwörterbuch belegt „ümme“ mit Ordnungszahl für regelmäßige Wiederkehr (s. v. ümme, Präposition; s. v. ander: „ümme den andern dach“ = jeden zweiten Tag).<list type="alternatives"><item>„Ungefähr um die dritte Woche“: Der Beutel trocknet bis in die dritte Woche und kommt dann ein einziges Mal wieder ins Bier.<note type="rationale">Dasselbe Wörterbuch kennt „ümme“ auch für ungefähre Zeitpunkte. Der Satz davor nennt schon die dritte Woche als Ende des Trocknens, und von einer Wiederholung ist nicht ausdrücklich die Rede.</note></item></list></note>
+        <note type="preparation_tip" target="#ckb-008-trans" resp="#fyndling">Was ist das? Eine Kellerbehandlung für gelagertes Bier, das zäh geworden ist und Fäden zieht. Es wird vom Bodensatz abgezogen, kommt in einem sauberen Fass auf frische Hefe und wird mit einem kleinen Besen geschlagen. Das Ende bestimmt das Auge: Geschlagen wird, bis das Bier nicht mehr zäh ist. Eine Menge für die Hefe, eine Dauer und eine Ruhezeit danach nennt der Text nicht.
+
+Warum wird Bier zäh? Der Text gibt keine Ursache an. Heute würde man am ehesten Bakterien vermuten, die Schleim bilden. Das Schlagen zerteilt dann wohl die Fäden; ob es den Fehler auf Dauer behebt, ist damit nicht gesagt.
+
+Praxis. Aus heutiger Sicht ist Bier, das Fäden zieht, verdorben, und man schüttet es weg. Wer die Handgriffe ausprobieren will, kann einwandfreies, gelagertes Bier vom Satz in ein sauberes Gefäß abziehen, etwas frische Bierhefe dazugeben und es mit einem sauberen kleinen Besen schlagen. Es schäumt dabei stark, das Gefäß braucht also Platz nach oben.</note>
+        <note type="gloss" target="#ckb-008-orig" n="oltbeer" resp="#fyndling">Altbier heißt hier gelagertes Bier im Unterschied zum frischen. Mit der heutigen Sorte Altbier hat das Wort nichts zu tun.</note>
+        <note type="gloss" target="#ckb-008-orig" n="lank" resp="#fyndling">Wörtlich „lang“, von Wein und Bier gesagt: zähflüssig, fadenziehend (Mittelniederdeutsches Handwörterbuch, s. v. lanc; Lübben/Walther 1888, s. v. lank).</note>
+        <note type="gloss" target="#ckb-008-orig" n="kort" resp="#fyndling">Wörtlich „kurz“, hier das Gegenteil von lank: Das Bier zieht keine Fäden mehr. Die Bedeutung ergibt sich aus dem Gegensatz im Satz.</note>
+        <note type="interpretive_choice" target="#ckb-008-orig" n="in eyn reyne vat … eyn reyne vath" resp="#fyndling" subtype="contextual" cert="unknown">Zwei Schritte: Das Bier kommt zuerst in ein reines Fass, danach wird ein Fass gesäubert und das Bier wieder hineingegeben. Dafür spricht „dar wedder in“ (wieder hinein). Ob das zweite Fass das geleerte erste ist oder ein weiteres, sagt der Text nicht.<list type="alternatives"><item>Es ist nur ein einziges reines Fass gemeint; der zweite Satz trägt nach, dass es vorher gesäubert wird.<note type="rationale">Vat und vath sind dasselbe Wort, und beide Male heißt es „eyn reyne“. Dann bleibt aber offen, worauf sich „wieder“ bezieht.</note></item></list></note>
+        <note type="interpretive_choice" target="#ckb-008-orig" n="van dē bodem" resp="#fyndling" subtype="contextual">Vom Bodensatz weg: Das Bier wird abgezogen, der Satz bleibt zurück. Das passt dazu, dass es danach auf frische Hefe kommt.<list type="alternatives"><item>Unten am Boden des Fasses abzapfen.<note type="rationale">Bodem ist zunächst der Boden des Fasses (Mittelniederdeutsches Handwörterbuch, s. v. bōdem), die Wendung kann also auch nur die Zapfstelle nennen. Vom Satz spricht der Text nicht ausdrücklich.</note></item></list></note>
+        <note type="preparation_tip" target="#ckb-009-trans" resp="#fyndling">Was ist das? Fertiges Bier, das mit getrockneter Alantwurzel im Beutel kalt gewürzt wird. Dosiert wird über die Menge der Wurzeln. Wie lange sie im Bier bleiben und ob sie zerkleinert werden, sagt der Text nicht. Kellner (1690, S. 88) beschreibt für seine Kräuterbiere, darunter das Alantbier, dasselbe: Wurzeln dürr, nicht grün, gebündelt oder im Säckchen ins Fass hängen. Mit Wein statt Bier kennt es Rasch um 1580 (Alantwein mit ungekochten Wurzeln im Fass).
+
+Trocknen ohne Luft oder ohne Licht? Das Wort „lucht“ kann im Mittelniederdeutschen beides heißen (Mittelniederdeutsches Handwörterbuch, s. v. lucht; Lübben/Walther, s. v. lucht).
+
+Für Luft: Das Salbei-, Ysop- oder Lavendelbier, das Kirschbier, das Spikenardenbier und das Klären mit Buchenspänen sagen „in der lucht“ und meinen das Trocknen an der Luft. Das Beifußbier hat fast denselben Satz ohne „nicht“: ein Dachboden, „dar lucht ſy offte ingha“.
+
+Für Licht: Unmittelbar davor steht „nicht ghedroget in der ſunnen“; ein dunkler Platz führt das fort. Mit „Luft“ verlangt das Rezept das Gegenteil dieser Rezepte. Auch Rasch trocknet Alantwurzel an der Luft und nicht an der Sonne (Alantwein mit durchgestrichener Wurzel, ebenso Alantwein aus eingekochtem Most).
+
+Die Übersetzung bleibt bei „Luft“, dem Wortgebrauch der Sammlung. Offen bleibt die Stelle trotzdem.
+
+Praxis. Heute würde man die Wurzel in Scheiben schneiden und schattig, aber luftig trocknen, denn ohne Luftbewegung schimmelt sie leicht. Zum Ausprobieren genügt ein Säckchen mit wenig getrockneter Wurzel in einem verschließbaren Krug mit gekauftem Bier: kalt stellen und zwischendurch kosten. In der Schwangerschaft und bei einer Allergie gegen Korbblütler auf Alant verzichten.</note>
+        <note type="gloss" target="#ckb-009-orig" n="Alandes beer" resp="#fyndling">Bier mit der Wurzel des Echten Alants (Inula helenium), eines hohen, gelb blühenden Korbblütlers. Lübben und Walther führen „alandesbêr“ in ihrem Mittelniederdeutschen Handwörterbuch neben dem Alantwein auf (s. v. alant).</note>
+        <note type="gloss" target="#ckb-009-orig" n="twyſken aſſumpcionis vnd natiuitatis marie" resp="#fyndling">Zwischen Mariä Himmelfahrt (15. August) und Mariä Geburt (8. September).</note>
+        <note type="interpretive_choice" target="#ckb-009-orig" n="dar de lucht nicht in gha effte dorch" resp="#fyndling" subtype="lexical" cert="unknown">Wo die Luft weder hinein- noch hindurchgeht. In dieser Sammlung heißt „in der lucht“ beim Trocknen sonst immer „an der Luft“, und das Beifußbier sagt mit fast denselben Worten „dar lucht ſy offte ingha“.<list type="alternatives"><item>Wo das Licht weder hinein- noch hindurchgeht.<note type="rationale">Mittelniederdeutsch „lucht“ heißt Licht und Luft (Mittelniederdeutsches Handwörterbuch, s. v. lucht). Direkt davor wird die Sonne ausgeschlossen, und der Widerspruch zu den anderen Bieren der Sammlung, deren Kräuter an der Luft trocknen, fiele weg. Entscheiden lässt es sich am Wortlaut nicht.</note></item></list></note>
+        <note type="preparation_tip" target="#ckb-010-trans" resp="#fyndling">Was ist das? Fertiges Bier, das mit getrocknetem Beifuß gewürzt wird. Das Kraut trocknet im Schatten an der Luft, wird gebündelt und kommt ins Bier. Beim Alantbier direkt davor soll die Luft dagegen nicht an den Trockenplatz kommen. Das Wort „lucht“ kann auch Licht heißen, neben „außerhalb der Sonne“ passt das hier aber schlecht.
+
+Bündel oder Säckchen?
+
+Für A: beide Male Bündel. So steht es gedruckt, und Lübben/Walther 1888 geben für „bundeken“ nur Bündlein und Garbe an. Auch beim Wermutbier wird das Kraut in Bündel gebunden.
+
+Für B: beim zweiten Mal ein Säckchen. Das „oder“ verlangt eigentlich zwei verschiedene Dinge. Das Mittelniederdeutsche Handwörterbuch, s. v. bündeken, kennt auch die Bedeutung Säckchen, und Kräuter im Beutel hat das Salbei-, Ysop- und Lavendelbier.
+
+Offen bleibt, ob der Schreiber wirklich zwei Wege meinte. Für das Bier ist beides möglich.
+
+Praxis. Für einen heutigen Versuch: ein kleines Bündel oder Säckchen getrockneten Beifuß in einen Krug mit gekauftem Bier hängen, kalt stellen und zwischendurch kosten. Beifuß ist bitter, deshalb sparsam verwenden, und in der Schwangerschaft darauf verzichten.</note>
+        <note type="gloss" target="#ckb-010-orig" n="bibot" resp="#fyndling">Beifuß (Artemisia vulgaris), ein herb-bitteres Kraut, heute vor allem als Gewürz zum Gänsebraten bekannt. Das Mittelniederdeutsche Handwörterbuch, s. v. bîbôt, kennt auch „bîbôtenbêr“, mit Beifuß gewürztes Bier.</note>
+        <note type="gloss" target="#ckb-010-orig" n="vp ener bonen" resp="#fyndling">Auf einem Dachboden. Mit der Bohne hat das Wort nichts zu tun.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#bonen"/></note>
+        <note type="interpretive_choice" target="#ckb-010-orig" n="bynde de in bundeken effte do de in bundeke" resp="#fyndling" subtype="philological" cert="unknown">Beide Male „Bündel“, wie es gedruckt ist. Lübben/Walther 1888, s. v. bundeken: Bündlein, Garbe. Der Satz sagt dann zweimal fast dasselbe.<list type="alternatives"><item>Beim zweiten Mal ist ein Säckchen oder Beutelchen gemeint: das Kraut bündeln oder in ein Säckchen füllen.<note type="rationale">Dann ergibt das „effte“ (oder) eine echte Wahl. Das Mittelniederdeutsche Handwörterbuch, s. v. bündeken, nennt neben Bündel auch Säckchen. Ebenso könnte „bundeke“ für „budeke“, Beutelchen, verschrieben sein.</note></item></list></note>
+        <note type="preparation_tip" target="#ckb-011-trans" resp="#fyndling">Was ist das? Bier, das lange auf Wermut liegt. Das Kraut wird getrocknet, in kleine Bündel gebunden und in das Bier gelegt, wo es ein halbes oder ein ganzes Jahr bleibt. Es zieht kalt aus, dem Ablauf nach ähnlich wie heute bei der Kalthopfung, nur sehr viel länger.
+
+Was ist unterwegs zu tun? Zweierlei, und beides oft: nachsehen, ob die Bündel schimmeln, und das Bier mit anderem Wermut auffrischen. Wie oft genau und wie viel Wermut, bleibt ungesagt.
+
+Praxis. Für einen heutigen Versuch ein kleines Bündel getrockneten Wermut in ein verschließbares Gefäß mit gekauftem Bier geben, kalt stellen, bald und immer wieder kosten und das Kraut herausnehmen, sobald das Bier bitter genug ist. Wermut enthält Thujon: Verwende ihn sparsam, zieh keine großen Mengen über lange Zeit aus, und verzichte in der Schwangerschaft ganz darauf.</note>
+        <note type="gloss" target="#ckb-011-orig" n="warmeten beer" resp="#fyndling">Wermutbier, kein warmes Bier: „warmete“ ist eine Nebenform von „wermode“, Wermut (Lübben/Walther, s. v. wermode).</note>
+        <note type="gloss" target="#ckb-011-orig" n="vnſer leuen vrowen feſten" resp="#fyndling">Zwei Marienfeste: Mariä Himmelfahrt (15. August) und Mariä Geburt (8. September). Beim Namen nennt sie das Rezept für Salbei-, Ysop- oder Lavendelbier.</note>
+        <note type="interpretive_choice" target="#ckb-011-orig" n="myt anderer warmeten" resp="#fyndling" subtype="contextual">Das Bier wird oft mit anderem Wermut aufgefrischt. Ob die alten Bündel vorher herauskommen, sagt der Text nicht, und die Übersetzung lässt es offen.<list type="alternatives"><item>Neue Bündel ersetzen die alten.<note type="rationale">So geht es beim Salbei-, Ysop- oder Lavendelbier zu: Die alten Beutel kommen heraus, „nye andere budele“ hinein.</note></item><item>Neuer Wermut kommt zu den alten Bündeln dazu.<note type="rationale">Die Bündel sollen ein halbes oder ein ganzes Jahr liegen bleiben, und vom Herausnehmen steht hier nichts.</note></item></list></note>
+        <note type="preparation_tip" target="#ckb-012-trans" resp="#fyndling">Was ist das? Kein eigenes Bier, sondern eine Kellerregel für alle Biere, die davor beschrieben sind, vom Spanbier bis zum Wermutbier. Sie werden jeden Abend aufgefüllt. Das Füllbier muss zwei Bedingungen erfüllen: klar sein und nicht zu frisch.
+
+Wer ist der „slurr“?
+
+Für den Kellermeister: Das Mittelniederdeutsche Handwörterbuch schlägt zu genau dieser Stelle vor, „sluter“ zu lesen, setzt aber ein Fragezeichen dahinter (s. v. slur). Ein „slü̂ter“ ist dort unter anderem der Kellermeister, bei Lübben/Walther auch der Schließer. Das passt zum Bier und zum Gastmeister daneben. Außerdem scheint nach Crecelius zwischen u und r ein Buchstabe getilgt oder verwischt zu sein.
+
+Für ein unbekanntes Wort: Überliefert ist „slurr“, und zu „sluter“ fehlt mehr als ein Buchstabe. Schiller und Lübben (Bd. 6) führen das Wort mit Fragezeichen und ohne Deutung. Deshalb bleibt es im Text stehen.
+
+Praxis. Wie viel fehlt und welches Bier nachgefüllt wird, sagt der Text nicht. Wer heute Bier in einem kleinen Gefäß mit Kräutern ziehen lässt, kann abends klares, abgelagertes Bier nachgießen und trüben Bodensatz zurücklassen.</note>
+        <note type="gloss" target="#ckb-012-orig" n="fullebeer" resp="#fyndling">Füllbier zum Nachfüllen der Lagerfässer. Das Mittelniederdeutsche Handwörterbuch (s. v. vüllebêr) beschreibt es als frisches, offen aufbewahrtes Bier. Hier soll es gerade nicht zu frisch sein.</note>
+        <note type="gloss" target="#ckb-012-orig" n="gaſtmeſter" resp="#fyndling">Gastmeister: So kann heißen, wer im Kloster für die Fremden sorgt, wer einem Gast- oder Krankenhaus vorsteht, oder ein Wirt (Mittelniederdeutsches Handwörterbuch, s. v. gastmester). Wer hier gemeint ist, sagt der Text nicht.</note>
+        <note type="interpretive_choice" target="#ckb-012-orig" n="ſlurr" resp="#fyndling" subtype="lexical" cert="unknown">Das Wort bleibt als „slurr“ stehen, weil seine Bedeutung nicht gesichert ist. Schiller/Lübben (Bd. 6, s. v. slurr) geben nur die Stelle und ein Fragezeichen.<list type="alternatives"><item>„sluter“, also Schließer oder Kellermeister.<note type="rationale">Vorschlag des Mittelniederdeutschen Handwörterbuchs (s. v. slur), dort mit Fragezeichen. Er passt zur Bierpflege und zum Gastmeister, und an der Stelle scheint ein Buchstabe zu fehlen. Für „sluter“ müsste aber mehr als einer ergänzt werden.</note></item></list></note>
+        <note type="interpretive_choice" target="#ckb-012-orig" n="war dat ok" resp="#fyndling" subtype="lexical">„Achte auch darauf“: „waren“ heißt unter anderem achten, Acht haben (Lübben/Walther, s. v. waren), und der folgende Satz nennt, worauf zu achten ist.<list type="alternatives"><item>„Wahre das Bier auch“, also verwahre es so, dass es nicht zu frisch ist.<note type="rationale">So erklären Schiller/Lübben die Stelle (Bd. 6, s. v. slurr). Mit Akkusativ kann „waren“ auch hüten und verwahren heißen. An der Forderung ändert sich wenig: Zu frisch soll das Bier nicht sein.</note></item></list></note>
+        <note type="preparation_tip" target="#ckb-013-trans" resp="#fyndling">Was ist das? Fertiges, trübes Bier wird mit Bündeln dünner Buchenspäne geklärt. Das Holz ist schon trocken und trocknet vor dem Schneiden noch einmal an der Luft. Gesotten wird es nicht, anders als beim Spanbier. Klar wird das Bier, nach heutigem Verständnis, wohl dadurch, dass sich Trub auf den Spänen absetzt.
+
+Mit oder ohne Rinde?
+
+Für A: mit Rinde. „Dar … ane is“ heißt „woran … ist“ (Mittelniederdeutsches Handwörterbuch, s. v. āne). Ebenso gebaut ist „dar de broke ane is“ bei Schiller/Lübben, Bd. 4, s. v. stulpen.
+
+Für B: ohne Rinde. Ein gleich geschriebenes „âne“ bedeutet „ohne, frei von“, und Worlidge schält 1676 für seine Weinspäne die Rinde ab (Wein klären mit Buchenspänen).
+
+Der Satzbau spricht für A. Warum die Rinde am Holz sein soll, sagt der Text nicht.
+
+Praxis. Für einen heutigen Versuch unbehandeltes Buchenholz im Schatten trocknen, sehr dünn schneiden, bündeln und in ein kleines Gefäß mit trübem Bier legen. Zwischendurch kosten: Ungesottenes Holz kann Geschmack abgeben. Wie viele Späne und wie lange, lässt der Text offen.</note>
+        <note type="gloss" target="#ckb-013-orig" n="bonen" resp="#fyndling">Keine Bohnen, sondern ein Boden im Haus, hier der Dachboden (Lübben/Walther 1888, s. v. bone).<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#bonen"/></note>
+        <note type="gloss" target="#ckb-013-orig" n="ſunden" resp="#fyndling">Gemeint ist die Sonne. Andere Rezepte der Sammlung schreiben „ſunnen“, so das Spanbier.</note>
+        <note type="interpretive_choice" target="#ckb-013-orig" n="dar de borke ane ys" resp="#fyndling" subtype="lexical" cert="unknown">Buchenholz, an dem die Rinde noch sitzt. „Dar … ane is“ heißt „woran … ist“: Das Mittelniederdeutsche Handwörterbuch, s. v. āne, nennt das Adverb besonders in Verbindung mit „dâr“, und Schiller/Lübben haben dieselbe Fügung in „dar nen nutichheyt ane is“ (Bd. 3, s. v. noch) und „dar de broke ane is“ (Bd. 4, s. v. stulpen).<list type="alternatives"><item>Buchenholz ohne Rinde.<note type="rationale">Dafür spricht die Sache: Worlidge schält 1676 für seine Buchenspäne die Rinde ab (Wein klären mit Buchenspänen). Dagegen spricht der Satzbau: „âne wēsen“ (frei sein von) verlangt nach dem Handwörterbuch, s. v. âne, den Genitiv, und das Holz müsste Subjekt sein. Hier ist es „de borke“.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

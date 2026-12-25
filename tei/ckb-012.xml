@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Alle Biere jeden Abend auffüllen</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Transkription, Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-24">2026-12-24</date>
+        <idno type="url">https://fyndling.de/rezepte/ckb-012/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/ckb-012</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Recepte für bereitung von kräuterbier (hg. von Wilhelm Crecelius nach einer Handschrift des 15. Jahrhunderts, in: Jahrbuch des Vereins für niederdeutsche Sprachforschung 4, 1878, S. 89-90)</title>
+          <date notBefore="1400" notAfter="1499">15. Jahrhundert</date>
+          <idno type="URI">https://archive.org/details/JahrbuchDesVereinsFurNiederdeutsche1878</idno>
+          <note>Transkription: fyndling.de, am Digitalisat des Drucks; Herausgeber der Handschrift: Wilhelm Crecelius</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="und">Mittelniederdeutsch, 15. Jahrhundert; Schreibort unbekannt</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="ckb-012">
+        <head>Alle Biere jeden Abend auffüllen</head>
+        <div type="original" xml:id="ckb-012-orig" xml:lang="und" corresp="#ckb-012-trans">
+          <p>Item Alle duſſe vorgeſcr. beer ſchaltu alle auent vp fullen vnd
+dat fullebeer nicht wlome ſy ſunder ſchyr vnd war dat ok dat yd
+nicht to verſch en ſy ſo makeſtu wol vnd heſt gude beer vnd blyffſt
+wol eyn gud ſlurr effte gaſtmeſter.</p>
+        </div>
+        <div type="translation" xml:id="ckb-012-trans" xml:lang="de" corresp="#ckb-012-orig">
+          <p>Ferner: Alle diese zuvor beschriebenen Biere sollst du jeden Abend auffüllen, und das Füllbier soll nicht trüb sein, sondern klar. Achte auch darauf, dass es nicht zu frisch ist.</p>
+          <p>So machst du es recht, hast gute Biere und bleibst wohl ein guter „slurr“ oder Gastmeister.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="duſſe vorgeſcr. beer">Die zuvor beschriebenen Biere</ingredient>
+            </item>
+            <item>
+              <ingredient orig="fullebeer">Füllbier, klar und nicht zu frisch</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#ckb-012-trans" resp="#fyndling">Was ist das? Kein eigenes Bier, sondern eine Kellerregel für alle Biere, die davor beschrieben sind, vom Spanbier bis zum Wermutbier. Sie werden jeden Abend aufgefüllt. Das Füllbier muss zwei Bedingungen erfüllen: klar sein und nicht zu frisch.
+
+Wer ist der „slurr“?
+
+Für den Kellermeister: Das Mittelniederdeutsche Handwörterbuch schlägt zu genau dieser Stelle vor, „sluter“ zu lesen, setzt aber ein Fragezeichen dahinter (s. v. slur). Ein „slü̂ter“ ist dort unter anderem der Kellermeister, bei Lübben/Walther auch der Schließer. Das passt zum Bier und zum Gastmeister daneben. Außerdem scheint nach Crecelius zwischen u und r ein Buchstabe getilgt oder verwischt zu sein.
+
+Für ein unbekanntes Wort: Überliefert ist „slurr“, und zu „sluter“ fehlt mehr als ein Buchstabe. Schiller und Lübben (Bd. 6) führen das Wort mit Fragezeichen und ohne Deutung. Deshalb bleibt es im Text stehen.
+
+Praxis. Wie viel fehlt und welches Bier nachgefüllt wird, sagt der Text nicht. Wer heute Bier in einem kleinen Gefäß mit Kräutern ziehen lässt, kann abends klares, abgelagertes Bier nachgießen und trüben Bodensatz zurücklassen.</note>
+        <note type="gloss" target="#ckb-012-orig" n="fullebeer" resp="#fyndling">Füllbier zum Nachfüllen der Lagerfässer. Das Mittelniederdeutsche Handwörterbuch (s. v. vüllebêr) beschreibt es als frisches, offen aufbewahrtes Bier. Hier soll es gerade nicht zu frisch sein.</note>
+        <note type="gloss" target="#ckb-012-orig" n="gaſtmeſter" resp="#fyndling">Gastmeister: So kann heißen, wer im Kloster für die Fremden sorgt, wer einem Gast- oder Krankenhaus vorsteht, oder ein Wirt (Mittelniederdeutsches Handwörterbuch, s. v. gastmester). Wer hier gemeint ist, sagt der Text nicht.</note>
+        <note type="interpretive_choice" target="#ckb-012-orig" n="ſlurr" resp="#fyndling" subtype="lexical" cert="unknown">Das Wort bleibt als „slurr“ stehen, weil seine Bedeutung nicht gesichert ist. Schiller/Lübben (Bd. 6, s. v. slurr) geben nur die Stelle und ein Fragezeichen.<list type="alternatives"><item>„sluter“, also Schließer oder Kellermeister.<note type="rationale">Vorschlag des Mittelniederdeutschen Handwörterbuchs (s. v. slur), dort mit Fragezeichen. Er passt zur Bierpflege und zum Gastmeister, und an der Stelle scheint ein Buchstabe zu fehlen. Für „sluter“ müsste aber mehr als einer ergänzt werden.</note></item></list></note>
+        <note type="interpretive_choice" target="#ckb-012-orig" n="war dat ok" resp="#fyndling" subtype="lexical">„Achte auch darauf“: „waren“ heißt unter anderem achten, Acht haben (Lübben/Walther, s. v. waren), und der folgende Satz nennt, worauf zu achten ist.<list type="alternatives"><item>„Wahre das Bier auch“, also verwahre es so, dass es nicht zu frisch ist.<note type="rationale">So erklären Schiller/Lübben die Stelle (Bd. 6, s. v. slurr). Mit Akkusativ kann „waren“ auch hüten und verwahren heißen. An der Forderung ändert sich wenig: Zu frisch soll das Bier nicht sein.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
