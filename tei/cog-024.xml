@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Salbeiwein, über Nacht angesetzt</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Transkription, Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-27">2026-12-27</date>
+        <idno type="url">https://fyndling.de/rezepte/cog-024/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/cog-024</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>The Haven of Health (London: Henrie Midleton for William Norton 1584), Kap. 221-240 (zusammengesetzte Getränke) und 22 Rezepte aus Kap. 10-202</title>
+          <date when="1584">1584</date>
+          <idno type="URI">https://archive.org/details/bim_early-english-books-1475-1640_the-haven-of-health-_cogan-thos_1584</idno>
+          <note>Transkription: fyndling.de, am Digitalisat der Erstausgabe 1584 (archive.org)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="en-x-early">Frühneuenglisch (Elisabethanisches Englisch, London 1584); Thomas Cogan, Arzt und Schulmeister in Manchester</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="cog-024">
+        <head>Salbeiwein, über Nacht angesetzt</head>
+        <div type="original" xml:id="cog-024-orig" xml:lang="en-x-early" corresp="#cog-024-trans">
+          <p>Of Sage. CHAP. 11.
+Alſo of ſage is made a
+kinde of wine, which they call Sage wine, in this ma-
+ner, Put a litle bagge full of Sage bruſed in a quart
+of newe wine, and let it ſtande ſo a night, then
+wring it out and vſe it. This wine is good to con-
+ſume fleame and to comfort the braine and ſinewes.</p>
+        </div>
+        <div type="translation" xml:id="cog-024-trans" xml:lang="de" corresp="#cog-024-orig">
+          <p>Außerdem macht man aus Salbei eine Art Wein, den man Salbeiwein nennt, und zwar so: Leg ein kleines Säckchen voll zerstoßenem Salbei in etwa 1 l (ein Quart) jungen Wein und lass es so eine Nacht stehen. Dann wring das Säckchen aus und gebrauche den Wein.</p>
+          <p>Dieser Wein ist gut, um den Schleim aufzuzehren und das Gehirn und die Nerven zu stärken.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="a litle bagge full of Sage bruſed">Salbei, zerstoßen</ingredient>
+            </item>
+            <item><ingredient orig="a quart of newe wine">Wein, jung</ingredient> - 1 l</item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#cog-024-trans" resp="#fyndling">Was ist das? Ein kalt angesetzter Kräuterwein. Der Salbei zieht eine Nacht lang im Säckchen, und wer es am Ende auswringt, spart sich das Abseihen und holt den Wein aus dem Kraut zurück. Das Gegenstück mit Ale folgt im selben Kapitel: Salbei-Ale.
+
+Wie viel Salbei? Cogan nennt nur ein kleines Säckchen voll. Einen Anhalt gibt sein Salbei-Ale: Dort genügen zwei Handvoll auf etwa 4 l (eine Gallone), umgerechnet also eine halbe Handvoll auf 1 l. Die Blätter bleiben dort allerdings ganz und liegen drei oder vier Tage im Ale.
+
+Andere Wege. Rasch hängt geriebenen Salbei im Säcklein in den Wein und gießt immer wieder Wein nach. Rumpolt kennt beim Salbeiwein neben dem Einhängen auch das Sieden.
+
+Praxis. Heute genügen ein Mörser, ein Stoffbeutel und ein Gefäß mit Deckel. Mit wenig Salbei anfangen und am Morgen kosten, denn das Kraut schmeckt schnell vor.</note>
+        <note type="gloss" target="#cog-024-orig" n="fleame" resp="#fyndling">Schleim (Phlegma), einer der vier Körpersäfte. Er galt als kalt und feucht (Phillips 1658, s. v. Phlegmatick), der Salbei nach Cogan als heiß und trocken (Ausgabe 1636, S. 35). Deshalb soll das Kraut ihn aufzehren.</note>
+        <note type="gloss" target="#cog-024-orig" n="ſinewes" resp="#fyndling">Hier die Nerven, nicht die Sehnen. Cogan zitiert auf derselben Seite den Vers „Saluia confortat neruos“ aus der Schule von Salerno und gibt ihn mit „comforteth the ſinewes and braine“ wieder.</note>
+        <note type="interpretive_choice" target="#cog-024-orig" n="newe wine" resp="#fyndling" subtype="lexical">Junger Wein, also vergorener Wein der letzten Lese. Der Ansatz ist nach einer Nacht trinkfertig, von Gären ist keine Rede. Außerdem nennt Cogan neuen Wein oder Most im Weinkapitel (Ausgabe 1636, S. 248) ganz und gar unbekömmlich, was schlecht zu einem stärkenden Trank passt.<list type="alternatives"><item>Most, frisch gepresst oder noch gärend.<note type="rationale">Das Wort trägt es: Cogan schreibt an der genannten Stelle selbst „new wine or muſt“, Blount (1656) erklärt „Must“ als „new wine“, Ludwig (1706) mit „most, neuer wein“. Auch die Wolfenbütteler Handschrift hängt ihr Salbeisäckchen in den Wein oder in den Most.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
