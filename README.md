@@ -396,6 +396,7 @@ Buchs diese DOI nehmen, sie führt immer zur neuesten Fassung:
 - Churer Kochbuch, Staatsarchiv Graubünden NH.2 (1559 ff.): [doi:10.5281/zenodo.25409324](https://doi.org/10.5281/zenodo.25409324) (`tei/books/churer_kochbuch.xml`)
 - Frantz de Rontzier, Kunstbuch von mancherley Essen (Wolfenbüttel 1598): [doi:10.5281/zenodo.25409315](https://doi.org/10.5281/zenodo.25409315) (`tei/books/rontzier.xml`)
 - Kochbuch aus Schwaben, Heidelberg UB Cod. Pal. germ. 555 (1565): [doi:10.5281/zenodo.25537961](https://doi.org/10.5281/zenodo.25537961) (`tei/books/cpg555.xml`)
+- Kochbuch, Nürnberg (?), Heidelberg UB Cod. Pal. germ. 293 (um 1550): [doi:10.5281/zenodo.25770265](https://doi.org/10.5281/zenodo.25770265) (`tei/books/cpg293.xml`)
 
 ## Erzeugung
 
