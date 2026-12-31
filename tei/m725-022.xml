@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Grüner Ingwer, in Kalklauge gelegt, in Honigwasser oder Zuckersirup</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-31">2026-12-31</date>
+        <idno type="url">https://fyndling.de/rezepte/m725-022/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/m725-022</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>München, Bayerische Staatsbibliothek, Cgm 725</title>
+          <date notBefore="1400" notAfter="1499">4. Viertel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.m5/TEI_SOURCE</idno>
+          <idno type="corema-sigle">m5</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.m5</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz, Ms. M5 (CC BY 4.0, hdl.handle.net/11471/562.10)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Mehrere Kandidaten stehen auch dort, wo der Text selbst die Wahl lässt („Butter oder Schmalz“) oder das Wort nicht sicher zu bestimmen ist. Gewöhnlicher Zucker steht im ganzen Bestand, unabhängig von @source, als Rohrzucker (wikidata:Q18012503), also Zucker aus Zuckerrohr, raffiniert oder nicht. Das ist aus der Entstehungszeit erschlossen (Rübenzucker gibt es erst seit etwa 1800) und steht so nicht in den Rezepten. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="de-x-fnhd">Frühneuhochdeutsch (ostmittelbairisch, Kloster Tegernsee, spätes 15. Jh.)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="m725-022">
+        <head>Grüner Ingwer, in Kalklauge gelegt, in Honigwasser oder Zuckersirup</head>
+        <div type="original" xml:id="m725-022-orig" xml:lang="de-x-fnhd" corresp="#m725-022-trans">
+          <p>Wie man grun Ingwer machen sol
+
+Item Recipe j libra ymber die schabt ein wenig vnd lett die In ain kaltt wasser viij tag vnd alle tag Nym zway frische wasser daran vnd machent dann ain laugen von ainem vngeleschten kalich vnd leg dy ymber dar ein auch achtag In ain kallt wasser das von hönig gemacht sey vnd albeg am dritten tag siedent sy ain gutte wel darInn vnd wann ir sy zw zucker machen wellett So wischt sy schon aus dem hönig vnd macht dann Syropp von aim libra zucker daran Ir mugt In auch woll machen das ir nit hönig wasser dar zue brawchen nür ain slecht frisch wasser</p>
+        </div>
+        <div type="translation" xml:id="m725-022-trans" xml:lang="de" corresp="#m725-022-orig">
+          <p>Nehmt ein Pfund Ingwer, schabt ihn ein wenig und legt ihn acht Tage in kaltes Wasser. Gebt jeden Tag zweimal frisches Wasser daran.</p>
+          <p>Macht dann eine Lauge aus ungelöschtem Kalk und legt den Ingwer auch acht Tage hinein. Legt ihn in ein kaltes Wasser, das mit Honig gemacht ist, und lasst ihn darin immer am dritten Tag einmal gut aufwallen.</p>
+          <p>Wenn ihr ihn mit Zucker machen wollt, so wischt ihn sauber aus dem Honig und macht dann einen Sirup von einem Pfund Zucker daran.</p>
+          <p>Ihr könnt ihn auch gut so machen, dass ihr kein Honigwasser dazu verwendet, nur ein schlichtes, frisches Wasser.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item><ingredient en="ginger" orig="j libra ymber" commodity="wikidata:Q15046077" source="#corema-ingredient-index">Ingwer</ingredient> - 1 Pfund</item>
+            <item>
+              <ingredient en="water" orig="kaltt wasser" commodity="wikidata:Q283" source="#fyndling-ingredient-name">Wasser, kalt, jeden Tag zweimal frisch (auch anstelle des Honigwassers)</ingredient>
+            </item>
+            <item>
+              <ingredient orig="vngeleschten kalich">Ungelöschter Kalk (Branntkalk) für die Lauge, ätzend</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="hönig" commodity="wikidata:Q10987" source="#corema-ingredient-index">Honig für das Honigwasser</ingredient>
+            </item>
+            <item><ingredient en="cane sugar" orig="aim libra zucker" commodity="wikidata:Q18012503" source="#fyndling-ingredient-context">Zucker für den Sirup (nur wenn der Ingwer in Zucker soll)</ingredient> - 1 Pfund</item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#m725-022-trans" resp="#fyndling">Was ist das? Ingwer, der erst gewässert, dann in Kalklauge gelegt und zuletzt in Honigwasser oder Zuckersirup gesüßt wird. Am nächsten kommt ihm heute Ingwer in Sirup.
+
+Vorsicht, ungelöschter Kalk. Der Schritt mit dem Kalk wird hier als historisches Verfahren beschrieben, nicht als Anleitung zum Nachmachen. Ungelöschter Kalk reagiert mit Wasser heftig, wird dabei sehr heiß und kann spritzen. Die Lauge verätzt Haut und Augen.
+
+Wozu die Lauge? Das sagt der Text nicht. Staindl lässt den Ingwer 1545 so lange in der Lauge, bis er weich wird (Eingelegter Ingwer), und bei Ryff löst sie 1562 zuerst die Haut und macht ihn dann weich (Grüner Ingwer aus Trockenware).
+
+Frischer oder getrockneter Ingwer? Der Text nennt nur „ymber“. Für getrockneten: Ryff schreibt, frisch sei die Wurzel nicht zu haben, darum müsse man den gedörrten Ingwer wieder anfeuchten und „grün“ machen. Dazu passt, dass er hier zuerst acht Tage im Wasser liegt. Für frischen: Das Mondseer Kochbuch verlangt den „aller frischisten“ Ingwer und legt ihn trotzdem in Lauge und Kalkwasser. Was hier gemeint ist, bleibt offen.
+
+Fehlt das Auswaschen? Zwischen Lauge und Honigwasser nennt der Text kein frisches Wasser. Staindl, Ryff und das Mondseer Kochbuch waschen oder wässern den Ingwer an dieser Stelle. Ob der Schreiber den Schritt vergessen oder vorausgesetzt hat, lässt sich nicht sagen.
+
+Honig oder Zucker. Im Honigwasser wallt der Ingwer an jedem dritten Tag einmal auf. Soll er in Zucker, wird der Honig abgewischt und ein Sirup gemacht, ein Pfund Zucker auf ein Pfund Ingwer. Das Churer Kochbuch nimmt viermal so viel Zucker. Wie viel Honig ins Wasser gehört und wann der Ingwer fertig ist, steht nicht da.
+
+Praxis. Wer den Geschmack kennenlernen will, lässt den Kalk weg und nimmt frischen Ingwer; das ist eine heutige Vereinfachung. Den Ingwer schaben, wässern, in Honigwasser mehrmals aufwallen lassen und nach Wunsch in Zuckersirup legen. Heißer Sirup klebt und verbrennt die Haut, darum mit einem langen Löffel arbeiten.</note>
+        <note type="gloss" target="#m725-022-orig" n="grun Ingwer" resp="#fyndling">Grüner Ingwer. Grün heißt hier frisch und saftig, nicht die Farbe. So hieß auch die eingelegte Ware: Ryff überschreibt sein Rezept 1562 „Grünen Jngber/ oder eingemachten Jngber“ (Grüner Ingwer aus Trockenware), und die Wormser Apothekentaxe von 1582 führt „Gemeynen grünen Ingber“ als zingiber conditum.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#grun"/></note>
+        <note type="gloss" target="#m725-022-orig" n="vngeleschten kalich" resp="#fyndling">Ungelöschter Kalk, also gebrannter Kalk, der noch nicht mit Wasser in Berührung kam. Mit Wasser erhitzt er sich stark und ergibt eine ätzende Lauge.</note>
+        <note type="interpretive_choice" target="#m725-022-orig" n="leg dy ymber dar ein auch achtag In ain kallt wasser das von hönig gemacht sey" resp="#fyndling" subtype="contextual">Die acht Tage gehören zur Lauge, danach kommt der Ingwer in das Honigwasser. „auch“ nimmt die acht Tage im Wasser wieder auf, und „dar ein“ meint die eben genannte Lauge. Ähnlich lange liegt der Ingwer bei Staindl 1545 in der Lauge: „ein vierzehen tag“ (Eingelegter Ingwer).<list type="alternatives"><item>Die acht Tage gehören zum Honigwasser, für die Lauge steht keine Zeit.<note type="rationale">Der Satz hat nur ein Verb und keine Trennung. Das Aufwallen an jedem dritten Tag setzt voraus, dass der Ingwer mehrere Tage im Honigwasser liegt.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#ymber"/></note>
+        <note type="interpretive_choice" target="#m725-022-orig" n="ain gutte wel" resp="#fyndling" subtype="lexical">Ein gutes Aufwallen. Lexer erklärt wal als „das wallen, wogen, aufkochen“ (Mittelhochdeutsches Handwörterbuch, Bd. 3, Sp. 646). Weiblich wie hier steht das Wort im Mondseer Kochbuch: „das es ein guete wal thue“ (mon-021). Den Laut e hat in dieser Handschrift auch das Verb: „erwell sy“ (m725-014).<list type="alternatives"><item>Eine gute Weile<note type="rationale">So übersetzt Trude Ehlert (1999, S. 207). Dann würde der Ingwer jedes Mal länger gesotten. In der Handschrift steht „wel“ ohne i.</note></item></list></note>
+        <note type="interpretive_choice" target="#m725-022-orig" n="wischt sy schon aus dem hönig" resp="#fyndling" subtype="lexical">Den Ingwer sauber vom Honig abwischen. Lexer gibt für wischen „abwischen, reinigen, trocknen“ (Mittelhochdeutsches Handwörterbuch, unter „wischen“); schon heißt hier sauber.<list type="alternatives"><item>Den Ingwer aus dem Honig fischen<note type="rationale">So übersetzt Trude Ehlert (1999, S. 207), obwohl auch ihre Ausgabe „wischt“ liest. In der Handschrift steht deutlich ein w.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#schon"/></note>
+      </div>
+    </back>
+  </text>
+</TEI>
