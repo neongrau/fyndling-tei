@@ -1,0 +1,463 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Kochrezepte im Hildesheimer Arzneibuch (Dombibliothek, Hs. 750) (Hildesheim, Dombibliothek, Hs. 750, Bl. 124v-125r (neun Kochrezepte, hi1-001 bis hi1-009))</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <idno type="url">https://fyndling.de/rezepte/quellen/corema_hi1/</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Hildesheim, Dombibliothek, Hs. 750, Bl. 124v-125r (neun Kochrezepte, hi1-001 bis hi1-009)</title>
+          <date notBefore="1400" notAfter="1499">3. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.hi1/TEI_SOURCE</idno>
+          <idno type="corema-sigle">hi1</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.hi1</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Mehrere Kandidaten stehen auch dort, wo der Text selbst die Wahl lässt („Butter oder Schmalz“) oder das Wort nicht sicher zu bestimmen ist. Gewöhnlicher Zucker steht im ganzen Bestand, unabhängig von @source, als Rohrzucker (wikidata:Q18012503), also Zucker aus Zuckerrohr, raffiniert oder nicht. Das ist aus der Entstehungszeit erschlossen (Rübenzucker gibt es erst seit etwa 1800) und steht so nicht in den Rezepten. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="gml">Mittelniederdeutsch (die Kochrezepte; die übrige Handschrift mitteldeutsch und schlesisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="hi1-001">
+        <head>Mandelkäse mit Mandelmilch und Oblaten</head>
+        <div type="original" xml:id="hi1-001-orig" xml:lang="gml" corresp="#hi1-001-trans">
+          <p>Eynen mandel keÿsze Szo schetle dÿ mandel vnde werp szy in kolt water / Nym sÿ denne weder vth vnde ryf sÿ cleyne vnde leckge si vp eyner harer daeck vnde lat szy drage warden vnde denne mandel melk vnde dar thu gote afelate vnde czücker dar vp</p>
+        </div>
+        <div type="translation" xml:id="hi1-001-trans" xml:lang="de" corresp="#hi1-001-orig">
+          <p>Für einen Mandelkäse schäle die Mandeln und wirf sie in kaltes Wasser. Nimm sie dann wieder heraus und reibe sie fein.</p>
+          <p>Lege sie auf ein Haartuch und lass sie trocken werden.</p>
+          <p>Dann Mandelmilch, und gib gute Oblaten dazu und Zucker darauf.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="almond" orig="mandel" commodity="wikidata:Q184357" source="#corema-ingredient-index">Mandeln</ingredient>
+            </item>
+            <item>
+              <ingredient en="water" orig="kolt water" commodity="wikidata:Q283" source="#fyndling-ingredient-name">Kaltes Wasser</ingredient>
+            </item>
+            <item>
+              <ingredient en="almond milk" orig="mandel melk" commodity="wikidata:Q975953" source="#fyndling-ingredient-name">Mandelmilch</ingredient>
+            </item>
+            <item>
+              <ingredient en="wafer" orig="gote afelate" commodity="wikidata:Q1226651" source="#fyndling-ingredient-name">Oblaten</ingredient>
+            </item>
+            <item>
+              <ingredient en="cane sugar" orig="czücker" commodity="wikidata:Q18012503" source="#fyndling-ingredient-context">Zucker</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="hi1-002">
+        <head>Apfelmus aus in Schmalz gebratenen Äpfeln mit Honigkuchen</head>
+        <div type="original" xml:id="hi1-002-orig" xml:lang="gml" corresp="#hi1-002-trans">
+          <p>Item eyn appel mues dÿ Eppel snhydt ad iiij vnde snhydt dÿ kernen vt vnde werp sÿ yn smolth vnde bradt szÿ rodt vnde drücke denne de eppellen medt deme smolte dorch eÿnen dueck vnde duch denne dar thu hannichkucken vnde rÿf sÿ vnde szyde dat medt wyne vnde make dat denne thu medt guden krude vnde dhu dar thu honnich</p>
+        </div>
+        <div type="translation" xml:id="hi1-002-trans" xml:lang="de" corresp="#hi1-002-orig">
+          <p>Ein Apfelmus: Schneide die Äpfel in vier Teile und schneide die Kerne heraus. Wirf die Äpfel in Schmalz und brate sie rotbraun. Drücke sie dann mit dem Schmalz durch ein Tuch.</p>
+          <p>Gib dann Honigkuchen dazu und reibe ihn, und siede das mit Wein. Mach es dann mit gutem Gewürz fertig und gib Honig dazu.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="apple" orig="Eppel" commodity="wikidata:Q89" source="#corema-ingredient-index">Äpfel</ingredient>
+            </item>
+            <item>
+              <ingredient orig="smolth">Schmalz</ingredient>
+            </item>
+            <item>
+              <ingredient orig="hannichkucken">Honigkuchen</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wyne" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="guden krude" commodity="wikidata:Q42527" source="#fyndling-ingredient-name">Gutes Gewürz (nicht näher bestimmt)</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honnich" commodity="wikidata:Q10987" source="#fyndling-ingredient-registry">Honig</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="hi1-003">
+        <head>Birnenmus mit geröstetem Weißbrot und Wein</head>
+        <div type="original" xml:id="hi1-003-orig" xml:lang="gml" corresp="#hi1-003-trans">
+          <p>Item Eyn beren mues syde dÿ beren yn eyne panne det sÿ weeck werden nhem denne with brodt roste dat rodt vnde werp dat yn wyne vnde nhem den= ne dy beren vnde riff szy kleyne vnde slach szy denne medt deme brode dorch eynem doeck vnde nhem denne krude vnde dueh dar honnich thu</p>
+        </div>
+        <div type="translation" xml:id="hi1-003-trans" xml:lang="de" corresp="#hi1-003-orig">
+          <p>Ein Birnenmus: Siede die Birnen in einer Pfanne, bis sie weich werden. Nimm dann Weißbrot, röste es rotbraun und wirf es in Wein.</p>
+          <p>Nimm dann die Birnen, reibe sie klein und streiche sie mit dem Brot durch ein Tuch. Nimm dann Gewürz und gib Honig dazu.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="pear" orig="beren" commodity="wikidata:Q13099586" source="#fyndling-ingredient-name">Birnen</ingredient>
+            </item>
+            <item>
+              <ingredient en="white bread" orig="with brodt" commodity="wikidata:Q1501889" source="#fyndling-ingredient-registry">Weißbrot</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wyne" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="krude" commodity="wikidata:Q42527" source="#fyndling-ingredient-name">Gewürz</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honnich" commodity="wikidata:Q10987" source="#fyndling-ingredient-registry">Honig</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="hi1-004">
+        <head>Gelbes Apfelmus mit Wein und Eiern</head>
+        <div type="original" xml:id="hi1-004-orig" xml:lang="gml" corresp="#hi1-004-trans">
+          <p>Item Eyn ander appel mues Schelle dy eppele vnde snhÿdt sÿ cleyne vnde lath szÿ medt wyne vp sÿden nhem with brodt dueh dat dar/ mank vnde lath dath vp syden dar nha slach dat denne dorch eynem dueck vnde dueh dat yn eynem top vnde lath dat vp syden vnde dueh dar thu eyer vnde krude vnde make geel vnde menge dar honicht thu</p>
+        </div>
+        <div type="translation" xml:id="hi1-004-trans" xml:lang="de" corresp="#hi1-004-orig">
+          <p>Ein anderes Apfelmus: Schäle die Äpfel, schneide sie klein und lass sie mit Wein aufkochen. Nimm Weißbrot, gib es darunter und lass das aufkochen.</p>
+          <p>Streiche es danach durch ein Tuch, gib es in einen Topf und lass es aufkochen.</p>
+          <p>Gib Eier und Gewürz dazu, färbe es gelb und mische Honig darunter.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="apple" orig="eppele" commodity="wikidata:Q89" source="#fyndling-ingredient-registry">Äpfel</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wyne" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="white bread" orig="with brodt" commodity="wikidata:Q1501889" source="#fyndling-ingredient-registry">Weißbrot</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="eyer" commodity="wikidata:Q15260613" source="#corema-ingredient-index">Eier</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="krude" commodity="wikidata:Q42527" source="#fyndling-ingredient-name">Gewürz (im Text nicht benannt)</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honicht" commodity="wikidata:Q10987" source="#fyndling-ingredient-registry">Honig</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="hi1-005">
+        <head>Quittenmus mit Feigen und Rosinen</head>
+        <div type="original" xml:id="hi1-005-orig" xml:lang="gml" corresp="#hi1-005-trans">
+          <p>Iten Eyn müs van queden Snhydt sÿ ahn vÿren vnde nhem dÿ kerne vth vnde syde gar / vnde kuele sy denne wedar nhem denne rossen vnde fyger vnde wasche sÿ reyne yn wine vnde dueh denne dÿ queden beren rossen fygen thu hope vnde slach dat dorch eynen dueck vnde dueh dat denne yn eyner poth vnde make dath dunne vnde lath dath vp syden vnde dueh dar thu krude witten engefar</p>
+        </div>
+        <div type="translation" xml:id="hi1-005-trans" xml:lang="de" corresp="#hi1-005-orig">
+          <p>Ein Mus von Quitten: Schneide sie in vier Teile, nimm die Kerne heraus und siede sie gar. Dann lass sie wieder abkühlen.</p>
+          <p>Nimm dann Rosinen und Feigen und wasche sie sauber in Wein. Gib die Quitten, Rosinen und Feigen zusammen und streiche das durch ein Tuch.</p>
+          <p>Gib es dann in einen Topf, mache es dünn und lass es aufkochen. Gib Gewürz und weißen Ingwer dazu.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="quince" orig="queden" commodity="wikidata:Q2751465" source="#fyndling-ingredient-name">Quitten</ingredient>
+            </item>
+            <item>
+              <ingredient en="raisin" orig="rossen" commodity="wikidata:Q13186" source="#fyndling-ingredient-name">Rosinen</ingredient>
+            </item>
+            <item>
+              <ingredient en="fig" orig="fyger" commodity="wikidata:Q2746643" source="#corema-ingredient-index">Feigen</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wine" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein, zum Waschen der Früchte</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="krude" commodity="wikidata:Q42527" source="#fyndling-ingredient-name">Gewürz (im Text nicht benannt)</ingredient>
+            </item>
+            <item>
+              <ingredient en="white ginger" orig="witten engefar" commodity="wikidata:Q107262395" source="#fyndling-ingredient-name">Weißer Ingwer</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="hi1-006">
+        <head>Gelbes Fleischmus mit Wein und Honig</head>
+        <div type="original" xml:id="hi1-006-orig" xml:lang="gml" corresp="#hi1-006-trans">
+          <p>Item eyn fleÿsch mues nheme fleÿs veth vnde mager syde dat gar nhem dat vt vnde hacke dat cleyne werp with brodt in dat sop vnde lath dat weck werden vnde lath vnder eyn ander hacken dath dueh denne yn erden poth vnde lath dat vp syeden medt wÿne cloppe eÿger vnde dueh sÿ dar ahn bet dat ydt vp sÿth vnde dueh dar thu krude vnde honnich vnde make dat geel medt czefferan</p>
+        </div>
+        <div type="translation" xml:id="hi1-006-trans" xml:lang="de" corresp="#hi1-006-orig">
+          <p>Ein Fleischmus: Nimm fettes und mageres Fleisch und siede es gar. Nimm es heraus und hacke es klein.</p>
+          <p>Wirf Weißbrot in die Brühe und lass es weich werden, und lass es untereinander hacken. Gib es dann in einen irdenen Topf und lass es mit Wein aufkochen.</p>
+          <p>Schlage Eier und gib sie dazu, bis es aufkocht. Gib Gewürz und Honig dazu und mache es mit Safran gelb.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="meat" orig="fleÿs veth vnde mager" commodity="wikidata:Q10990" source="#fyndling-ingredient-context">Fleisch, fett und mager</ingredient>
+            </item>
+            <item>
+              <ingredient en="white bread" orig="with brodt" commodity="wikidata:Q1501889" source="#fyndling-ingredient-registry">Weißbrot</ingredient>
+            </item>
+            <item>
+              <ingredient en="stock" orig="sop" commodity="wikidata:Q3075310" source="#fyndling-ingredient-context">Brühe vom Sieden des Fleischs</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wÿne" commodity="wikidata:Q282" source="#fyndling-ingredient-registry">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient en="chicken egg" orig="eÿger" commodity="wikidata:Q15260613" source="#fyndling-ingredient-registry">Eier</ingredient>
+            </item>
+            <item>
+              <ingredient en="spice" orig="krude" commodity="wikidata:Q42527" source="#fyndling-ingredient-name">Gewürz</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honnich" commodity="wikidata:Q10987" source="#fyndling-ingredient-registry">Honig</ingredient>
+            </item>
+            <item>
+              <ingredient en="saffron" orig="czefferan" commodity="wikidata:Q25434" source="#fyndling-ingredient-registry">Safran</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="hi1-007">
+        <head>Mus von Leber und Lunge mit schwarzem Gewürz</head>
+        <div type="original" xml:id="hi1-007-orig" xml:lang="gml" corresp="#hi1-007-trans">
+          <p>Item lewer vnde lungen mues Syde szÿ beyde gar vnde hacke sÿ cleyne medt wine slach sÿ vnde wrynk sÿ dorch eynen doeck vnde lath dat vp sÿden medt guden swarten krüde vnde dueh honnich dar thu</p>
+        </div>
+        <div type="translation" xml:id="hi1-007-trans" xml:lang="de" corresp="#hi1-007-orig">
+          <p>Ein Mus von Leber und Lunge: Siede sie beide gar und hacke sie klein. Verschlage sie mit Wein und wringe sie durch ein Tuch.</p>
+          <p>Lass das mit gutem schwarzem Gewürz aufkochen und tu Honig dazu.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="liver" orig="lewer" commodity="wikidata:Q1470283" source="#fyndling-ingredient-context">Leber</ingredient>
+            </item>
+            <item>
+              <ingredient en="lights (offal)" orig="lungen" commodity="wikidata:Q1723359" source="#fyndling-ingredient-registry">Lunge</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wine" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient orig="guden swarten krüde">Schwarzes Gewürz, nicht näher benannt</ingredient>
+            </item>
+            <item>
+              <ingredient en="honey" orig="honnich" commodity="wikidata:Q10987" source="#fyndling-ingredient-registry">Honig</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="hi1-008">
+        <head>Schlehen-Trockenessig für unterwegs</head>
+        <div type="original" xml:id="hi1-008-orig" xml:lang="gml" corresp="#hi1-008-trans">
+          <p>Item eyn guden etÿk dhen dhu wÿlth dragen oefer feldt dr nheme sle half rype vnde stote den yn eynen moÿser vnde slach szÿ yn eyner dueck dat yd duke werdt vnde leckge vp eyn bredt vnde sette dat yn dÿ sune vnde lath dat wol drage werden vnde nhem dat denne van deme brede vnde nhem dat yn dÿ tasche wen dhu wilt etzyck hebben szo slach dat medt wine edder oldem byrr dorch eynen düeck szo werth dat gudt etzick</p>
+        </div>
+        <div type="translation" xml:id="hi1-008-trans" xml:lang="de" corresp="#hi1-008-orig">
+          <p>Ein guter Essig, den du über Land tragen willst: Dafür nimm halbreife Schlehen und stoße sie in einem Mörser. Schlage sie in ein Tuch, damit es dick wird, und lege es auf ein Brett. Stelle das in die Sonne und lass es gut trocken werden. Nimm es dann vom Brett und nimm es in die Tasche.</p>
+          <p>Wenn du Essig haben willst, so schlage das mit Wein oder altem Bier durch ein Tuch. So wird das guter Essig.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="sle half rype">Schlehen, halbreif</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wine" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient orig="oldem byrr">Altes Bier (statt Wein)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+      <div type="recipe" xml:id="hi1-009">
+        <head>Gebratene Butter am Spieß</head>
+        <div type="original" xml:id="hi1-009-orig" xml:lang="gml" corresp="#hi1-009-trans">
+          <p>Item wiltu botter braden slach sy szerr wol vnde steck ahn eyn speth szo slach sÿ wol medt mele wen sÿ denne ge braden ist szo be slach sÿ meth olye szo werth sÿ geel</p>
+        </div>
+        <div type="translation" xml:id="hi1-009-trans" xml:lang="de" corresp="#hi1-009-orig">
+          <p>Willst du Butter braten, so schlage sie sehr gut durch und stecke sie an einen Spieß. Dann überziehe sie gut mit Mehl.</p>
+          <p>Wenn sie dann gebraten ist, bestreiche sie mit Öl, so wird sie gelb.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient en="butter" orig="botter" commodity="wikidata:Q34172" source="#fyndling-ingredient-name">Butter</ingredient>
+            </item>
+            <item>
+              <ingredient orig="mele">Mehl, zum Überziehen</ingredient>
+            </item>
+            <item>
+              <ingredient orig="olye">Öl, zum Bestreichen</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#hi1-001-trans" resp="#fyndling">Was ist das? Eine kalte Süßspeise aus geriebenen Mandeln, die auf einem Tuch trocknen und mit Mandelmilch, Oblaten und Zucker auf den Tisch kommen. Käse ist sie nur dem Namen nach.
+
+Schälen. In der Handschrift steht „schetle“, wohl verschrieben für „schelle“: Beim zweiten Apfelmus heißt es richtig „Schelle dy eppele“. August Lübben und Christoph Walther geben „schellen“ mit „schälen, abschälen“ wieder (Mittelniederdeutsches Handwörterbuch). Wie die Haut abgeht, sagt der Text nicht. Das Buch von guter Speise macht die Kerne für seinen Mandelkäse „in siedem wazzer“ sauber und wirft sie danach ebenfalls in kaltes.
+
+Oblaten. Das niederdeutsche Wort hat viele Formen; Lasch und Borchling nennen „ablâte“, „abellâte“, „oblâte“ und „ōvelte“, dazu passt „afelate“. Ob die Oblaten unter dem Käse liegen oder daneben, bleibt offen.
+
+Praxis. Mandeln häuten, in kaltes Wasser legen, herausnehmen und fein reiben. Auf dem Tuch ausbreiten, bis die Masse nicht mehr nass ist; wie lange das dauert, steht nicht da. Auf eine Schüssel setzen, Mandelmilch angießen, Oblaten dazugeben und Zucker darauf. Mandeln sind ein häufiges Allergen. Die Zubereitungszeit von etwa 45 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#hi1-001-orig" n="harer daeck" resp="#fyndling">Haartuch: ein Gewebe aus Tierhaar, meist Pferdehaar. Agathe Lasch und Conrad Borchling erklären „hârdôk“ als Seihtuch in der Mühle und in der Küche (Mittelniederdeutsches Handwörterbuch). Hier liegen die geriebenen Mandeln zum Trocknen darauf.</note>
+        <note type="interpretive_choice" target="#hi1-001-orig" n="vnde denne mandel melk" resp="#fyndling" subtype="contextual">In der Handschrift fehlt hier das Verb. Am nächsten liegt, dass die Mandelmilch an den fertigen Käse gegossen wird: Sabina Welserin setzt ihren Mandelkäse in eine Schüssel „vnnd geúsß ain mandelmilch daran oder darjber“.<list type="alternatives"><item>Die trockene Masse wird mit Mandelmilch angerührt.<note type="rationale">Auch das lässt der Satz zu. Dann wäre aber das Trocknen auf dem Tuch kurz davor wieder aufgehoben.</note></item></list></note>
+        <note type="preparation_tip" target="#hi1-002-trans" resp="#fyndling">Was ist das? Ein gewürztes Apfelmus, das mit Honigkuchen gebunden wird. Die Apfelviertel werden zuerst in Schmalz gebraten und dann samt dem Fett durch ein Tuch gedrückt. Erst danach kommt der Wein dazu, in dem das Mus noch einmal siedet.
+
+Der Honigkuchen. Er dickt das Mus und bringt Süße und eigene Würze mit. Der Text lässt ihn erst zugeben und dann reiben. Am einfachsten versteht man das so, dass er direkt in das Mus hineingerieben wird; das Apfelmus von 1580 sagt an dieser Stelle „reib … da[r]ein“.
+
+Was offen bleibt. Mengen nennt der Text nicht, auch nicht, welches Gewürz gemeint ist, wie lange das Mus sieden soll und ob es warm oder kalt auf den Tisch kommt. Für das Braten gibt er nur die Farbe an. Die Viertel müssen dabei auch weich werden, sonst gehen sie nicht durch das Tuch. Vom Schälen steht nichts da; beim Durchdrücken bleibt die Schale im Tuch zurück.
+
+Praxis. Heutiger Rat: Die Viertel bei mäßiger Hitze braten, bis sie gebräunt sind und sich zerdrücken lassen. Feuchte Äpfel spritzen im heißen Schmalz, also vorher abtrocknen. Vor dem Durchdrücken etwas abkühlen lassen; ein feines Sieb tut denselben Dienst wie das Tuch. Mit wenig Wein anfangen, den Honigkuchen nach und nach einreiben und beim Sieden rühren, denn das Mus setzt leicht an. Honig erst am Schluss und nach Geschmack zugeben. Die Zubereitungszeit von etwa 40 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#hi1-002-orig" n="hannichkucken" resp="#fyndling">Honigkuchen, ein Gebäck wie der heutige Lebkuchen. Das mittelniederdeutsche Wort heißt sonst „honnichkoke“; Köblers Mittelniederdeutsches Wörterbuch erklärt es als Honigkuchen oder Gewürzkuchen, und ein in Münster um 1509 gedrucktes Vokabular übersetzt es mit lateinisch „mellitorta“.</note>
+        <note type="gloss" target="#hi1-002-orig" n="rodt" resp="#fyndling">Wörtlich „rot“. Gemeint ist eine kräftige, rotbraune Bratfarbe. Im nächsten Rezept wird mit demselben Wort Weißbrot geröstet: „roste dat rodt“.</note>
+        <note type="preparation_tip" target="#hi1-003-trans" resp="#fyndling">Was ist das? Ein Birnenmus, gebunden mit geröstetem Weißbrot, das in Wein gelegen hat, und gesüßt mit Honig.
+
+Birnen oder Beeren? Das Wort beren kann im Mittelniederdeutschen beides heißen.
+
+Für Birnen: Lübben und Walther geben im Mittelniederdeutschen Handwörterbuch „Beere; Birne“ an. Im Mittelniederdeutschen Kochbuch aus Wolfenbüttel meint das bloße beren Birnen, etwa bei den gefüllten Birnen, denen man das Kernhaus ausschneidet; Beeren tragen dort einen genaueren Namen wie brambere oder wyn beren. Auch der Ablauf passt: weich sieden, dann klein reiben. Das Innsbrucker Kochbuch streicht Birnen mit geröstetem Brot durch und gibt ebenfalls Wein und Honig dazu.
+
+Für Beeren: Vom Schälen und Entkernen steht hier nichts, während das Apfelmus davor und das Quittenmus danach die Kerne ausschneiden lassen. Ein Holundermus in der Koch- und Kellermeisterei ist fast gleich gebaut, mit geröstetem Weißbrot, Wein und Honig. Ganz sicher entscheiden lässt sich die Frage nicht.
+
+Brot und Wein. Das Brot wird gebräunt und in Wein eingeweicht, dann geht es zusammen mit den geriebenen Früchten durch das Tuch. Dabei bleiben Schalen und Kernhäuser zurück, und das aufgeweichte Brot macht das Mus dick.
+
+Was der Text offenlässt. Er nennt keine Flüssigkeit zum Sieden und kein Aufkochen nach dem Durchstreichen. Bei einem mit Brot gebundenen Mus darf man das Aufkochen voraussetzen; das zweite Apfelmus des Buches verlangt es ausdrücklich. Welches Gewürz gemeint ist, bleibt ebenfalls offen.
+
+Praxis. Heutiger Rat: Birnen schälen und entkernen, dann geht das Durchstreichen leichter, und mit etwas Wasser aufsetzen, damit nichts ansetzt. Brot und Wein nach und nach zugeben, bis die Dicke stimmt, das Mus unter Rühren kurz aufkochen und mit Gewürz und Honig abschmecken. Heißes Mus vor dem Durchstreichen etwas abkühlen lassen. Die Zubereitungszeit von etwa 60 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#hi1-003-orig" n="roste dat rodt" resp="#fyndling">Röste es, bis es kräftig gebräunt ist. Mit rodt beschreibt dieselbe Handschrift auch die Farbe der in Schmalz gebratenen Äpfel beim Apfelmus davor.</note>
+        <note type="interpretive_choice" target="#hi1-003-orig" n="beren" resp="#fyndling" subtype="lexical">Birnen. Mittelniederdeutsch bere heißt Beere und Birne (Lübben und Walther, Mittelniederdeutsches Handwörterbuch). Für Birnen spricht, dass die Früchte erst weich gesotten und danach noch klein gerieben werden.<list type="alternatives"><item>Beeren<note type="rationale">Sprachlich ebenso möglich. Das Holundermus der Koch- und Kellermeisterei bindet Beeren auf ganz ähnliche Weise mit geröstetem Weißbrot. Dort steht aber, welche Beeren es sind, und sie werden ohne Vorkochen gestoßen.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#beren"/></note>
+        <note type="preparation_tip" target="#hi1-004-trans" resp="#fyndling">Was ist das? Ein glattes, gelb gefärbtes Apfelmus, das doppelt gebunden wird: Weißbrot kocht mit den Äpfeln und dem Wein auf und wird mit ihnen durch ein Tuch gestrichen, am Ende kommen Eier hinein. Gesüßt wird mit Honig.
+
+Das Tuch. Es hält zurück, was nicht weich geworden ist. Vom Kerngehäuse sagt der Text nichts; heute schneidest du es am einfachsten vorher heraus.
+
+Womit gelb? Ein Farbmittel nennt der Text nicht. Das Fleischmus derselben Handschrift wird mit Safran gelb gemacht, und auch das Apfelmus im Mittelniederdeutschen Kochbuch bekommt Safran. Hier bleibt die Wahl offen.
+
+Die Eier. Sie kommen in das aufgekochte Mus. Ob es danach noch einmal aufs Feuer soll, sagt der Text nicht. Ein Apfelmus im Kochbuch aus Schwaben von 1565 lässt an dieser Stelle noch einmal gut sieden und dabei oft umrühren.
+
+Praxis. Die Äpfel in Wein weich kochen, das Weißbrot dazugeben und mit aufkochen, dann alles durch ein sauberes Tuch streichen; ein feines Sieb ist ein heutiger Behelf. Lass das Mus vorher so weit abkühlen, dass du dich nicht verbrennst. Heutiger Rat für die Eier: verquirlen, mit etwas heißem Mus verrühren, in den Topf geben und bei milder Hitze rühren, bis sie gar sind. Honig und Gewürz nach Geschmack, denn Mengen nennt der Text keine. Die Zubereitungszeit von etwa einer Stunde ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="preparation_tip" target="#hi1-005-trans" resp="#fyndling">Was ist das? Ein glattes Quittenmus mit Rosinen und Feigen, das am Ende dünn gemacht, aufgekocht und gewürzt wird. Brot, Eier oder Honig kommen nicht hinein.
+
+Rosinen und Feigen. Sie werden nur in Wein gewaschen, nicht gekocht, und dann mit den garen Quitten durch das Tuch gestrichen. Die Schale der Quitten erwähnt der Text nicht; was nicht weich geworden ist, hält das Tuch zurück.
+
+Womit dünn machen? Das sagt der Text nicht, ebenso wenig, worin die Quitten sieden. Anna Wecker nimmt 1598 für ihr Quittenmus mit geröstetem Brot die Brühe vom Dämpfen und, wenn sie nicht reicht, Wein oder Saft. Für dieses Mus bleibt die Wahl offen.
+
+Gewürz und Ingwer. Genannt ist nur weißer Ingwer, nach dem Mittelniederdeutschen Wörterbuch von Lasch und Borchling geschälter Ingwer. Ob daneben noch anderes Gewürz gemeint ist oder der Ingwer selbst das Gewürz ist, lässt der Satz offen.
+
+Praxis. Die Quitten vierteln, entkernen und in Wasser weich kochen; das Wasser ist die einfachste Annahme, der Text nennt keine Flüssigkeit. Abkühlen lassen, mit den gewaschenen Rosinen und Feigen mischen und durchstreichen. Heutiger Rat: Trockenfrüchte vorher klein hacken, dann gehen sie leichter durch, und statt des Tuchs ein feines Sieb nehmen. Mit etwas Kochsud oder Wein verdünnen und beim Aufkochen rühren, damit nichts ansetzt. Die Zubereitungszeit von etwa einer Stunde ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#hi1-005-orig" n="rossen" resp="#fyndling">Rosinen. Das Mittelniederdeutsche Wörterbuch von Lasch und Borchling führt unter rôsîn auch die Formen rossyn und râsîn und erklärt: getrocknete Weinbeere.<ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#rossen"/></note>
+        <note type="gloss" target="#hi1-005-orig" n="slach dat dorch eynen dueck" resp="#fyndling">Wörtlich „schlage das durch ein Tuch“: durchstreichen. Das Mittelniederdeutsche Wörterbuch von Lasch und Borchling nennt für dörchslân auch das Durchdrücken durch ein Sieb.</note>
+        <note type="interpretive_choice" target="#hi1-005-orig" n="queden beren" resp="#fyndling" subtype="lexical">Zusammen ein Wort für die Quitten. Das Mittelniederdeutsche Wörterbuch von Lasch und Borchling kennt quēdenbēre für die Quitte, allerdings mit einem Beleg erst von 1617. Dazu passt der Ablauf: Vorbereitet werden vorher nur Quitten, Rosinen und Feigen, und genau diese drei kommen hier zusammen.<list type="alternatives"><item>Quitten und dazu Birnen oder Beeren<note type="rationale">bere allein kann nach Lübben und Walther beides heißen. Dann käme aber eine Frucht ins Mus, die der Text vorher weder nennt noch vorbereitet.</note></item></list><ptr type="glossary" target="https://fyndling.de/rezepte/glossar/#beren"/></note>
+        <note type="preparation_tip" target="#hi1-006-trans" resp="#fyndling">Was ist das? Ein warmes Mus aus gesottenem Fleisch. Es wird klein gehackt, mit eingeweichtem Weißbrot noch einmal gehackt, mit Wein aufgekocht und mit Eiern gebunden. Gewürz, Honig und Safran kommen zuletzt hinein.
+
+Welches Fleisch? Der Text nennt kein Tier, nur dass Fettes und Mageres zusammenkommen sollen. Verwandte Rezepte nehmen Schweinebauch, so das Fleischmus vom Schweinebauch, oder Kalb, so das Kalbfleischmus der Brixner Kochrezepte.
+
+Wie viel Brühe? Das Brot weicht in der Brühe, in der das Fleisch gesotten hat. Ob danach alle Brühe mit in den Topf geht oder nur das vollgesogene Brot, sagt der Text nicht. Davon hängt ab, wie dick das Mus wird.
+
+Die Bindung. Das gehackte Brot bindet zuerst, die Eier danach. Hier nennt der Text ein Zeichen für das Ende: „bet dat ydt vp sÿth“, bis es aufkocht.
+
+Praxis. Heute: Fettes und mageres Fleisch in Wasser weich sieden, herausnehmen und klein hacken. Weißbrot in der heißen Brühe weichen lassen, leicht ausdrücken und mit dem Fleisch fein hacken. In einem Topf mit Wein aufkochen und mit Brühe nachhelfen, wenn das Mus zu fest wird. Die geschlagenen Eier unter Rühren hineingeben und bis zum Aufkochen garen, dann mit Gewürz, Honig und Safran abschmecken. Wasser, Ausdrücken und Rühren sind heutige Annahmen; Salz und Mengen nennt der Text nicht. Die Zubereitungszeit von etwa zwei Stunden ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#hi1-006-orig" n="sop" resp="#fyndling">Die Brühe, in der das Fleisch gesotten hat. Das Mittelniederländische Wörterbuch erklärt sop als die heiße Flüssigkeit, in der etwas geweicht oder gekocht wird. Verwandte Rezepte sagen an dieser Stelle „in dieselbe Brühe“, so das Fleischmus vom Schweinebauch.</note>
+        <note type="preparation_tip" target="#hi1-007-trans" resp="#fyndling">Was ist das? Ein herzhaftes, mit Honig gesüßtes Mus: Leber und Lunge werden gesotten, gehackt, mit Wein verschlagen und durch ein Tuch gewrungen, dann mit dunklem Gewürz aufgekocht.
+
+Durch das Tuch. Der Wein macht das Gehackte so weich, dass es sich durchwringen lässt. Häute und Knorpel bleiben im Tuch zurück. Der Satz lässt sich auch so verstehen, dass der Wein schon zum Hacken gehört; für das Mus ändert das nichts. Beim Lebermus im „Mittelniederdeutschen Kochbuch“ aus Wolfenbüttel dient der Wein ausdrücklich dem Durchstreichen.
+
+Welches schwarze Gewürz? Der Text nennt keines beim Namen. Wer heute schwarzen Pfeffer nimmt, trifft Farbe und Schärfe, belegt ist er für dieses Mus nicht.
+
+Was offen bleibt. Tier, Mengen, Salz und die Flüssigkeit zum Sieden nennt der Text nicht. Auch eine Bindung mit Brot oder Ei kommt nicht vor, und wie dick das Mus werden soll, steht nicht da.
+
+Praxis. Siede beides vollständig gar; die Lunge braucht länger als die Leber. Hacke so fein wie möglich, sonst bleibt viel im Tuch hängen. Gib den Wein nach und nach zu, denn ohne Bindemittel wird das Mus sonst dünn. Lass die Masse vor dem Wringen so weit abkühlen, dass du das Tuch anfassen kannst. Die Zubereitungszeit von etwa 90 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#hi1-007-orig" n="wrynk sÿ dorch eynen doeck" resp="#fyndling">Wringe sie durch ein Tuch. Wringen heißt zusammendrehen und auspressen, auch durchseihen; Schiller und Lübben führen im „Mittelniederdeutschen Wörterbuch“ genau diese Wendung an: „dor enen dok wringhen“.</note>
+        <note type="interpretive_choice" target="#hi1-007-orig" n="swarten krüde" resp="#fyndling" subtype="lexical">Schwarzes, dunkles Gewürz, ohne Namen. Krût oder krude ist im Mittelniederdeutschen auch „Gewürz, Spezerei jeder Art“ (Lübben und Walther). Ebenso allgemein schließt die Solothurner Küchenmeisterei ihre Hirschlende mit „schwartzen würtzenn“ ab.<list type="alternatives"><item>Schwarzer Pfeffer allein<note type="rationale">Farbe und Schärfe passen. Der Text sagt aber nicht Pfeffer, und auch die übrigen Kochrezepte der Handschrift nennen ihn nicht. Das mittelniederdeutsche Lebermus aus Wolfenbüttel schreibt dafür „peper“.</note></item></list></note>
+        <note type="preparation_tip" target="#hi1-008-trans" resp="#fyndling">Was ist das? Ein Säuerungsmittel auf Vorrat: halbreife Schlehen, gestoßen und an der Sonne getrocknet. Der Text nennt schon die trockene Masse Essig. Flüssig wird sie erst, wenn man sie mit Wein oder altem Bier durch ein Tuch schlägt. Von einer Gärung steht nichts da.
+
+Wozu dient das erste Tuch? Die gestoßenen Schlehen kommen in ein Tuch, „dat yd duke werdt“, damit es dick wird.
+
+Für Einschlagen: Der Text sagt „yn eyner dueck“, in ein Tuch, und erst am Schluss „dorch eynen düeck“, durch ein Tuch. Lübben und Walther führen für slân auch „einschlagen, einpacken“ an. Im Tuch kann Saft ablaufen, und die Masse wird fester.
+
+Für Durchstreichen: Das Rheinfränkische Kochbuch schlägt für seine getrocknete Salse aus Schlehen die gekochten Früchte durch, bis sie dick sind, und streicht sie dann zum Trocknen auf ein Brett. Die Abfolge ist dieselbe. Dann blieben die Steine schon hier zurück.
+
+Offen bleibt, was mit dem Saft geschieht: Der Text erwähnt ihn nicht.
+
+Praxis. Der Text nennt weder Mengen noch eine Trockenzeit, nur das Ziel: Die Masse soll gut trocken sein. Auch vom Entsteinen sagt er nichts. Heute löst du die Steine besser vor dem Stoßen aus: Sie können zerbrechen, und aus den Samen kann Blausäure frei werden.</note>
+        <note type="gloss" target="#hi1-008-orig" n="dragen oefer feldt" resp="#fyndling">Über Land tragen, also unterwegs dabeihaben. Die Kölner Küchenmeisterei sagt bei ihrem Essigpulver „vberland zu tragen“.</note>
+        <note type="gloss" target="#hi1-008-orig" n="duke" resp="#fyndling">Dick. Lübben und Walther verzeichnen ducke als Nebenform von dicke (Mittelniederdeutsches Handwörterbuch).</note>
+        <note type="gloss" target="#hi1-008-orig" n="oldem byrr" resp="#fyndling">Lübben und Walther führen olt-bêr als „Altbier“. Wie alt das Bier sein soll und ob es schon sauer ist, sagt das Rezept nicht.</note>
+        <note type="interpretive_choice" target="#hi1-008-orig" n="slach szÿ yn eyner dueck" resp="#fyndling" subtype="contextual">Schlage sie in ein Tuch ein. Der Text trennt „yn eyner dueck“ hier von „dorch eynen düeck“ am Schluss, und Lübben und Walther kennen slân auch als „einschlagen, einpacken“.<list type="alternatives"><item>Schlage sie durch ein Tuch<note type="rationale">Das Rheinfränkische Kochbuch schlägt seine Schlehensalse durch, „das isz dicke werde“, und streicht sie dann auf ein Brett. Dafür müsste hier aber „dorch“ statt „yn“ stehen.</note></item></list></note>
+        <note type="preparation_tip" target="#hi1-009-trans" resp="#fyndling">Was ist das? Ein Stück Butter, das durchgearbeitet, aufgespießt, mit Mehl überzogen und gebraten wird. Zum Schluss kommt Öl darauf.
+
+Echte Butter oder nachgemachte? Der Text sagt nur „Butter“.
+
+Für echte Butter: Butter am Spieß war ein bekanntes Gericht. Das Dresdner Kochbuch bestreut sie mit Mehl, Grieß und Muskat, das Meißnische Küchenbuch mit Grieß, ein Kochbuch aus Schwaben mit Hafermehl.
+
+Für nachgemachte Butter: Am nächsten im Wortlaut steht ein Rezept aus dem Mittelniederdeutschen Kochbuch in Wolfenbüttel, und das brät eine Butter aus Erbsenmehl: „be sla se wol myt mele“, und nach dem Braten „be sla se wol myt ole“. Eine solche Masse hält am Spieß viel leichter als echte Butter. Ob unser Rezept auf eine solche Vorlage zurückgeht, bleibt offen.
+
+Das Mehl. Es nimmt die weich werdende Butter auf und bildet außen eine Hülle. Hier kommt es nur einmal darauf, vor dem Braten. Das Dresdner und das schwäbische Kochbuch streuen während des Bratens ständig nach.
+
+Das Öl. Es folgt erst, wenn die Butter gebraten ist, und soll sie gelb machen. Ein Farbmittel nennt der Text nicht.
+
+Was der Text offenlässt. Feuer, Abstand, Drehen, Dauer und die Größe des Stücks fehlen.
+
+Praxis. Heutiger Rat nach den anderen Kochbüchern: Nimm ein festes, nicht zu großes Stück Butter und einen Holzspieß. Dreh es zuerst mit Abstand zur Glut und streue Mehl nach, sobald Butter durchkommt. Erst wenn die Hülle dicht ist, rückst du näher heran. Brate seitlich vor der Glut und stell eine Schale unter, denn abtropfende Butter und Öl flammen auf. Die Zubereitungszeit von etwa 30 Minuten ist eine Schätzung, der Text gibt keine Zeit an.</note>
+        <note type="gloss" target="#hi1-009-orig" n="slach sy szerr wol" resp="#fyndling">Schlage sie sehr gut durch. Szerr ist mittelniederdeutsch sere, „heftig, sehr“ (Lübben und Walther, Mittelniederdeutsches Handwörterbuch). Im fast gleich gebauten Rezept aus Wolfenbüttel steht an dieser Stelle „sla se sene walt“, forme sie rund. Das klingt so ähnlich, dass auch hier einmal das Formen gemeint gewesen sein kann.</note>
+        <note type="interpretive_choice" target="#hi1-009-orig" n="botter" resp="#fyndling" subtype="contextual">Butter, und zwar echte. Mittelniederdeutsch heißt sie botter (Schiller und Lübben, Lübben und Walther). Der Text nennt keine andere Zutat, aus der das Stück bestehen könnte.<list type="alternatives"><item>Eine nachgemachte Butter, etwa aus Erbsenmehl<note type="rationale">Das Mittelniederdeutsche Kochbuch aus Wolfenbüttel brät seine Erbsenbutter mit fast denselben Worten am Spieß. Dort steht das Rezept für die Masse aber unmittelbar davor, hier geht ein Essig voraus.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>

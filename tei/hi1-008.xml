@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Schlehen-Trockenessig für unterwegs</title>
+        <author>Anonymus</author>
+        <editor>
+          <persName ref="https://orcid.org/0009-0007-4677-5679">Ralf René Vitasek</persName>
+        </editor>
+        <respStmt>
+          <resp>Modernisierung, Übersetzung, Anmerkungen</resp>
+          <name xml:id="fyndling">Fyndling.de</name>
+        </respStmt>
+      </titleStmt>
+      <publicationStmt>
+        <publisher>Fyndling.de</publisher>
+        <availability status="free">
+          <licence target="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0 (Übersetzung, Anmerkungen, Zutatenerschließung; die historische Vorlage ist gemeinfrei)</licence>
+        </availability>
+        <date when="2026-12-31">2026-12-31</date>
+        <idno type="url">https://fyndling.de/rezepte/hi1-008/</idno>
+        <idno type="w3id">https://w3id.org/fyndling/hi1-008</idno>
+      </publicationStmt>
+      <sourceDesc>
+        <bibl>
+          <title>Hildesheim, Dombibliothek, Hs. 750, Bl. 124v-125r (neun Kochrezepte, hi1-001 bis hi1-009)</title>
+          <date notBefore="1400" notAfter="1499">3. Drittel 15. Jh.</date>
+          <idno type="URI">https://gams.uni-graz.at/o:corema.hi1/TEI_SOURCE</idno>
+          <idno type="corema-sigle">hi1</idno>
+          <idno type="corema-object">https://gams.uni-graz.at/o:corema.hi1</idno>
+          <note>Transkription: Astrid Böhm, Helmut W. Klug (Hg.), CoReMA - Cooking Recipes of the Middle Ages, Universität Graz (CC BY 4.0)</note>
+        </bibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef type="interchangeODD" url="https://fyndling.de/rezepte-data/tei/fyndling.odd"/>
+      <schemaRef type="interchangeRNG" url="https://fyndling.de/rezepte-data/tei/fyndling.rng"/>
+      <editorialDecl>
+        <interpretation>
+          <p>Lesart-Entscheidungen stehen als note[@type='interpretive_choice'] im back-Teil, @n nennt die Stelle im Originaltext, @subtype die Art (lexical, philological, contextual, orthographic), list[@type='alternatives'] die erwogenen Lesarten. @cert='unknown' markiert eine ungeklärte Lesart: Die Stelle ist offen, der Text der Note gibt nur den Stand der Diskussion wieder.</p>
+        </interpretation>
+      </editorialDecl>
+      <listPrefixDef>
+        <prefixDef ident="wikidata" matchPattern="(Q[0-9]+)" replacementPattern="http://www.wikidata.org/entity/$1">
+          <p>Wikidata-Entitaeten, z.B. wikidata:Q42527 = http://www.wikidata.org/entity/Q42527</p>
+        </prefixDef>
+      </listPrefixDef>
+      <appInfo>
+        <application ident="corema-ingredient-index" version="1" xml:id="corema-ingredient-index">
+          <label>CoReMA-Zutatenindex</label>
+          <p>Zutaten mit source="#corema-ingredient-index" tragen @en und @commodity unveraendert aus dem Zutatenindex von CoReMA (Corpus of Recipes of the Middle Ages, Universität Graz, CC BY 4.0), zugeordnet über die exakte historische Schreibung. Der Index erfasst nur deutschsprachiges Vokabular und deckt genau die Handschriften ab, die CoReMA selbst führt. Wo wir ihn darüber hinaus angewandt haben, steht nicht dieses Ziel, sondern #fyndling-corema-index. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-name" version="1" xml:id="fyndling-ingredient-name">
+          <label>Namensbasierte Zuordnung Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-name" haben ihre Normdaten nicht über die historische Schreibung, sondern über den von uns vergebenen modernen Zutatennamen erhalten: wo dieselbe Zutat anderswo im Korpus bereits mit einem Wikidata-Konzept verknüpft war, wurde diese Verknüpfung übernommen. Voraussetzung waren mindestens zwei unabhängige Belege im Korpus und ein deutschsprachiger Ausgangsbeleg. Die Zuordnung ist damit unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+        <application ident="fyndling-ingredient-registry" version="1" xml:id="fyndling-ingredient-registry">
+          <label>Zuordnung aus der Fyndling-Zutatenregistry</label>
+          <p>Zutaten mit source="#fyndling-ingredient-registry" haben ihre Normdaten aus unserer handgepflegten Zutatenregistry erhalten: einer redaktionell gefuehrten Tabelle, die je Wikidata-Konzept die modernen Namensvarianten festhaelt, unter denen wir es im Korpus fuehren. Sie greift genau dort, wo der Korpus selbst keine Mehrheit hergibt - etwa weil derselbe Name je nach Rezept verschieden aufgeloest wurde. Die Entscheidung ist unsere und nicht CoReMA zuzurechnen. Wo eine kontextabhaengige Regel zustaendig ist (Tierart, Fastengebot), gilt nicht diese Tabelle, sondern #fyndling-ingredient-context.</p>
+        </application>
+        <application ident="fyndling-corema-index" version="1" xml:id="fyndling-corema-index">
+          <label>CoReMA-Zutatenindex, angewandt von Fyndling</label>
+          <p>Zutaten mit source="#fyndling-corema-index" tragen Werte aus dem Zutatenindex von CoReMA, angewandt aber von uns auf eine Handschrift, die CoReMA nicht führt. Die Verantwortung für diese Zuordnungen liegt deshalb bei uns, nicht beim Projekt. Besondere Vorsicht gilt bei nicht deutschsprachigen Vorlagen: der Index ist eine deutsche Wortliste, und gleich geschriebene Wörter anderer Sprachen kollidieren mit ihr (mittelenglisch „oile" ist Öl, nicht Aal; französisch „pain" ist Brot, nicht Bein). Diese Stellen sind in Durchsicht. <ptr target="https://gams.uni-graz.at/context:corema"/></p>
+        </application>
+        <application ident="fyndling-ingredient-context" version="1" xml:id="fyndling-ingredient-context">
+          <label>Kontextregeln Fyndling</label>
+          <p>Zutaten mit source="#fyndling-ingredient-context" weichen bewusst vom Index ab, weil dessen Zuordnung im Rezeptzusammenhang nicht trägt. Beispiel: CoReMA legt alle Schreibungen von „smaltz" auf Schweineschmalz fest; in Fastenrezepten ist das kirchenrechtlich ausgeschlossen, dort stehen mehrere Kandidaten mit @cert="low" statt einer Festlegung. Mehrere Kandidaten stehen auch dort, wo der Text selbst die Wahl lässt („Butter oder Schmalz“) oder das Wort nicht sicher zu bestimmen ist. Gewöhnlicher Zucker steht im ganzen Bestand, unabhängig von @source, als Rohrzucker (wikidata:Q18012503), also Zucker aus Zuckerrohr, raffiniert oder nicht. Das ist aus der Entstehungszeit erschlossen (Rübenzucker gibt es erst seit etwa 1800) und steht so nicht in den Rezepten. Diese Entscheidungen sind unsere Arbeit und nicht CoReMA zuzurechnen.</p>
+        </application>
+      </appInfo>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="gml">Mittelniederdeutsch (die Kochrezepte; die übrige Handschrift mitteldeutsch und schlesisch)</language>
+        <language ident="de">Neuhochdeutsch (Übersetzung)</language>
+      </langUsage>
+    </profileDesc>
+  </teiHeader>
+  <text>
+    <body>
+      <div type="recipe" xml:id="hi1-008">
+        <head>Schlehen-Trockenessig für unterwegs</head>
+        <div type="original" xml:id="hi1-008-orig" xml:lang="gml" corresp="#hi1-008-trans">
+          <p>Item eyn guden etÿk dhen dhu wÿlth dragen oefer feldt dr nheme sle half rype vnde stote den yn eynen moÿser vnde slach szÿ yn eyner dueck dat yd duke werdt vnde leckge vp eyn bredt vnde sette dat yn dÿ sune vnde lath dat wol drage werden vnde nhem dat denne van deme brede vnde nhem dat yn dÿ tasche wen dhu wilt etzyck hebben szo slach dat medt wine edder oldem byrr dorch eynen düeck szo werth dat gudt etzick</p>
+        </div>
+        <div type="translation" xml:id="hi1-008-trans" xml:lang="de" corresp="#hi1-008-orig">
+          <p>Ein guter Essig, den du über Land tragen willst: Dafür nimm halbreife Schlehen und stoße sie in einem Mörser. Schlage sie in ein Tuch, damit es dick wird, und lege es auf ein Brett. Stelle das in die Sonne und lass es gut trocken werden. Nimm es dann vom Brett und nimm es in die Tasche.</p>
+          <p>Wenn du Essig haben willst, so schlage das mit Wein oder altem Bier durch ein Tuch. So wird das guter Essig.</p>
+        </div>
+        <div type="ingredients">
+          <list type="ingredients">
+            <item>
+              <ingredient orig="sle half rype">Schlehen, halbreif</ingredient>
+            </item>
+            <item>
+              <ingredient en="wine" orig="wine" commodity="wikidata:Q282" source="#corema-ingredient-index">Wein</ingredient>
+            </item>
+            <item>
+              <ingredient orig="oldem byrr">Altes Bier (statt Wein)</ingredient>
+            </item>
+          </list>
+        </div>
+      </div>
+    </body>
+    <back>
+      <div type="annotations">
+        <note type="preparation_tip" target="#hi1-008-trans" resp="#fyndling">Was ist das? Ein Säuerungsmittel auf Vorrat: halbreife Schlehen, gestoßen und an der Sonne getrocknet. Der Text nennt schon die trockene Masse Essig. Flüssig wird sie erst, wenn man sie mit Wein oder altem Bier durch ein Tuch schlägt. Von einer Gärung steht nichts da.
+
+Wozu dient das erste Tuch? Die gestoßenen Schlehen kommen in ein Tuch, „dat yd duke werdt“, damit es dick wird.
+
+Für Einschlagen: Der Text sagt „yn eyner dueck“, in ein Tuch, und erst am Schluss „dorch eynen düeck“, durch ein Tuch. Lübben und Walther führen für slân auch „einschlagen, einpacken“ an. Im Tuch kann Saft ablaufen, und die Masse wird fester.
+
+Für Durchstreichen: Das Rheinfränkische Kochbuch schlägt für seine getrocknete Salse aus Schlehen die gekochten Früchte durch, bis sie dick sind, und streicht sie dann zum Trocknen auf ein Brett. Die Abfolge ist dieselbe. Dann blieben die Steine schon hier zurück.
+
+Offen bleibt, was mit dem Saft geschieht: Der Text erwähnt ihn nicht.
+
+Praxis. Der Text nennt weder Mengen noch eine Trockenzeit, nur das Ziel: Die Masse soll gut trocken sein. Auch vom Entsteinen sagt er nichts. Heute löst du die Steine besser vor dem Stoßen aus: Sie können zerbrechen, und aus den Samen kann Blausäure frei werden.</note>
+        <note type="gloss" target="#hi1-008-orig" n="dragen oefer feldt" resp="#fyndling">Über Land tragen, also unterwegs dabeihaben. Die Kölner Küchenmeisterei sagt bei ihrem Essigpulver „vberland zu tragen“.</note>
+        <note type="gloss" target="#hi1-008-orig" n="duke" resp="#fyndling">Dick. Lübben und Walther verzeichnen ducke als Nebenform von dicke (Mittelniederdeutsches Handwörterbuch).</note>
+        <note type="gloss" target="#hi1-008-orig" n="oldem byrr" resp="#fyndling">Lübben und Walther führen olt-bêr als „Altbier“. Wie alt das Bier sein soll und ob es schon sauer ist, sagt das Rezept nicht.</note>
+        <note type="interpretive_choice" target="#hi1-008-orig" n="slach szÿ yn eyner dueck" resp="#fyndling" subtype="contextual">Schlage sie in ein Tuch ein. Der Text trennt „yn eyner dueck“ hier von „dorch eynen düeck“ am Schluss, und Lübben und Walther kennen slân auch als „einschlagen, einpacken“.<list type="alternatives"><item>Schlage sie durch ein Tuch<note type="rationale">Das Rheinfränkische Kochbuch schlägt seine Schlehensalse durch, „das isz dicke werde“, und streicht sie dann auf ein Brett. Dafür müsste hier aber „dorch“ statt „yn“ stehen.</note></item></list></note>
+      </div>
+    </back>
+  </text>
+</TEI>
